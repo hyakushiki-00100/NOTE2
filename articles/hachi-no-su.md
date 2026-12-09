@@ -137,7 +137,6 @@
 - 東京大学大学院数理科学研究科 高校生向け講座の資料(松本幸夫、タイル張りの解説) https://www.ms.u-tokyo.ac.jp/tambara/docs/l4h20060722-2matsumoto.pdf
 - Karihaloo, B. L., Zhang, K. & Wang, J. (2013). "Honeybee combs: how the circular cells transform into rounded hexagons." Journal of the Royal Society Interface, 10(86), 20130299. https://pmc.ncbi.nlm.nih.gov/articles/PMC3730681
 - カーディフ大学 ニュース「Secrets of bee honeycombs revealed」(2013年7月18日) https://cardiff.ac.uk/news/view/37044-secrets-of-bee-honeycombs-revealed
-- Physics Today「Honeycomb hexagonal shape appears to be natural, not designed」(2013年) https://physicstoday.aip.org/news/honeycomb-hexagonal-shape-appears-to-be-natural-not-designed
 - Nature News, Philip Ball「How honeycombs can build themselves」(2013年) https://www.nature.com/articles/nature.2013.13398
 - Darwin Correspondence Project(ケンブリッジ大学)「The evolution of honeycomb」 https://darwinproject.ac.uk/commentary/life-sciences/evolution-honeycomb
 - Pirk, C. W. W. et al. (2004). "Honeybee combs: construction through a liquid equilibrium process?" Naturwissenschaften, 91(7), 350–353. https://pubmed.ncbi.nlm.nih.gov/15257392/
@@ -164,7 +163,7 @@
 　
 ※ 「最初は丸い部屋が、あとから六角形に変わる」説は、Karihaloo らの2013年の論文要旨とカーディフ大学のニュースで確認しました。「進化論で知られるダーウィンも、似たことを考えていました」は、カーディフ大学のニュースと Nature News の記事、Darwin Correspondence Project の解説によります(両記事は、ダーウィンがたしかな証拠を見つけられなかったとも書いています)。
 　
-※ ストローの実験は、カーディフ大学のニュースと Physics Today の記事で確認しました。どちらも、チームが以前の実験(丸いプラスチックのストローのたばを温めて押し合わせると、切り口が六角形になった)を手がかりにしたと伝えています。
+※ ストローの実験は、Nature News の記事と Karihaloo らの論文で確認しました。「ぎゅっと押す」は Nature News の記述によるもので、論文では、たばねた丸いプラスチックのストローを温めると六角形に変わったと書かれています。
 　
 ※ 同じ考え方(ロウが流れて形が決まる)は、2004年の Pirk らの論文でも提案されていました。ロウの温度の数値は、研究によって測定値や前提が異なるため本文には書いていません。
 　

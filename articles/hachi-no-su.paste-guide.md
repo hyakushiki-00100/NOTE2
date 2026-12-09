@@ -87,9 +87,9 @@ hashtag-strategist の案として確定済みです(writer の暫定案 `#せ�
 - `hashtag-strategist`: 実施済み。上記「ハッシュタグについて(オーナー確認事項)」を参照してください。
 - `paywall-judge`: 実施済み。「無料公開のまま」と判定されています(有料側の候補〈巣作りの研究〉が報道で広く読める話であり、
   「ハチの巣に近づかない」という安全の注意が有料側に入ってしまうため)。
-- `note-qa`(Opus による最終精査): 1回目で FAIL 2件(ハチの針の描写/配色パレット外の黄色、ストロー実験の出典の未記載)。画像の針と黄色を修正し、ストロー実験の※注記と Physics Today の出典を追加。修正箇所を対象に2回目を実施。
+- `note-qa`(Opus による最終精査): 1回目で FAIL 2件(ハチの針の描写/配色パレット外の黄色、ストロー実験の出典の未記載)。画像の針と黄色を修正し、ストロー実験の※注記を追加。2回目で FAIL 0・未確認1件(注記の出典が「押す」を書いているか)。WebSearch で、「温めて押す」は Nature News、「温めると六角形」は Karihaloo らの論文の記述と確認し、注記の出典をこの2つに改めた(Physics Today は該当記述を確認できなかったため出典から外した)。あわせて、色置換でわずかに濃くなったカバーの巣の壁の縁を元の画素に戻した。修正箇所を対象に3回目を実施。
 
 ## 投稿前にオーナーに確認していただきたいこと
 
-- 本文末尾「参照した情報」の25件のURL(doi.org〈Discrete & Computational Geometry 2001年、Journal of Comparative Physiology A 2023年の各論文の2件〉・arXiv・英語版Wikipedia〈Honeycomb theorem、Thomas Callister Hales、Brood comb の3件〉・MacTutor History of Mathematics〈2件〉・東京大学大学院数理科学研究科・PubMed Central・カーディフ大学・Nature〈Nature News、Scientific Reports の2件〉・Darwin Correspondence Project・Physics Today・PubMed・NASA ADS・Bee Health・フロリダ大学 IFAS Extension・玉川大学 機関リポジトリ〈古賀直一、松浦誠の2件〉・Britannica・堺市・さいたま市・横浜市南区)は、このサンドボックス環境ではネットワーク制約により直接アクセスできず、当方では実在性・原文との内容一致を確認できていません。投稿前にブラウザで開き、リンク切れや内容の不一致がないか確認してください。
+- 本文末尾「参照した情報」の24件のURL(doi.org〈Discrete & Computational Geometry 2001年、Journal of Comparative Physiology A 2023年の各論文の2件〉・arXiv・英語版Wikipedia〈Honeycomb theorem、Thomas Callister Hales、Brood comb の3件〉・MacTutor History of Mathematics〈2件〉・東京大学大学院数理科学研究科・PubMed Central・カーディフ大学・Nature〈Nature News、Scientific Reports の2件〉・Darwin Correspondence Project・PubMed・NASA ADS・Bee Health・フロリダ大学 IFAS Extension・玉川大学 機関リポジトリ〈古賀直一、松浦誠の2件〉・Britannica・堺市・さいたま市・横浜市南区)は、このサンドボックス環境ではネットワーク制約により直接アクセスできず、当方では実在性・原文との内容一致を確認できていません。投稿前にブラウザで開き、リンク切れや内容の不一致がないか確認してください。
 - ハッシュタグの note 上の投稿数確認はまだ実施していません。投稿前に確認してください。
