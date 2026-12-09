@@ -83,13 +83,13 @@ hashtag-strategist の案として確定済みです(writer の暫定案 `#せ�
 ## 工程の状況
 
 - `note-formatter`: 実施済み。空行を全角スペース行に統一(完全な空行ゼロ)、3文以上の段落(本文10か所。※注記は該当なし)を分割、📎マーカー2か所を本文から除去。
-- 画像: `illustrations/hachi-no-su-01.png` は、下の段の3つの図形(同じ広さの1部屋のまわりの長さを比べる図)が生成画像では同じ面積になっていなかったため、画像編集で同じ面積に描き直して採用。`illustrations/hachi-no-su-02.png`・`covers/hachi-no-su.png` の2枚は画像編集なしで採用。
+- 画像: `illustrations/hachi-no-su-01.png` は、下の段の3つの図形(同じ広さの1部屋のまわりの長さを比べる図)が生成画像では同じ面積になっていなかったため、画像編集で同じ面積に描き直して採用。`illustrations/hachi-no-su-02.png`・`covers/hachi-no-su.png` は、ハチの腹の先に針のような三角が描かれていた(イラスト2で1匹、カバーで2匹)ため、画像編集で三角を背景色で消し、腹の輪郭を丸く閉じて採用。カバーの2匹は黄色の部分も配色パレットのテラコッタ `#E08454` に置き換え。
 - `hashtag-strategist`: 実施済み。上記「ハッシュタグについて(オーナー確認事項)」を参照してください。
 - `paywall-judge`: 実施済み。「無料公開のまま」と判定されています(有料側の候補〈巣作りの研究〉が報道で広く読める話であり、
   「ハチの巣に近づかない」という安全の注意が有料側に入ってしまうため)。
-- `note-qa`(Opus による最終精査): 実施予定。
+- `note-qa`(Opus による最終精査): 1回目で FAIL 2件(ハチの針の描写/配色パレット外の黄色、ストロー実験の出典の未記載)。画像の針と黄色を修正し、ストロー実験の※注記と Physics Today の出典を追加。修正箇所を対象に2回目を実施。
 
 ## 投稿前にオーナーに確認していただきたいこと
 
-- 本文末尾「参照した情報」の24件のURL(doi.org〈Discrete & Computational Geometry 2001年、Journal of Comparative Physiology A 2023年の各論文の2件〉・arXiv・英語版Wikipedia〈Honeycomb theorem、Thomas Callister Hales、Brood comb の3件〉・MacTutor History of Mathematics〈2件〉・東京大学大学院数理科学研究科・PubMed Central・カーディフ大学・Nature〈Nature News、Scientific Reports の2件〉・Darwin Correspondence Project・PubMed・NASA ADS・Bee Health・フロリダ大学 IFAS Extension・玉川大学 機関リポジトリ〈古賀直一、松浦誠の2件〉・Britannica・堺市・さいたま市・横浜市南区)は、このサンドボックス環境ではネットワーク制約により直接アクセスできず、当方では実在性・原文との内容一致を確認できていません。投稿前にブラウザで開き、リンク切れや内容の不一致がないか確認してください。
+- 本文末尾「参照した情報」の25件のURL(doi.org〈Discrete & Computational Geometry 2001年、Journal of Comparative Physiology A 2023年の各論文の2件〉・arXiv・英語版Wikipedia〈Honeycomb theorem、Thomas Callister Hales、Brood comb の3件〉・MacTutor History of Mathematics〈2件〉・東京大学大学院数理科学研究科・PubMed Central・カーディフ大学・Nature〈Nature News、Scientific Reports の2件〉・Darwin Correspondence Project・Physics Today・PubMed・NASA ADS・Bee Health・フロリダ大学 IFAS Extension・玉川大学 機関リポジトリ〈古賀直一、松浦誠の2件〉・Britannica・堺市・さいたま市・横浜市南区)は、このサンドボックス環境ではネットワーク制約により直接アクセスできず、当方では実在性・原文との内容一致を確認できていません。投稿前にブラウザで開き、リンク切れや内容の不一致がないか確認してください。
 - ハッシュタグの note 上の投稿数確認はまだ実施していません。投稿前に確認してください。
