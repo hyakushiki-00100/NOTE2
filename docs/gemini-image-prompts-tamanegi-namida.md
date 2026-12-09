@@ -50,9 +50,9 @@
 | 成果物 | 状態 |
 |---|---|
 | プロフィールアイコン | ✅ 既存の `profile/icon.png` をそのまま流用。作り直さない |
-| 記事カバー(`covers/tamanegi-namida.png`、1280×670) | ⬜ 未生成 |
-| 解説イラスト1(`illustrations/tamanegi-namida-01.png`、切る前/切ったあとの玉ねぎの細胞の比較) | ⬜ 未生成 |
-| 解説イラスト2(`illustrations/tamanegi-namida-02.png`、2つの酵素のリレー図) | ⬜ 未生成 |
+| 記事カバー(`covers/tamanegi-namida.png`、1280×670) | ✅ 生成・保存済み。内容・ラベル・順番とも指定どおりで、画像編集なし |
+| 解説イラスト1(`illustrations/tamanegi-namida-01.png`、切る前/切ったあとの玉ねぎの細胞の比較) | ✅ 生成・保存済み。内容・ラベル・順番とも指定どおりで、画像編集なし |
+| 解説イラスト2(`illustrations/tamanegi-namida-02.png`、2つの酵素のリレー図) | ✅ 生成・保存済み。内容・ラベル・順番とも指定どおりで、画像編集なし |
 
 生成後、下記「生成後のチェックリスト」に沿ってサイズ・内容をコードと目視で検証し、Opus QA(`note-qa`)にかけること。
 
