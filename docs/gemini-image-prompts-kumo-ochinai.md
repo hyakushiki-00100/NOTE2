@@ -316,4 +316,4 @@ All Japanese text must be crisp, correctly formed characters in dark brown, larg
 生成後、本文中の📎マーカーに対応するファイルパスが一致していることを確認してください(マーカー自体を
 実画像への記法に差し替えるのは `note-formatter` の担当です):
 - `illustrations/kumo-ochinai-01.png` … `articles/kumo-ochinai.md` 98行目の📎(「小さなつぶほど、ゆっくり落ちる」節の末尾、「雨つぶは、1秒に数mの速さで落ちてきます。雲つぶの何百倍も速いのです。」の直後)
-- `illustrations/kumo-ochinai-02.png` … `articles/kumo-ochinai.md` 136行目の📎(「つぶがくっつくと、雨になる」節の末尾、「雨を降らせたあとに、雲が消えてしまうことがあるのは、このためです。」の直後)
+- `illustrations/kumo-ochinai-02.png` … `articles/kumo-ochinai.md` 132行目の📎(「つぶがくっつくと、雨になる」節の、「大きくなりすぎると、上向きの風ではささえきれません。」の段落の直後)
