@@ -146,7 +146,7 @@
 ## 参照した情報
 - Blakemore, S.-J., Wolpert, D. M. & Frith, C. D. (1998). "Central cancellation of self-produced tickle sensation." Nature Neuroscience, 1(7), 635–640. https://doi.org/10.1038/2870
 - Blakemore, S.-J., Frith, C. D. & Wolpert, D. M. (1999). "Spatio-temporal prediction modulates the perception of self-produced stimuli." Journal of Cognitive Neuroscience, 11(5), 551–559. https://doi.org/10.1162/089892999563607
-- Blakemore, S.-J., Wolpert, D. & Frith, C. (2000). "Why can't you tickle yourself?" NeuroReport, 11(11), R11–R16. https://pubmed.ncbi.nlm.nih.gov/10943682/
+- Blakemore, S.-J., Wolpert, D. & Frith, C. (2000). "Why can't you tickle yourself?" NeuroReport(総説). https://pubmed.ncbi.nlm.nih.gov/10943682/
 - Scientific American(サラ=ジェーン・ブレイクモアによる回答)「Why can't a person tickle himself?」 https://www.scientificamerican.com/article/why-cant-a-person-tickle/
 - UCL(ユニバーシティ・カレッジ・ロンドン)ニュース「Why can't I tickle myself?」(2016年) https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself
 - UCL Centre for Developmental Cognitive Neuroscience「Sarah-Jayne Blakemore explains why you can't tickle yourself」 https://www.ucl.ac.uk/centre-developmental-cognitive-neuroscience/snippets/sarah-jayne-blakemore-explains-why-you-cant-tickle-yourself
@@ -157,11 +157,11 @@
 - Van Doorn, G., Hohwy, J. & Symmons, M. (2014). "Can you tickle yourself if you swap bodies with someone else?" Consciousness and Cognition, 23, 1–11. https://doi.org/10.1016/j.concog.2013.10.009
 - モナシュ大学 ニュース「Can you tickle yourself?」(2013年) https://www.monash.edu/arts/news-and-events/articles/2013/can-you-tickle-yourself
 - Discover Magazine「Why We Can't Tickle Ourselves」 https://www.discovermagazine.com/mind/why-we-cant-tickle-ourselves
-- Shergill, S. S., Bays, P. M., Frith, C. D. & Wolpert, D. M. (2003). "Two Eyes for an Eye: The Neuroscience of Force Escalation." Science, 301(5630), 187. https://doi.org/10.1126/science.1085327
-- UCL ニュース「Playground fights are wired in the brain, say UCL scientists」(2003年7月) https://www.ucl.ac.uk/news/2003/jul/playground-fights-are-wired-brain-say-ucl-scientists
-- Ishiyama, S. & Brecht, M. (2016). "Neural correlates of ticklishness in the rat somatosensory cortex." Science, 354(6313), 757–760. https://pubmed.ncbi.nlm.nih.gov/27846607
+- Shergill, S. S., Bays, P. M., Frith, C. D. & Wolpert, D. M. (2003). "Two Eyes for an Eye: The Neuroscience of Force Escalation." Science, 301, 187. https://doi.org/10.1126/science.1085327
+- UCL ニュース(2003年7月、上の押しあい実験を子どものけんかと結びつけて紹介した記事) https://www.ucl.ac.uk/news/2003/jul/playground-fights-are-wired-brain-say-ucl-scientists
+- Ishiyama, S. & Brecht, M. (2016). "Neural correlates of ticklishness in the rat somatosensory cortex." Science. https://pubmed.ncbi.nlm.nih.gov/27846607
 - フンボルト大学ベルリン プレスリリース「Why are we ticklish?」(2016年11月) https://www.hu-berlin.de/nachrichten/detail/why-are-we-ticklish
-- Nature News「Rats laugh when tickled」関連記事(2016年) https://www.nature.com/articles/nature.2016.20973
+- Nature News(2016年、上のラットの研究を紹介した記事) https://www.nature.com/articles/nature.2016.20973
 - Britannica「cerebellum」 https://www.britannica.com/science/cerebellum
 - Wikipedia「Cerebellum」 https://en.wikipedia.org/wiki/Cerebellum
 　
@@ -177,9 +177,9 @@
 　
 ※ ロボットの遅れ実験は、1998年の Nature Neuroscience 論文ではなく、1999年の Journal of Cognitive Neuroscience 論文の内容です。左手でロボットを動かし右の手のひらに刺激を受けること、遅れと動きの向きのずれ(軌道のずれ)が大きいほどくすぐったさの評価が上がったことは、同論文の要旨で確認しました。
 　
-※ 遅れの具体的な長さは、解説記事によって「数百ミリ秒」「100〜300ミリ秒」「約3分の1秒」など書き方がそろっていませんでした。原典で数値を確認できなかったため、本文には数字を書かず、Britannica の「ほんの一瞬(a fraction of a second)」という表現に沿って「1秒にも満たない、ほんの一瞬」としました。向きのずれの角度も同じ理由で書いていません。
+※ 遅れの具体的な長さは、解説記事によって「数百ミリ秒」「100〜300ミリ秒」「約3分の1秒」など書き方がそろっていませんでした。原典で数値を確認できなかったため、本文には数字を書いていません。どの解説も1秒より短い遅れとしている点は一致していたため、「1秒にも満たない、ほんの一瞬」としました。向きのずれの角度も同じ理由で書いていません。
 　
-※ 「自分をくすぐることはできる。ただしロボットを使えば」は、ABC News と Britannica が伝えた Blakemore 氏の発言(So it is possible to tickle yourself, but only by using robots.)を、意味をとって日本語にしたものです。
+※ 「自分をくすぐることはできる。ただしロボットを使えば」は、ABC News が伝えた Blakemore 氏の発言(So it is possible to tickle yourself, but only by using robots.)を、意味をとって日本語にしたものです。
 　
 ※ 小脳の位置(頭のうしろ側、大脳の下)と、体の動きやバランスをととのえる働きは、Britannica と英語版Wikipedia の「cerebellum」の項目で確認しました。「運動のコーチ」は書き手によるたとえです。
 　
@@ -187,7 +187,7 @@
 　
 ※ モナシュ大学などの研究は、2013年にモナシュ大学のニュースで発表され、論文は2014年に Consciousness and Cognition 誌に載りました。著者の一人の所属を別の大学と書く記事もあったため、本文では「モナシュ大学などの研究チーム」としています。錯覚がくすぐったさの評価に影響しなかったこと、結果が Blakemore らの説明を支持しないとしたこと、「動くときには脳が感覚を弱める」という別の考え(英語で active inference と呼ばれる考え方)を支持したことは、論文要旨、モナシュ大学のニュース、Discover の記事で確認しました。さらに調べる必要があるという研究者の発言は、Discover の記事によります。
 　
-※ 錯覚の起こし方について、頭につける映像装置を使ったと書く情報もありましたが、確認できませんでした。そのため本文では、装置の説明を省いています。
+※ 錯覚をどんな道具・手順で起こしたのかは、細かいところまで確認できませんでした。そのため本文では、やり方の説明を省いています。
 　
 ※ 押しあいの実験は、Shergill らの2003年の Science 論文と、UCL の2003年7月のニュースで確認しました。押しあいの力が1回ごとに何%強くなったかという数値は、論文の本文の写しとされるものでしか確認できなかったため、本文には書いていません。
 　
