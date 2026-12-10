@@ -100,7 +100,7 @@ On the left side of the image, occupying roughly the left fifty-eight percent of
 「はるがぜ」にならないの?
 「ライマンの法則」、
 答えは「かぜ」の中にある
-The full title is 「「本棚」は「ほんだな」なのに、「春風」はなぜ「はるがぜ」にならないの? 「ライマンの法則」、答えは「かぜ」の中にある」 and every character must match it exactly, with no characters added, removed or changed. The title contains eight pairs of Japanese corner brackets 「」, and every one of them must be drawn. The question mark may be drawn either narrow or full width.
+The full title is 「「本棚」は「ほんだな」なのに、「春風」はなぜ「はるがぜ」にならないの? 「ライマンの法則」、答えは「かぜ」の中にある」 and every character must match it exactly, with no characters added, removed or changed. The title contains six pairs of Japanese corner brackets 「」, and every one of them must be drawn. The question mark may be drawn either narrow or full width.
 
 Dakuten in the title: exactly five kana in the title have a dakuten. They are 「だ」 in ほんだな, 「ぜ」 in なぜ, 「が」 and 「ぜ」 in はるがぜ, and 「ぜ」 in かぜ. The title intentionally writes はるがぜ with 「が」 that has a dakuten, because the title asks why the word is not read that way; keep 「が」 exactly as written and do not change it to 「か」. In the last line, 「か」 in かぜ has no dakuten. No other kana in the title has a dakuten or a small circle mark; in particular 「ほ」「ん」「な」「の」「に」「は」「る」「ら」「い」「え」「あ」 and the katakana 「ラ」「イ」「マ」「ン」 have none.
 
@@ -117,7 +117,7 @@ The only text allowed in the image is the Japanese title above, written in those
   - 5行目「かぜ」の「か」に濁点が**無い**か。「ほ」「ん」「な」「は」「る」「ラ」「イ」「マ」「ン」等に余計な濁点・半濁点(゜)が付いていないか。
   - 「だ」が「た」に、「ぜ」が「せ」に化けていないか。
 - タイトルが指定どおり5行(「本棚」は「ほんだな」なのに、/「春風」はなぜ/「はるがぜ」にならないの?/「ライマンの法則」、/答えは「かぜ」の中にある)で、文字が窮屈になっていないか。
-- タイトルの文言が確定タイトルと一字一句一致しているか(「棚」「春」「風」「法則」「答」の字形崩れ、かぎかっこ「」8組の欠落、「ライマン」が「ライマソ」等に化けていないかに特に注意)。「?」が全角で描かれる程度の差は許容。「?」の後ろのスペースは改行に置き換わるので、行頭に空白が無くてよい。
+- タイトルの文言が確定タイトルと一字一句一致しているか(「棚」「春」「風」「法則」「答」の字形崩れ、かぎかっこ「」6組の欠落、「ライマン」が「ライマソ」等に化けていないかに特に注意)。「?」が全角で描かれる程度の差は許容。「?」の後ろのスペースは改行に置き換わるので、行頭に空白が無くてよい。
 - タイトル1行目の文字上端が画像の上端で切れていないか(拡大して確認)。タイトルと右のパネルが重なっていないか。本棚・風・花びら・てんてんキャラがタイトル側にはみ出していないか。
 - てんてんキャラが**ちょうど2人**(上のパネルに1人・下のパネルに1人)で、それぞれ「゛」の2本線の形に見えるか。足・服・髪が付いて濁点に見えなくなっていないか。
 - 本の背表紙が無地か(文字・数字・ロゴが描かれていないか)。花びらがピンクになっていないか。人物・手が描かれていないか。タイトル以外の英字・数字・色コードが紛れ込んでいないか。
@@ -251,7 +251,7 @@ The only text allowed in the image is the following, each written exactly once: 
   - イラスト2: 「ぜ」「だ」だけに濁点。「か」「ふ」に濁点が無いか
 - [ ] 濁点・文字が再生成でも直らない場合は、該当する文字だけを PIL で描き直す(カバーはタイトル無し版を生成してタイトルを PIL で焼き込む)
 - [ ] 日本語テキスト(タイトル・タイル・ラベル)が崩れていないか拡大して確認
-- [ ] カバーのタイトルが確定タイトルと一字一句一致しているか確認(「「本棚」は「ほんだな」なのに、「春風」はなぜ「はるがぜ」にならないの? 「ライマンの法則」、答えは「かぜ」の中にある」・58字。かぎかっこ8組)
+- [ ] カバーのタイトルが確定タイトルと一字一句一致しているか確認(「「本棚」は「ほんだな」なのに、「春風」はなぜ「はるがぜ」にならないの? 「ライマンの法則」、答えは「かぜ」の中にある」・58字。かぎかっこ6組)
 - [ ] カバーのタイトルが指定の5行で、上端・左端・右のパネルに接していないか、絵がタイトル側にはみ出していないか確認
 - [ ] プロンプトの指示文(英語の文・見出し語・色コード・「dakuten」等の英単語)が画像に描き込まれていないか確認(以前「STAGE 1/2/3」の描き込みがあったため)
 - [ ] てんてんキャラの人数: カバー2人(各パネル1人)/イラスト1は0人/イラスト2は2人(中の通せんぼ役・外の1人)。どれも「゛」の2本線の形に見えるか
