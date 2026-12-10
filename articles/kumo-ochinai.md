@@ -161,7 +161,7 @@
 - 気象庁「はれるんライブラリー」(雨はどんなとき雪に変わるの?) https://www.jma.go.jp/jma/kids/kids/faq/a1_14.html
 - 気象庁「はれるんライブラリー」(ひょうのでき方についての回答) https://www.jma.go.jp/jma/kids/kids/faq/a3_22.html
 - 気象庁 仙台管区気象台「雲のでき方」学習用ワークシート https://www.data.jma.go.jp/sendai/knowledge/kyouiku/yoho/kumo_ws.pdf
-- 気象庁 仙台管区気象台「雲」学習用資料 https://www.data.jma.go.jp/sendai/knowledge/kyouiku/yoho/kumo.pdf
+- 気象庁 仙台管区気象台 学習用資料(雲についてのPDF。題名は検索結果からは確認できませんでした) https://www.data.jma.go.jp/sendai/knowledge/kyouiku/yoho/kumo.pdf
 - 気象庁「積乱雲って どんな雲?」 https://www.jma.go.jp/jma/kishou/know/tenki_chuui/tenki_chuui_p2.html
 - U.S. Geological Survey(USGS)Water Science School「How Much Does a Cloud Weigh?」 https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
 - U.S. Geological Survey(USGS)「How much does a cloud weigh?」(画像解説ページ) https://www.usgs.gov/media/images/how-much-does-a-cloud-weigh
@@ -179,6 +179,7 @@
 - University of Utah, Steven Krueger「Warm cloud microphysics」(講義資料。Wallace & Hobbs『Atmospheric Science』Fig. 6.18 を収録) https://www.inscc.utah.edu/~krueger/5200/warm_cloud_microphysics_2012.pdf
 - University of Hawaiʻi(オープン教科書)「Chapter 7: Precipitation Processes」 https://pressbooks-dev.oer.hawaii.edu/atmo/chapter/chapter-7-precipitation-processes/
 - NOAA JetStream「Precipitation」 https://www.noaa.gov/jetstream/global/precipitation
+- NOAA JetStream「Precipitation」(旧版のアーカイブ。北テキサス大学図書館のウェブアーカイブ) https://webarchive.library.unt.edu/eot2008/20080921104025/http:/www.srh.noaa.gov/jetstream/synoptic/precip.htm
 - 大阪市立科学館『月刊うちゅう』2019年6月号 掲載記事 https://www.sci-museum.jp/wp-content/themes/scimuseum2021/pdf/study/universe/2019/06/201906_12-13.pdf
 - 日本気象学会 夏季大学 講義資料(2020年) https://www.metsoc.jp/default/wp-content/uploads/2020/08/SS2020_01_v2.pdf
 - 財務省「通常貨幣一覧」 https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm
@@ -188,7 +189,7 @@
 　
 ※ 原文そのものの一字一句までは確認できていません。
 　
-※ 雲が小さな水や氷のつぶでできていて、上昇気流があると落ちずに空中にとどまれること、つぶがぶつかってくっつき大きくなると上昇気流で支えきれず雨として落ちることは、気象庁「はれるんライブラリー」の「どうして雲はういているの?」(a2_01)と「雨が降ったとき、雲はどうなっているの?」(a1_05)、仙台管区気象台の教材で一致していました。
+※ 雲が小さな水や氷のつぶでできていて、上昇気流があると落ちずに空中にとどまれること、つぶがぶつかってくっつき大きくなると上昇気流で支えきれず雨として落ちることは、気象庁「はれるんライブラリー」の「どうして雲はういているの?」(a2_01)と「雨が降ったとき、雲はどうなっているの?」(a1_05)、仙台管区気象台の教材(ワークシートと、雲の正体は空中に浮かぶ水や氷の小さな粒の集まりだと説明する学習用資料)で一致していました。
 　
 ※ 雨が降ると空気も下へ引っぱられ、上空の乾いた空気が雲の中に入りこんで雲つぶが蒸発し、雲が消えることがあるという点は、「はれるんライブラリー」の「雨が降ったとき、雲はどうなっているの?」(a1_05)の、雨にともなう下向きの流れで上空の乾いた空気が雲の中に入り、小さな水滴が蒸発するという説明に基づきます。
 　
@@ -202,7 +203,7 @@
 　
 ※ USGS の解説は、雲の重さは「重さ」をどう定義するかで変わり、ここでは雲の中の水のつぶの重さを数えている、という趣旨の説明をしています。本文の「まわりの空気の重さは入っていません」はこれに基づきます。
 　
-※ 報道や解説記事では、前提のちがいによって雲の重さに大きな幅がありました。本文では、前提が示されている USGS の試算だけを使っています。うすいすじ雲(巻雲)は単位体積あたりの水が少なくずっと軽く、積乱雲はずっと重くなりやすいという点は、Live Science の記事に基づきます。
+※ 雲の重さは、雲の大きさ・種類・ふくまれる水の量という前提によって大きく変わります。本文では、前提が示されている USGS の試算だけを使っています。うすいすじ雲(巻雲)は単位体積あたりの水が少なくずっと軽く、積乱雲はずっと重くなりやすいという点は、Live Science の記事に基づきます。
 　
 ※ 「1円玉1枚の重さは1g」は、財務省の通常貨幣一覧の一円アルミニウム貨の量目(1g)によります。「水1Lはおよそ1kg」「1Lの紙パック50万本分」は、500トンを書き手が換算したたとえです。
 　
@@ -228,7 +229,7 @@
 　
 ※ 積乱雲の中では上昇気流がとても強く、小さな氷のつぶがなかなか落ちられずに、ほかのつぶとくっついて大きく育ち、それが「ひょう」になるという点は、「はれるんライブラリー」のひょうについての回答(a3_22)と、気象庁「積乱雲って どんな雲?」に基づきます。同じ回答によると、ひょうは夏よりも春や秋に多く降るとされています。
 　
-※ 氷のつぶの育ち方が水のつぶと少しちがうという点は、NOAA JetStream が、雨のでき方として、水のつぶがぶつかって合体するしくみとは別に、氷の結晶が関わるしくみを説明していることに基づきます。
+※ 氷のつぶの育ち方が水のつぶと少しちがうという点は、NOAA JetStream(旧版のアーカイブで確認)が、雨のでき方として、水のつぶがぶつかって合体するしくみとは別に、氷の結晶が関わるしくみを説明していることに基づきます。
 　
 ---
 　
