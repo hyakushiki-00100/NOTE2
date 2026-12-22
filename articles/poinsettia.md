@@ -93,7 +93,7 @@
 　
 植物は、夜の長さを葉で感じとっています。
 　
-葉の中には、光を感じるセンサーのような物質があります。その1つが、「フィトクロム」というたんぱく質です。
+葉の中には、光を感じるセンサーのような物質があります。その1つが、「フィトクロム」というたんぱく質(生きものの体をつくり、はたらかせる材料の1つ)です。
 　
 フィトクロムは、とくに赤い光によく反応します。暗期中断の実験でも、赤い光を当てたときに、花をつくるのがいちばん強くおさえられます。
 　
@@ -103,9 +103,9 @@
 　
 植物は、光のセンサーと体内時計を組み合わせて、夜の長さを測っていると考えられています。
 　
-ただ、くわしいしくみは、まだ全部は分かっていません。どの遺伝子がどう働くのか、今も研究が続いています。
+ただ、くわしいしくみは、まだ全部は分かっていません。どの遺伝子(体のつくりやはたらきを決める設計図のようなもの)がどう働くのか、今も研究が続いています。
 　
-夜が十分に長くなると、葉から枝の先へ、「花をつくろう」という合図が送られます。この合図のもとになる物質は、「フロリゲン」と呼ばれています。
+夜が十分に長くなると、葉から枝の先へ、「花をつくろう」という合図が送られます。この合図を伝える物質は、「フロリゲン」と呼ばれています。
 　
 ## おうちで、もう一度赤くするには
 　
@@ -125,7 +125,7 @@
 　
 ポインセチアを育てて売る人も、夜の長さを調整しています。
 　
-テキサスA&M大学の生産者向けガイドでは、売りたい日から逆算して、暗くし始める日を決める方法が説明されています。
+テキサスA&M大学の生産者向けガイドでは、売りたい日から何週間前かを数えもどして、暗くし始める日を決めます。
 　
 ## 夜に明かりをつけて、咲くのをおくらせる「電照菊」
 　
@@ -143,7 +143,7 @@
 　
 苞が花びらのように見える植物は、ポインセチアだけではありません。
 　
-たとえば、5月から7月ごろに白い花を咲かせるドクダミ。白い4枚の花びらのように見えるものは、苞です。
+たとえば、5月から7月ごろに、白い花のようなものをつけるドクダミ。白い4枚の花びらのように見えるものは、苞です。
 　
 本当の花は、真ん中に立っている穂のような部分です。小さな花が、たくさん集まっています。
 　
@@ -169,7 +169,7 @@
 　
 アメリカの大学の研究などから、命にかかわるような強い毒はないと考えられています。うわさは、言いすぎだったのです。
 　
-ただ、食べ物ではないので、口に入れてはいけません。
+ただ、食べ物ではないので、口に入れてはいけません。食べると、おなかの調子が悪くなることもあります。
 　
 また、茎や葉が折れると、白い汁が出てきます。この汁が肌につくと、かぶれる人がいます。
 　
@@ -204,7 +204,6 @@
 - Purdue University「Reflowering Poinsettias」(Indiana Yard and Garden) https://www.purdue.edu/hla/sites/yardandgarden/reflowering-poinsettias/
 - Purdue Extension「Managing Photoperiod in the Greenhouse」(HO-253-W) https://www.extension.purdue.edu/extmedia/HO/HO-253-W.pdf
 - Oregon State University Extension「How to keep poinsettias blooming year after year」 https://extension.oregonstate.edu/news/how-keep-poinsettias-blooming-year-after-year
-- Zhang & Runkle, HortScience 54(2)(ポインセチアの限界日長についての論文) https://journals.ashs.org/view/journals/hortsci/54/2/article-p323.xml
 - Nitarska et al.「The rare orange-red colored Euphorbia pulcherrima cultivar 'Harvest Orange' shows a nonsense mutation in a flavonoid 3'-hydroxylase allele expressed in the bracts」BMC Plant Biology 18:216(2018) https://link.springer.com/article/10.1186/s12870-018-1424-0
 - LibreTexts Biology(Kimball's Biology)「16.4E: Photoperiodism and Phytochrome」 https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/16%3A_The_Anatomy_and_Physiology_of_Plants/16.04%3A_Plant_Development_-_Fundamentals/16.4E%3A_Photoperiodism_and_Phytochrome
 - 『Life: The Science of Biology』第11版 37章「Night length is a key photoperiodic cue that determines flowering」 https://digfir-published.macmillanusa.com/life11e/life11e_ch37_16.html
@@ -255,8 +254,6 @@
 　
 ※ ポインセチアが短日植物で、夜の長さが花をつくることと苞の色の変化の引き金になることは、アラスカ大学フェアバンクス校の記事に基づきます。同じ記事は、メキシコや中央アメリカが原産で、変化を始めるには1日に約12時間以上の暗い時間が必要だとしています。
 　
-※ HortScience の論文(Zhang & Runkle)は、ポインセチアの限界日長を約12時間20分(夜の長さで約11時間40分)としています。
-　
 ※ 短日植物が測っているのは昼の長さではなく、とぎれずに続く暗い時間(夜)の長さであることは、LibreTexts(Kimball's Biology)と『Life: The Science of Biology』の解説に基づきます。Kimball's Biology は、「短日」という呼び名は実態に合っていないと述べています。
 　
 ※ 長い夜のとちゅうに短い光を当てると短日植物が花をつくらなくなること(暗期中断、英語では night break)、その効果が赤い光でいちばん強く、遠赤色光で打ち消されることから、夜の長さの測定にフィトクロムが関わると分かったことは、新潟大学の解説と LibreTexts に基づきます。「暗期中断」という言い方は、茨城県などの試験研究の資料で使われているものです。
@@ -296,6 +293,8 @@
 ※ 「猛毒」といううわさが言いすぎであることは、オハイオ州立大学の研究(1971年、ラットに大量に与えても中毒の症状が出なかった)を紹介する同大学の記事、アイオワ州立大学、ミズーリ大学の解説に基づきます。米国国立医学図書館の MedlinePlus も、毒のある植物とは考えられていないとしています。
 　
 ※ アイオワ州立大学の解説は、それでも食べるものではなく、小さな子どもやペットから遠ざけるよう勧めています。
+　
+※ 「食べると、おなかの調子が悪くなることもあります」は、MedlinePlus の、食べると吐き気やおう吐が起こることがある、という説明に基づきます。
 　
 ※ 茎や葉が折れると出る白い汁で、肌がかぶれる人がいることは、アイオワ州立大学とノースカロライナ州立大学の解説に基づきます。さわったあとに目をこすらないよう注意することは、CDC の資料に基づきます。
 　
