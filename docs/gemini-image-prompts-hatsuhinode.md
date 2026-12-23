@@ -78,9 +78,9 @@
 |---|---|
 | プロフィールアイコン | ✅ 既存の `profile/icon.png` をそのまま流用。作り直さない |
 | 記事カバー(`covers/hatsuhinode.png`、1280×670) | ✅ 生成済み(2026-12-23)。画像編集なし(JPEG を PNG に変換、生成画像が1280×670)。タイトルは6行版で確定タイトルと一字一句一致(「?」は全角に見える)。右は日の出と岬(がけ)と海。太陽は水平線にあり、顔のある人物はいない |
-| 解説イラスト1(`illustrations/hatsuhinode-01.png`、2つの岬の位置と時刻) | 🟨 PIL で試作済み(`hatsu/out/`)。`check_figs.py` 合格。オーケストレーターの確認後に `illustrations/` へ配置 |
-| 解説イラスト2(`illustrations/hatsuhinode-02.png`、冬の地球と朝の境目+拡大図) | 🟨 同上 |
-| 解説イラスト3(`illustrations/hatsuhinode-03.png`、季節の3つの比較) | 🟨 同上 |
+| 解説イラスト1(`illustrations/hatsuhinode-01.png`、2つの岬の位置と時刻) | ✅ PIL で作図・配置済み(2026-12-23)。`check_figs.py` 合格 |
+| 解説イラスト2(`illustrations/hatsuhinode-02.png`、冬の地球と朝の境目+拡大図) | ✅ 同上 |
+| 解説イラスト3(`illustrations/hatsuhinode-03.png`、季節の3つの比較) | ✅ 同上。十字の「東」は、矢印に重ならない位置へずらした |
 
 ---
 
@@ -450,7 +450,7 @@ def fig3():
         C.line([(px - 160, 630), (px + 160, 630)], TEAL_L, 3)
         C.text((px, 655), '日本で早い方角', 28, bold=False)
         o = (px, 748)
-        compass(o, C, 42, 24, east_dy=-40 if abs(arr) < 1 else 0)  # 春分・秋分は矢印が東に重なるので上へ
+        compass(o, C, 42, 24, east_dy=-40 if abs(arr) < 1 else (-18 if arr > 0 else 18))  # 矢印が「東」に重ならないようにずらす
         t = math.radians(arr)
         C.arrow(o, (o[0] + 90 * math.cos(t), o[1] + 90 * math.sin(t)), TERRA, 14, 34, edge=BROWN)
         C.circle(o, 7, fill=BROWN)
