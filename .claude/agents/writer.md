@@ -58,6 +58,7 @@ for s in long_ones[:5]: print(' -', s.strip()[:80])
   python3 -c "import sys,re;t=open(sys.argv[1]).read();b=''.join(l for l in t.splitlines() if not l.lstrip().startswith(('#','※','📎')));print('chars:',len(re.sub(r'\s','',b)))" article.md
   ```
 - **どこに解説イラストが要りそうか、執筆時にメモを残す**(`illustrator` に渡す)。
+  **📎マーカーは3か所を基本とする**(記事内の解説イラストは3枚が基本。CLAUDE.md「カバー画像・解説イラスト」参照)。
   `📎(ここに illustrations/<ファイル名> を挿入: 音波が近づく/遠ざかるときの波の間隔の違い)` のように、
   ファイル名が未定の段階でも 📎 記法で本文中に残す。**`illustrator` が画像を作った後、ファイル名を実際の
   パスに更新する。この 📎 行は note に貼り付ける前に必ず実画像へ差し替える**(`note-qa` が残存を確認する)。
