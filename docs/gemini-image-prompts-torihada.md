@@ -1,7 +1,11 @@
 # Gemini用 画像生成プロンプト集
 
 **注記**: この文書中の「本文◯行目」「◯行目の📎」は、作成時点(整形前、2026-12-23)の `articles/torihada.md` の行番号。整形後は `articles/torihada.paste-guide.md`(`note-formatter` が作成予定)を正とする。
-**本文での登場順**: イラスト1(`-01`、皮ふの断面の比較)が先(56行目)、イラスト2(`-02`、ネコ・スズメ・人の腕の比較)が後(88行目)。ファイル名の番号と本文の順番は一致している。
+**行番号のずれ(イラスト3の追加、2026-12-23)**: 記事内イラストを3枚にするオーナー指示(CLAUDE.md「カバー画像・解説イラスト」)により、本文の71行目(全角スペースの行)の直後に、イラスト3の📎(72行目)と全角スペースの行(73行目)の**2行を足した**。
+そのため、**この文書で「本文72行目」以降を指している行番号は、いまの本文では2行後ろ(+2)**になる(例: イラスト2の📎は、文書中の「88行目」が、いまの本文では90行目)。71行目までの行番号は変わらない。
+イラスト3の節(「4. 解説イラスト3」)だけは、**追加後の行番号**で書いている(節の中でも明記)。
+**本文での登場順**: イラスト1(`-01`、皮ふの断面の比較、56行目)→ **イラスト3**(`-03`、寒さ・こわさ→交感神経→鳥肌の流れ図、追加後の72行目)→ イラスト2(`-02`、ネコ・スズメ・人の腕の比較、追加後の90行目)。
+**ファイル名の番号と本文の順番は一致していない**(`-03` は `-01` と `-02` のあいだに入る)。`-03` を後から足したためで、ファイル名は変えない。貼り付けのときは📎マーカーの位置にしたがう。
 
 **案件**: note ブランド「せんせいのふしぎノート」記事「寒いと、なぜ鳥肌が立つの?」(`articles/torihada.md`)用イラスト一式
 **確定タイトル**: 「寒いと、なぜ鳥肌が立つの? 毛がふさふさだったころの「名残」とされるけれど、マウスでは毛を生やす仕組みにもつながっていた」(60字、空白を除くと59字。コードで計数し、本文2行目と一致することも確認。「?」と直後のスペースは半角)
@@ -15,7 +19,7 @@
   左右・上下・コマの指定も見出し語ではなく、ふつうの英文の中で書いている。色コードも小文字で書き、「色コードは画像に書かない」と明記している。
 - 各プロンプトの最後に「画像に描いてよい文字は次の日本語だけ」と列挙し、それ以外の文字・英語・数字・色コードを禁止している。
 - プロンプト本文の数字が画像に紛れ込まないよう、**ラベル以外の数(比率・大きさ・角度・余白・本数・個数など)はすべて英単語で書き**、
-  アラビア数字は色コードの中にしか出てこないようにしている。**この記事の画像には、カバー・イラスト1・イラスト2とも数字を1つも描かない**
+  アラビア数字は色コードの中にしか出てこないようにしている。**この記事の画像には、カバー・イラスト1・イラスト2・イラスト3とも数字を1つも描かない**
   (確定タイトルにも数字は無い)。ラテン文字も1つも許可していない(本文28行目の「goose flesh」「goose bumps」も描かない)。
 - **カバーのタイトル(60字)の改行と文字の大きさを、コードで検討した**(IPAゴシックで 1280×670 に仮に組んで測定。仮組みは scratchpad のみで、リポジトリには置いていない)。
   条件: 左の文字エリア=画像幅の約60%(右のパネルは約36%)、左余白5%・パネルとの間24px、上下余白8%、行間は文字の高さの0.3倍。
@@ -52,6 +56,12 @@
   8. **ふるえの線を描かない(全画像)。**本文126〜136行目で「寒いときのふるえは、鳥肌とは別の仕組み」と説明しているため、腕・ネコ・スズメのまわりに**ぶるぶるの線・振動の線を描かない**
      (描くと、鳥肌とふるえを同じものと読める)。
   9. **顔のある人物を描かない(全画像)。**人の体は**腕の一部だけ**で、コマ・パネルの左右のふちで切れていて、手・指・ひじ・肩は出さない(指は生成AIが本数を間違えやすいため、手も出さない)。
+  10. **本文の確からしさを超えない(イラスト3)。**流れ図の入口は**「寒いとき」「こわいとき」の2つだけ**にする。本文66〜68行目は「寒いときも、こわいときも、このスイッチが入ります」と言い切っているが、
+     感動の鳥肌は本文142行目(追加後は144行目)で「交感神経の働きと関係があると考えられています。けれど、くわしい仕組みは、まだはっきり分かっていません」としているので、
+     **感動・音楽・音符・3枚目のカードを描かない**(寒さ・こわさと同じ確かさの矢印に見えるため)。点線の矢印や「?」で入れる案も考えたが、
+     小学生には「点線=まだ分からない」の区別が伝わりにくく、題の「同じスイッチ」と並ぶと同じ確かさに読まれやすいので、入れないことにした。
+     **マウスの研究の幹細胞・リボンのように巻きつく神経・新しく生える毛も描かない**(イラスト1と同じ。本文の範囲を超えるうえ、人では確かめられていないため)。
+     **スイッチが入ったときのほかの変化(本文64行目「心臓がどきどき」)も描かない**(この図は鳥肌までの道すじに絞るため。心臓の絵は、こわい・痛いの印象にもなりやすい)。
 - **📎マーカーから変えた点(理由つき。`writer`/`note-qa` の確認対象)**:
   - **イラスト1にテントのポールとロープのたとえ図は添えない**(マーカーでは「添えてもよい」の任意)。たとえのロープは**皮ふの上に出たポール(毛)**を引く形だが、
     立毛筋は**皮ふの中の根もと**を引くため、引く向きが左右逆に見える。小さな図を並べると「筋肉が毛の、皮ふより上の部分を引く」と誤読されやすいので、断面図だけにした。
@@ -71,16 +81,38 @@
   - **イラスト2のスズメは小枝に止まらせる**(本文36行目「冬の公園」。宙に浮いた丸い玉に見えないように。木・雪は描かない)。
   - **カバーのパネル**は、本文冒頭(4〜8行目)の「腕がぶつぶつ、うぶ毛がぴんと立つ」を、腕の一部の横からの絵で示す。寒さの目印に小さな雪の結晶を5つほど添える
     (本文は「冬の朝」で雪とは書いていないが、冬・寒さを示す記号として使う。冬の野菜の記事のカバーと同じ扱い)。マウス・祖先・ネコ・断面図はカバーに描かない。
+- **イラスト3(`-03`、後から追加)の決め方(理由つき。`writer`/`note-qa` の確認対象)**:
+  - **何を図にするか**: 冒頭の問い(本文12行目「寒さと、こわさと、感動。まるでちがう場面なのに、どうして同じぶつぶつができるのでしょう」)への答えが、
+    本文66〜68行目「寒いときも、こわいときも、このスイッチが入ります。すると交感神経から立毛筋へ、合図が届くのです」「寒さも、こわさも、同じスイッチにつながっている。だから、ちがう場面でも同じぶつぶつができる」。
+    イラスト1は「神経→筋肉→毛が立つ」の皮ふの中の仕組み、イラスト2は動物と人の比較で、**「ちがう場面(入口)が、1つのスイッチに集まる」ところを示す図がまだ無い**ため、これを3枚目にした。
+  - **候補にして見送った案**: 「ふるえと鳥肌は別の仕組み」の比較(本文124〜136行目)。本文の言葉だけで区別がはっきり書けていること、
+    ふるえを絵にするとふるえの線が要り、全画像共通の「ふるえの線を描かない」(上の8)と食い違って、鳥肌とふるえが同じものに見える危険があることから、見送った。
+  - **入口は2つ、スイッチは1つ、出口は1つ**: 左に「寒いとき」「こわいとき」のカード、まん中に交感神経のスイッチ、右に鳥肌が立った腕の一部。感動は入れない(上の10)。
+  - **交感神経は「スイッチ」の絵で表す**(本文64行目「体の「がんばるスイッチ」のような神経」。たとえは書き手によるもの〈※206行目、追加後は208行目〉)。
+    たとえの絵だけだと電気の部品に見えるので、**スイッチの上に「交感神経」、下に「(がんばるスイッチ)」と両方書く**。スイッチの板はディープティール(イラスト1で交感神経に使った色)。
+    スイッチは、つまみが上に倒れた「入っている」状態の1つだけ。「ON」「OFF」などの英字は書かない。
+  - **「こわいとき」のカードの目印は、びっくりを表すとげとげの形(テラコッタ)だけ**。本文10行目の「こわい話」から、おばけ・暗い部屋・こわがる人の顔を描かない(上の7・9)。
+    「!」は文字として描かれると許可外の記号になるので、とげとげの中には何も描かない。
+  - **「寒いとき」のカードは淡ティール(冷たい空気)に雪の結晶3つ**(カバーと同じ雪の描き方。本文には雪の記述は無いが、寒さの記号として使う)。
+  - **出口の矢印は「立毛筋へ/合図が届く」**(本文66行目)。ディープティールの太い矢印(イラスト1の「縮め!」の合図と同じ色)。腕の外側の絵には筋肉が見えないので、
+    矢印は腕のパネルのふちで止め、筋肉は描かない(仕組みの中身はイラスト1が受け持つ)。
+  - **右の腕は、カバー・イラスト2と同じ描き方**(淡ティールのパネル、クリームの腕、ぶつぶつのてっぺんから毛が1本ずつ)。見出しは「鳥肌が立つ」。
+  - **題は「寒さも、こわさも、同じスイッチ」**(本文68行目の前半)。
+  - **入口の2本の矢印はダークブラウン**、出口の1本はディープティール(合図)。入口の矢印には文字をつけない。
+  - 📎マーカーの文言(本文72行目)は、イラスト担当がこの節の決め方に合わせて書いた。本文のほかの文は変えていない。
 - **皮ふ・毛・筋肉・神経・空気・動物の色の扱い(決定事項)**: ブランドの4色パレットだけを使い、**肌色(ピンク・ベージュ・ピーチ等)は新しく使わない**。
   - **皮ふ(腕の外側・断面の中)= クリーム `#fbf3e4`+ダークブラウンの線**(既出「指のしわ」の記事の指と同じ扱い。特定の肌の色を連想させないため)。
   - **人の毛(うぶ毛)= ダークブラウンの細い線**。**毛の根もと(イラスト1だけ)= クリームの細いふくろ+ダークブラウンのふち**(中を毛の線が通り、下の端は少しふくらんだ丸)。
   - **立毛筋(イラスト1だけ)= テラコッタオレンジ `#e08454` の紡錘形(まん中が太く両端が細い)+ダークブラウンの線**。すじ・繊維の模様は描かない。**イラスト1でテラコッタを使うのは立毛筋だけ**。
-  - **交感神経と「縮め!」の合図の矢印(イラスト1だけ)= ディープティール `#3a6960`**。
-  - **空気 = 淡ティール `#92b5ab`**(イラスト1の皮ふより上、イラスト2のコマの中、カバーのパネルの中、イラスト2のスズメの羽毛の中の小さな丸)。
+  - **交感神経と「縮め!」の合図の矢印(イラスト1)= ディープティール `#3a6960`**。
+  - **交感神経のスイッチの板と、「立毛筋へ/合図が届く」の矢印(イラスト3)= ディープティール**。スイッチのつまみはクリーム(ダークブラウンのふち)、つまみの溝はダークブラウン。
+  - **「こわいとき」のとげとげの形(イラスト3だけ)= テラコッタオレンジ+ダークブラウンの線**。「寒いとき」のカード = 淡ティール、「こわいとき」のカード = クリーム(どちらもダークブラウンのふち)。
+    入口の2本の矢印(イラスト3)= ダークブラウン。
+  - **空気 = 淡ティール `#92b5ab`**(イラスト1の皮ふより上、イラスト2のコマの中、カバーのパネルの中、イラスト2のスズメの羽毛の中の小さな丸、イラスト3の腕のパネルの中と「寒いとき」のカード)。
     皮ふ(クリーム)と空気(淡ティール)を色で分けるため、断面図のコマの上の部分を淡ティールで塗る。
   - **ネコ(イラスト2だけ)= テラコッタオレンジの毛+クリームの口もと・胸**。しま・ぶち模様なし。
   - **スズメ(イラスト2だけ)= 頭の上・背中・つばさが陰影色 `#bf673c`(つばさにダークブラウンの短いしま)、ほお・おなかがクリーム、ほおの小さな点とのどの小さな模様がダークブラウン**。
-  - **雪の結晶(カバーだけ)= クリーム+細いダークブラウンの線**。
+  - **雪の結晶(カバーとイラスト3の「寒いとき」のカード)= クリーム+細いダークブラウンの線**。
   - **黄色(マスタードイエロー `#E0B84C`)はポインセチアの記事だけの例外なので、この記事では使わない。**
 - 矢印・引き出し線は「どこから出て、どこで終わるか」を具体的に書いている。
 - カバーのタイトルは6行の改行位置を具体的に指定し、上端の余白と、右側のパネル(腕の一部)との非重複を明記している。
@@ -97,7 +129,8 @@
   交感神経・合図の矢印=ディープティール、ネコ=テラコッタ+クリーム、スズメ=陰影色+クリーム+ダークブラウン、雪=クリーム、線・文字=ダークブラウン。
   ピンク・ピーチ・ベージュなどの肌色、赤・白・灰色・黒・水色・空色・青・緑・黄色・紫・グラデーション・光のぼかし・毛並みや肌の質感など、新しい色は使わない。
 - マウス・ネズミ・実験室・顕微鏡・試験管・虫めがね・温度計・時計・カレンダー・ふとん・ベッド・服・そで・ダウンジャケット・テント・ロープ・音符・スピーカー・ヘッドホン・からあげ・ガチョウ・
-  太陽・月・雲・木・建物・地図・旗・ロゴなど、指定していないものは描かない。小枝はイラスト2のスズメの足もとだけ、雪はカバーのパネルだけ。
+  太陽・月・雲・木・建物・地図・旗・ロゴなど、指定していないものは描かない。小枝はイラスト2のスズメの足もとだけ、雪はカバーのパネルとイラスト3の「寒いとき」のカードだけ。
+  スイッチはイラスト3のまん中の1つだけ(電球・電線・コード・電池・コンセント・電気の火花は描かない)。心臓・ハートの形・感動の場面・音符・こわがる人の顔もイラスト3に描かない。
 
 ---
 
@@ -109,6 +142,7 @@
 | 記事カバー(`covers/torihada.png`、1280×670) | ⬜ 未生成。プロンプト作成済み |
 | 解説イラスト1(`illustrations/torihada-01.png`、皮ふの断面を左右に並べた比較。左=ふつうのとき〈毛がななめにねて、立毛筋はゆるんでいる〉、右=鳥肌のとき〈交感神経の合図で立毛筋が縮み、毛が立ち、根もとのまわりの皮ふが盛り上がる〉) | ⬜ 未生成。プロンプト作成済み |
 | 解説イラスト2(`illustrations/torihada-02.png`、毛を逆立てたネコ・ふくらんだスズメ・鳥肌が立った人の腕の比較) | ⬜ 未生成。プロンプト作成済み |
+| 解説イラスト3(`illustrations/torihada-03.png`、「寒いとき」「こわいとき」→ 交感神経のスイッチ → 鳥肌が立った腕の流れ図。本文ではイラスト1と2のあいだ) | ⬜ 未生成。プロンプト作成済み |
 
 生成後、下記「生成後のチェックリスト」に沿ってサイズ・内容をコードと目視で検証し、Opus QA(`note-qa`)にかけること。
 
@@ -123,11 +157,12 @@
 Flat, warm, friendly children's educational illustration in the style of a Japanese picture book for elementary school children. Simple flat shapes with soft rounded corners and clean vector-like lines with a dark brown outline (#483628). No photorealism. Circles must be truly round, straight lines must be truly straight, and all sizes, lengths, angles and positions must keep exactly the proportions given in this prompt. Use only these colors: cream background (#fbf3e4), terracotta orange (#e08454) with its shadow tone (#bf673c), deep teal (#3a6960) with its light tone (#92b5ab), and dark brown (#483628) for outlines and text. Do not introduce any other colors such as pink, peach, beige, tan or any other skin tone, red, white, gray, black, light blue, sky blue, blue, green, yellow, mustard or purple, and do not use gradients, glows, sparkles, soft shading, skin textures, fur textures or transparency that create new colors. The color codes are instructions for you only; never write color codes into the image, and never write any letters or numbers other than the text that is explicitly allowed at the end of this prompt. The colors have fixed meanings in this picture. Human skin, both the outside of a forearm and the inside of a cut through the skin, is always flat cream with a dark brown outline, never pink, peach, beige or any skin tone, so that it does not suggest any particular skin color. Human hairs are always thin dark brown lines. Air, wherever it is drawn as a colored area or as small pockets of air, is always flat light teal. A muscle, only where this prompt asks for one, is always a plain flat terracotta orange spindle shape with a dark brown outline, with no stripes, no fibers and no texture. A nerve, only where this prompt asks for one, is always a thin flat deep teal line. Whenever a cat appears, draw it as one cute, simple, round picture-book cat that does not look like any particular real breed: one flat terracotta orange coat with no stripes, spots or patches, a cream muzzle and a cream chest, two upright pointed ears, two simple round dark brown dot eyes, a tiny dark brown nose, a small closed mouth with no teeth and no tongue, exactly four legs with soft round paws and no claws, and one tail; it wears no collar. Whenever a sparrow appears, draw it as one cute, simple, round picture-book Eurasian tree sparrow, the common sparrow of Japan: a shadow-tone (#bf673c) cap on the top of its head, a shadow-tone back and wings with a few short dark brown stripes, cream cheeks with one small dark brown spot on the cheek, a small dark brown patch under the beak, a cream belly, a short dark brown beak, two simple round dark brown dot eyes, a calm, content expression, two thin dark brown legs and a short tail. Snowflakes, only where this prompt asks for them, are small simple six-armed cream snowflakes with a thin dark brown outline. Do not draw any person's face, head, body, hand, wrist, fingers, elbow, shoulder or legs anywhere: the only human body part allowed is a piece of a forearm where this prompt asks for one, and it is always cut off by the sides of its frame or panel at both ends. The mood is calm, gentle and cheerful, suitable for children, and nothing should look scary, painful or sick: no needles, no wounds, no blood, no red or irritated skin, no rash, no pimples, no hissing, no bared teeth, no fangs, no claws, no angry faces, no flattened ears, no ghosts, no monsters and no dark scenes. Never draw shaking lines, trembling lines, motion lines or shivering marks around an arm, a cat or a bird. Never give a hair, a muscle, a nerve, the skin or anything other than the cat and the sparrow a face, eyes or a mouth: this is a science picture, not a character picture. Never draw sweat glands, oil glands, blood vessels, blood, fat, skin layers, cells, stem cells, seeds, nerves wrapped like ribbons around anything, new hairs sprouting, or any other part inside the skin that this prompt does not ask for. Do not draw mice, rats, laboratories, microscopes, test tubes, magnifying glasses, thermometers, clocks, calendars, futons, beds, clothes, sleeves, down jackets, tents, poles, ropes, music notes, speakers, headphones, fried chicken, geese, the Sun, the Moon, clouds, trees, buildings, maps, flags, logos, or anything else that this prompt does not ask for; a single twig is allowed only where this prompt asks for it.
 ```
 
-色の使い分け(3枚で統一): 背景=クリーム、皮ふ(腕の外側・断面の中)=クリーム+ダークブラウンの線、人の毛=ダークブラウンの細い線、
+色の使い分け(カバーとイラスト1〜3の4枚で統一): 背景=クリーム、皮ふ(腕の外側・断面の中)=クリーム+ダークブラウンの線、人の毛=ダークブラウンの細い線、
 毛の根もと=クリームの細いふくろ+ダークブラウンのふち、立毛筋=テラコッタの紡錘形+ダークブラウンの線、交感神経・合図の矢印=ディープティール、
 空気(断面図の皮ふより上・イラスト2のコマの中・カバーのパネルの中・スズメの羽毛の中の小さな丸)=淡ティール、ネコ=テラコッタ+クリームの口もと・胸、
 スズメ=陰影色の頭の上・背中・つばさ+クリームのほお・おなか+ダークブラウンの点・しま・くちばし・足、小枝=ダークブラウン、雪=クリーム、
-引き出し線・枠=ダークブラウン、文字=ダークブラウン。
+交感神経のスイッチの板(イラスト3)=ディープティール、スイッチのつまみ=クリーム、「こわいとき」のとげとげの形(イラスト3)=テラコッタ、
+入口の矢印(イラスト3)=ダークブラウン、引き出し線・枠=ダークブラウン、文字=ダークブラウン。
 
 ---
 
@@ -342,13 +377,93 @@ All Japanese text must be crisp, correctly formed characters in dark brown, larg
 
 ---
 
+## 4. 解説イラスト3: 寒さも、こわさも、同じスイッチ(流れ図)(`illustrations/torihada-03.png`)
+
+**この節の行番号は、イラスト3の📎を足した後の `articles/torihada.md` の行番号**(冒頭の注記を参照。71行目までは追加前と同じ)。
+
+本文該当箇所: 72行目の📎(「合図を出すのは「交感神経」」節の末尾、「立毛筋は、ふつうは自分の意思では動かせません。「鳥肌を立てよう」と思わなくても、勝手に立ってしまうのは、そのためです。」の直後)。
+本文での順番は、イラスト1(56行目)とイラスト2(90行目)のあいだ。マーカーの文言:
+「左から右への流れ図。左に2枚のカードを上下に並べる。上=「寒いとき」〈雪の結晶〉、下=「こわいとき」〈びっくりを表すとげとげの形。おばけ・人の顔は描かない〉。2枚のカードから出た矢印が、まん中の1つのスイッチ=「交感神経(がんばるスイッチ)」に集まる。スイッチから「立毛筋へ合図が届く」矢印が右へのび、右に、うぶ毛が立ってぶつぶつになった腕の一部〈「鳥肌が立つ」〉。題は「寒さも、こわさも、同じスイッチ」。感動の鳥肌は、くわしい仕組みがまだはっきり分かっていないため、この図には入れない」
+
+本文との対応:
+- 冒頭の問い: 寒さと、こわさと、感動。まるでちがう場面なのに、どうして同じぶつぶつができるのか(本文12行目)。
+- 立毛筋に「縮め!」と合図を出しているのは交感神経(本文60〜62行目)。交感神経は、体の「がんばるスイッチ」のような神経(本文64行目。たとえは書き手によるもの、※208行目)。
+- 寒いときも、こわいときも、このスイッチが入る。すると交感神経から立毛筋へ、合図が届く(本文66行目)。寒さやこわさで立毛筋が縮んで鳥肌が立つことは、辞典の語義に基づく(※206行目)。
+- 寒さも、こわさも、同じスイッチにつながっている。だから、ちがう場面でも同じぶつぶつができる(本文68行目)。→ **題「寒さも、こわさも、同じスイッチ」**。
+- 立毛筋が縮むと毛がまっすぐ立ち、毛の根もとのまわりの皮ふが盛り上がる(本文52〜54行目)。→ 右の腕の、ぶつぶつのてっぺんから立つ毛。
+- **描かないもの**: 感動の鳥肌(本文144行目「くわしい仕組みは、まだはっきり分かっていません」)、心臓のどきどき(本文64行目。この図は鳥肌までの道すじに絞る)、
+  皮ふの中の立毛筋(イラスト1が受け持つ)、マウスの研究の幹細胞(本文110〜124行目)、ふるえ(本文126〜138行目。別の仕組み)。
+
+**重要(科学的な正確さ・本文の確からしさを超えない)**:
+- **入口は「寒いとき」「こわいとき」の2つだけ(最重要)**: 3枚目のカード・感動・音楽・音符・ハート・点線の矢印・「?」を描かない。
+- **スイッチは1つ(最重要)**: 2枚のカードの矢印が、**同じ1つのスイッチ**に集まる。カードごとに別のスイッチ・別の道すじにしない(本文68行目「同じスイッチ」と食い違うため)。
+- **矢印の向き(最重要)**: 入口の2本は**カード → スイッチ**、出口の1本は**スイッチ → 腕のパネル**。逆向き・カードどうしをつなぐ・腕からスイッチへ戻る矢印にしない。出口の矢印は1本で、途中で分かれない。
+- **交感神経の名前とたとえを両方書く(最重要)**: スイッチの上に「交感神経」、下に「(がんばるスイッチ)」。たとえだけの絵だと、体の中に電気のスイッチがあるように読まれるため。
+  電球・電線・コード・電池・電気の火花・「ON」「OFF」の英字を描かない。
+- **こわくしない(最重要)**: 「こわいとき」のカードは、テラコッタのとげとげの形だけ。おばけ・暗い部屋・こわがる人の顔・目・口・爆発・炎・稲妻を描かない。
+- **右の腕(最重要)**: パネルの左右のふちで切れた腕の一部。手・指・ひじ・顔を描かない。毛は**ぶつぶつのてっぺんから1本ずつまっすぐ上へ**。ふるえの線を描かない。
+
+```
+A landscape illustration with a four to three aspect ratio and a plain cream background. It is a simple, friendly picture-book diagram for children that shows, from left to right, how two different situations, feeling cold and feeling scared, both turn on the same single switch in the body, and how that switch makes goosebumps appear on the arm. It is not a technical or medical chart: there are no axes, no grids, no scales, no tick marks, no step numbers and no numbers anywhere.
+
+At the very top of the image, centered, write 「寒さも、こわさも、同じスイッチ」 in bold dark brown.
+
+Below the title, the picture has three parts in one row: a left column with two cards, one switch in the middle, and one panel with a piece of forearm on the right.
+
+The left column occupies roughly the left quarter of the image width. In it, draw two rounded rectangle cards of exactly the same size, one above the other, with a clear gap between them and with their left and right edges exactly lined up, each with a thick dark brown outline. The upper card is filled with flat light teal (#92b5ab), like cold air. At the top of the upper card, inside it, write 「寒いとき」 in bold. Below this text, inside the upper card, draw three small cream snowflakes, spread out and not touching each other, the text or the card's outline. The lower card is filled with flat cream. At the top of the lower card, inside it, write 「こわいとき」 in bold. Below this text, inside the lower card, draw one simple spiky shape like a small star-shaped burst with about ten short, even points, filled with flat terracotta orange (#e08454) with a dark brown outline, like the mark that picture books draw next to someone who is startled. It is one closed flat shape with nothing written or drawn inside it; it is not an explosion, not fire, not lightning and not a group of lines. The lower card has no ghost, no monster, no dark room, no person, no face, no eyes and no mouth.
+
+In the middle of the image, slightly left of the center, draw one large, simple wall switch seen from the front: a tall rounded rectangle plate about three twentieths of the image width wide and about one third of the image height tall, filled with flat deep teal (#3a6960) with a thick dark brown outline. In the middle of the plate there is one tall vertical dark brown slot, and in the slot there is one cream lever with a dark brown outline that is pushed up to the top of the slot, which shows that the switch is turned on. The switch has no face, no letters, no light, no light bulb, no wires, no cord, no plug, no battery and no sparks. Just above the switch plate, centered on it, write 「交感神経」 in bold. Just below the switch plate, centered on it, write 「(がんばるスイッチ)」.
+
+From the right edge of the upper card, draw one straight thick dark brown arrow going down and to the right, ending with its arrowhead touching the upper part of the left side of the switch plate. From the right edge of the lower card, draw one straight thick dark brown arrow going up and to the right, ending with its arrowhead touching the lower part of the left side of the switch plate. The two arrows start from the two different cards and meet at the one switch. These two arrows have no labels, and there is no arrow or line between the two cards.
+
+On the right side of the image, occupying roughly the right three tenths of the image width, draw one tall rounded rectangle panel with a flat light teal fill and a thick dark brown outline, about as tall as the switch plate or a little taller. Just above the panel, centered on it, write 「鳥肌が立つ」 in bold. Inside the panel, a little below its middle, draw a close-up of a piece of a human forearm seen from the side: one wide horizontal band of flat cream skin with a dark brown outline, about one fifth of the panel's height thick, crossing the panel from its left side to its right side, cut off by the panel's outline at both ends, so that no hand, wrist, fingers, elbow or any other part of the person is shown. Along the top edge of the arm, draw about six small, smooth, rounded bumps, evenly spaced, each a low gentle dome in the same cream as the arm and outlined by the same dark brown line. From the very top of each bump, exactly one short, thin, dark brown hair stands straight up, about as tall as two bumps are wide. Each hair comes out of the center of its own bump: there are no hairs between the bumps and no bumps without a hair. The bottom edge of the arm is one smooth straight line with no bumps and no hairs. The bumps are soft and calm, not red, not sore and not like a rash.
+
+From the right edge of the switch plate, draw one straight, bold, horizontal deep teal arrow pointing to the right, ending with its arrowhead touching the left side of the right panel at about the height of the hairs on the arm: this is the signal from the switch. It is one simple straight arrow that does not split, not lightning, not sparks and not a zigzag. Just above this arrow, centered on it, write 「立毛筋へ」 on one line and 「合図が届く」 on the next line, small enough that this text does not touch the switch plate or the panel.
+
+Keep a clear empty margin above the title, below the lower card and the text under the switch, and at the left and right edges, about one twentieth of the image height, so that no text, card, switch, panel or arrow touches or is cut off by the edges. Text must not overlap the snowflakes, the spiky shape, the switch, the arm, the hairs or the arrows.
+
+Flat, warm, friendly children's educational illustration in the style of a Japanese picture book for elementary school children. Simple flat shapes with soft rounded corners and clean vector-like lines with a dark brown outline (#483628). No photorealism. Circles must be truly round, straight lines must be truly straight, and all sizes, lengths, angles and positions must keep exactly the proportions given in this prompt. Use only these colors: cream background (#fbf3e4), terracotta orange (#e08454) with its shadow tone (#bf673c), deep teal (#3a6960) with its light tone (#92b5ab), and dark brown (#483628) for outlines and text. Do not introduce any other colors such as pink, peach, beige, tan or any other skin tone, red, white, gray, black, light blue, sky blue, blue, green, yellow, mustard or purple, and do not use gradients, glows, sparkles, soft shading, skin textures, fur textures or transparency that create new colors. The color codes are instructions for you only; never write color codes into the image, and never write any letters or numbers other than the text that is explicitly allowed at the end of this prompt. The colors have fixed meanings in this picture. Human skin, both the outside of a forearm and the inside of a cut through the skin, is always flat cream with a dark brown outline, never pink, peach, beige or any skin tone, so that it does not suggest any particular skin color. Human hairs are always thin dark brown lines. Air, wherever it is drawn as a colored area or as small pockets of air, is always flat light teal. A muscle, only where this prompt asks for one, is always a plain flat terracotta orange spindle shape with a dark brown outline, with no stripes, no fibers and no texture. A nerve, only where this prompt asks for one, is always a thin flat deep teal line. Whenever a cat appears, draw it as one cute, simple, round picture-book cat that does not look like any particular real breed: one flat terracotta orange coat with no stripes, spots or patches, a cream muzzle and a cream chest, two upright pointed ears, two simple round dark brown dot eyes, a tiny dark brown nose, a small closed mouth with no teeth and no tongue, exactly four legs with soft round paws and no claws, and one tail; it wears no collar. Whenever a sparrow appears, draw it as one cute, simple, round picture-book Eurasian tree sparrow, the common sparrow of Japan: a shadow-tone (#bf673c) cap on the top of its head, a shadow-tone back and wings with a few short dark brown stripes, cream cheeks with one small dark brown spot on the cheek, a small dark brown patch under the beak, a cream belly, a short dark brown beak, two simple round dark brown dot eyes, a calm, content expression, two thin dark brown legs and a short tail. Snowflakes, only where this prompt asks for them, are small simple six-armed cream snowflakes with a thin dark brown outline. Do not draw any person's face, head, body, hand, wrist, fingers, elbow, shoulder or legs anywhere: the only human body part allowed is a piece of a forearm where this prompt asks for one, and it is always cut off by the sides of its frame or panel at both ends. The mood is calm, gentle and cheerful, suitable for children, and nothing should look scary, painful or sick: no needles, no wounds, no blood, no red or irritated skin, no rash, no pimples, no hissing, no bared teeth, no fangs, no claws, no angry faces, no flattened ears, no ghosts, no monsters and no dark scenes. Never draw shaking lines, trembling lines, motion lines or shivering marks around an arm, a cat or a bird. Never give a hair, a muscle, a nerve, the skin or anything other than the cat and the sparrow a face, eyes or a mouth: this is a science picture, not a character picture. Never draw sweat glands, oil glands, blood vessels, blood, fat, skin layers, cells, stem cells, seeds, nerves wrapped like ribbons around anything, new hairs sprouting, or any other part inside the skin that this prompt does not ask for. Do not draw mice, rats, laboratories, microscopes, test tubes, magnifying glasses, thermometers, clocks, calendars, futons, beds, clothes, sleeves, down jackets, tents, poles, ropes, music notes, speakers, headphones, fried chicken, geese, the Sun, the Moon, clouds, trees, buildings, maps, flags, logos, or anything else that this prompt does not ask for; a single twig is allowed only where this prompt asks for it. In this image, there is no cat, no sparrow, no twig, no cut through the skin, no muscle, no thin nerve line, no roots of hairs, no small air pockets, no heart, no music notes, no person and no face anywhere; the only snowflakes are the three in the upper card; the only switch is the one in the middle; the only terracotta orange is the spiky shape in the lower card; the only deep teal is the switch plate and the one arrow from the switch to the panel; and there is exactly one piece of forearm.
+
+All Japanese text must be crisp, correctly formed characters in dark brown, large enough for children to read. The only text allowed in the image is these Japanese words and sentences, each written exactly once: 「寒さも、こわさも、同じスイッチ」「寒いとき」「こわいとき」「交感神経」「(がんばるスイッチ)」「立毛筋へ」「合図が届く」「鳥肌が立つ」. The parentheses are full-width Japanese parentheses. Do not draw any numbers, units, other text, letters, English words, words on or near the switch, exclamation marks, question marks, the words 感動, 心臓, 幹細胞, ふるえ or マウス, symbols used as text or color codes anywhere in the image. The arrows, the switch, the spiky shape, the snowflakes, the panel and the cards are drawn shapes, not text.
+```
+
+**生成後の確認ポイント**:
+- **入口の数(最重要)**: 左のカードが「寒いとき」「こわいとき」の**2枚だけ**か。3枚目のカード・感動の場面・音符・ハート・点線の矢印・「?」が描き足されていないか(本文144行目「まだはっきり分かっていません」を超えるため、あれば不採用)。
+- **スイッチは1つ・矢印の向き(最重要)**: 2本の矢印が**2枚のカードから、同じ1つのスイッチへ**向かっているか。カードごとに別のスイッチ・別の道すじになっていないか。
+  出口の矢印が**スイッチから腕のパネルへ1本**で、分かれていないか。逆向き(スイッチ→カード、腕→スイッチ)・カードどうしをつなぐ矢印になっていないか。
+- **ラベルの対応(最重要)**: 「交感神経」がスイッチの上、「(がんばるスイッチ)」がスイッチの下、「立毛筋へ/合図が届く」がディープティールの矢印の上、「鳥肌が立つ」が腕のパネルの上か。
+  「寒いとき」が淡ティールのカード(雪の結晶)、「こわいとき」がクリームのカード(とげとげの形)か。取り違えは不採用。
+- **こわくないか(最重要)**: 「こわいとき」のカードに、おばけ・暗い場面・人の顔・目・口・爆発・炎・稲妻が描かれていないか。とげとげの中に「!」などの文字・記号が無いか(小さな「!」は PIL でテラコッタに塗りつぶして消す)。
+- **右の腕(最重要)**: 腕がパネルの左右のふちで切れていて、手・指・ひじ・顔・人物が描かれていないか。毛が**ぶつぶつのてっぺんから1本ずつまっすぐ上へ**立っているか。
+  毛と毛のあいだのぶつぶつ・毛の無いぶつぶつ・赤み・発疹のような表現・ふるえの線が無いか。肌がクリーム(ピンク・ベージュになっていないか)。
+- **スイッチ(最重要)**: スイッチが1つで、つまみが上に倒れているか。電球・電線・コード・電池・火花・「ON」「OFF」などの英字・スイッチの顔が無いか。
+- 描き足し: 皮ふの断面・筋肉・神経の線・毛の根もと・幹細胞・心臓・ネコ・スズメ・小枝・マウス・人物が描かれていないか(この図は外から見た腕だけで、皮ふの中は描かない)。
+- 文字(寒さも、こわさも、同じスイッチ/寒いとき/こわいとき/交感神経/(がんばるスイッチ)/立毛筋へ/合図が届く/鳥肌が立つ)が崩れていないか
+  (「寒」が「塞」「実」に、「感」が「惑」「憾」に、「経」が「径」「軽」に、「筋」が「節」「箭」に、「届」が「屈」「居」に、「図」が「回」「区」に、「肌」が「肋」「飢」に化けていないか、
+  「スイッチ」の小さい「ッ」、「ば」「が」の濁点、全角かっこ「(」「)」の欠落、「同じ」の「じ」の濁点に注意)、端で切れていないか。数字・英字・色コード・「感動」「心臓」の文字が紛れ込んでいないか。
+- 配色: スイッチの板と出口の矢印がディープティール、腕のパネルと「寒いとき」のカードが淡ティール(空色・青になっていないか)、とげとげがテラコッタ(赤・黄色になっていないか)、
+  雪がクリーム(白・水色になっていないか)、腕がクリーム、入口の矢印・文字がダークブラウンか。
+- **入口の数・スイッチの数・矢印の向き・腕の形のどれかが再生成でも直らない場合は、図全体を PIL で作図し直す**
+  (カード=角丸の四角、雪=線の組み合わせ、とげとげ=星形の多角形、矢印=線と三角形、スイッチ=角丸の四角の重ね、パネル=角丸の四角、腕=横長の長方形、ぶつぶつ=半円、毛=短い縦線で、座標計算で正確に描ける)。
+  1200×900 のときの目安(仮組みで、文字・図形が重ならず、四辺の余白が45px以上、「立毛筋へ/合図が届く」とスイッチの板・パネルのすき間がそれぞれ20pxあることを確認済み。仮組みは scratchpad のみ):
+  題=中心 (600, 80)・文字の大きさ56。カード=上 x=50〜330 / y=190〜450(淡ティール)、下 x=50〜330 / y=520〜780(クリーム)、カードの文字=大きさ44・カードの上の端から52下が中心。
+  雪=上のカードの (120, 330)・(190, 385)・(260, 330)、半径30。とげとげ=下のカードの (190, 665)、とがった先の半径70・へこみの半径42・先は10。
+  入口の矢印=(340, 320) → (452, 430) と (340, 650) → (452, 520)、太さ8。スイッチの板=x=460〜640 / y=320〜620、溝=x=510〜590 / y=375〜565、つまみ=x=520〜580 / y=385〜470。
+  「交感神経」=中心 (550, 255)・大きさ48、「(がんばるスイッチ)」=中心 (550, 665)・大きさ30。出口の矢印=(655, 470) → (805, 470)、太さ14。「立毛筋へ」=中心 (730, 392)、「合図が届く」=中心 (730, 430)、大きさ28。
+  パネル=x=820〜1155 / y=310〜700、「鳥肌が立つ」=中心 (990, 255)・大きさ44、腕=y=520〜610。ぶつぶつと毛は、カバー・イラスト2の見え方に合わせて、半円の幅40・高さ20前後、毛の長さ50前後を目安に、6〜7個を等間隔に置く。
+  文字は IPAゴシックで描く(IPAGothic に「寒」「同」「交」「感」「神」「経」「筋」「合」「図」「届」「鳥」「肌」「立」のグリフがあることは確認済み)。
+  文字だけの崩れは、その部分を周りの色(カードの中は淡ティールかクリーム、それ以外はクリーム)で塗りつぶして IPAゴシックで書き直す。
+
+---
+
 ## 生成後のチェックリスト
 
-- [ ] サイズ: カバーは **1280×670px**、解説イラスト1・2は **1200×900px**(4:3)に合わせる。生成画像のサイズを先に確かめる:
+- [ ] サイズ: カバーは **1280×670px**、解説イラスト1・2・3は **1200×900px**(4:3)に合わせる。生成画像のサイズを先に確かめる:
   ```bash
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('covers/torihada.png').size)"
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/torihada-01.png').size)"
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/torihada-02.png').size)"
+  /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/torihada-03.png').size)"
   ```
   (この環境では `python3` が `/usr/local/bin/python3` を指し、PIL の読み込みで `ImportError: cannot import name '_imaging'` になる。2026-12-23 にも同じエラーを確認済み。`/usr/bin/python3` で実行する)
 - [ ] **拡大か縮小かを取り違えない**: 生成画像が目標より**小さければ拡大**、**大きければ縮小**する。過去の Gemini の解説イラストは **1152×864** で出力されており、
@@ -377,11 +492,11 @@ else:print('%s: %dx%d -> %dx%d(倍率 %.3f)'%('拡大' if TW>cw else '縮小',cw
 im.save(dst);print(dst,Image.open(dst).size)
 EOF
 ```
-- [ ] **色チェック(3枚とも)**: パレット外の緑・青(水色・空色)・白・赤・ピンク・黄色の画素の割合を測る。どれかが **1% を超えたら**、その色の部分を目視で確認し、パレットの色に置き換えるか再生成する
+- [ ] **色チェック(4枚とも)**: パレット外の緑・青(水色・空色)・白・赤・ピンク・黄色の画素の割合を測る。どれかが **1% を超えたら**、その色の部分を目視で確認し、パレットの色に置き換えるか再生成する
   (この記事では、腕・皮ふがピンク・ベージュの肌色に、ネコが黄色っぽい茶色に、スズメが灰色・黒・白に描かれやすい。黄色の例外色はこの記事には無いので、黄色も検出対象。
   このコマンドは霜柱・冬の野菜の記事で使ったものと同じで、パレットの6色はどの判定にもかからないことを確認済み。ベージュ・灰色はこの判定にかからないので、目視でも確かめる)
   ```bash
-  for f in covers/torihada.png illustrations/torihada-01.png illustrations/torihada-02.png; do /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');im.thumbnail((400,400));b=im.tobytes();px=[tuple(b[i:i+3]) for i in range(0,len(b),3)];n=len(px);f=lambda k:'%.2f%%'%(100*sum(1 for r,g,b in px if k(r,g,b))/n);print(sys.argv[1],'緑',f(lambda r,g,b:g>r+25 and g>b+15),'青',f(lambda r,g,b:b>g+8 and b>r+30),'白',f(lambda r,g,b:r>238 and g>238 and b>238),'赤',f(lambda r,g,b:r>120 and g<0.4*r and b<0.5*r),'ピンク',f(lambda r,g,b:r>180 and b>0.55*r and b>g+15),'黄',f(lambda r,g,b:r>180 and g>150 and b<0.6*g))" $f; done
+  for f in covers/torihada.png illustrations/torihada-01.png illustrations/torihada-02.png illustrations/torihada-03.png; do /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');im.thumbnail((400,400));b=im.tobytes();px=[tuple(b[i:i+3]) for i in range(0,len(b),3)];n=len(px);f=lambda k:'%.2f%%'%(100*sum(1 for r,g,b in px if k(r,g,b))/n);print(sys.argv[1],'緑',f(lambda r,g,b:g>r+25 and g>b+15),'青',f(lambda r,g,b:b>g+8 and b>r+30),'白',f(lambda r,g,b:r>238 and g>238 and b>238),'赤',f(lambda r,g,b:r>120 and g<0.4*r and b<0.5*r),'ピンク',f(lambda r,g,b:r>180 and b>0.55*r and b>g+15),'黄',f(lambda r,g,b:r>180 and g>150 and b<0.6*g))" $f; done
   ```
 - [ ] **イラスト1の立毛筋の測定(最重要)**: 画像の左半分・右半分それぞれで、テラコッタ(立毛筋)の画素を集め、いちばん長い向きの長さ・太さ(面積÷長さ)・水平からの傾きを出す。
   合格の目安: 「長さの比(右÷左)」が **0.85以下**(縮んで短い)、「太さの比(右÷左)」が **1.4以上**(縮んで太い)。右の傾きが左より大きい(右の筋肉のほうが急な角度)ことも目安にする。
@@ -416,7 +531,7 @@ if len(res)==2:
     print('判定:', '合格の目安' if L2/L1<=0.85 and T2/T1>=1.4 else '要確認(縮んで太く短くなっていない)')
 EOF
 ```
-- [ ] 日本語テキスト(タイトル・ラベル・説明とも)が崩れていないか拡大して確認(「鳥肌」の「肌」、「残」「組」「寒」「筋」「縮」「盛」「羽」「腕」「層」「逆」の字形、濁点、小さい「っ」、
+- [ ] 日本語テキスト(タイトル・ラベル・説明とも)が崩れていないか拡大して確認(「鳥肌」の「肌」、「残」「組」「寒」「筋」「縮」「盛」「羽」「腕」「層」「逆」「感」「経」「届」「図」の字形、濁点、小さい「っ」「ッ」、
   かぎかっこ・全角かっこ・中黒の欠落)
 - [ ] カバーのタイトルが確定タイトルと一字一句一致しているか確認(「寒いと、なぜ鳥肌が立つの? 毛がふさふさだったころの「名残」とされるけれど、マウスでは毛を生やす仕組みにもつながっていた」・60字〈空白除き59字〉。かぎかっこ1組。数字なし)
 - [ ] カバーのタイトルが指定の6行で、上端・左端・右のパネルに接していないか、文字が小さくなりすぎていないか(1文字の高さ50px前後以上が目安)、腕・毛・雪がパネルからはみ出していないか確認
@@ -426,21 +541,28 @@ EOF
 - [ ] **イラスト1: 合図の矢印が右のコマだけで、交感神経から筋肉へ向いているか。汗腺・皮脂腺・血管・脂肪・層・細胞・幹細胞が描き足されていないか(最重要)**
 - [ ] **イラスト2: スズメに断面・筋肉・ぶつぶつが無く、ラベルが「羽毛」か。コマのあいだに矢印・「=」が無いか。「鳥肌」「同じ」の文字が無いか(最重要)**
 - [ ] **イラスト2: ネコが怖くないか(牙・爪・怒り顔・威嚇なし)。空気の丸がスズメの羽毛の中だけか。説明の文が正しいコマの下にあるか(最重要)**
+- [ ] **イラスト3: 入口のカードが「寒いとき」「こわいとき」の2枚だけで、感動・音符・ハート・3枚目のカード・点線の矢印・「?」が無いか(最重要)**
+- [ ] **イラスト3: 2本の矢印が2枚のカードから同じ1つのスイッチへ集まり、スイッチから腕のパネルへ1本のディープティールの矢印が出ているか(向きが逆・道すじが2本に分かれる、は不採用)。
+  スイッチの上に「交感神経」、下に「(がんばるスイッチ)」があるか(最重要)**
+- [ ] **イラスト3: 「こわいとき」のカードがとげとげの形だけで、おばけ・人の顔・暗い場面・爆発・炎が無いか。電球・電線・「ON」「OFF」が無いか(最重要)**
 - [ ] **全画像共通: 人の体は腕の一部だけで、手・指・ひじ・顔・人物が無いか。毛がぶつぶつのてっぺんから1本ずつ立っているか(最重要)**
 - [ ] 全画像共通: ふるえの線・赤い皮ふ・発疹・傷・針・血・おばけなど、怖い・痛そうな表現が無いか
-- [ ] 崩れが再生成でも直らない場合は、PIL で作図し直す(イラスト1は図全体、イラスト2は右のコマの腕・余計な記号の消去・文字、カバーはパネルの中かタイトルの焼き込みか色の置き換え。ネコ・スズメは再生成を優先)
+- [ ] 崩れが再生成でも直らない場合は、PIL で作図し直す(イラスト1は図全体、イラスト2は右のコマの腕・余計な記号の消去・文字、イラスト3は図全体〈目安の座標はイラスト3の確認ポイント〉、カバーはパネルの中かタイトルの焼き込みか色の置き換え。ネコ・スズメは再生成を優先)
 - [ ] 全画像共通: 配色がブランドパレット6色(クリーム・テラコッタ・テラコッタ陰影・ディープティール・淡ティール・ダークブラウン)の範囲内か。
-  皮ふがピンク・ベージュの肌色、筋肉が赤、空気・パネルが空色・青、雪が白、スズメが灰色・黒、黄色が使われていないか(この記事では黄色の例外色を使わない)
+  皮ふがピンク・ベージュの肌色、筋肉が赤、空気・パネルが空色・青、雪が白、スズメが灰色・黒、イラスト3のとげとげが赤・黄色、黄色が使われていないか(この記事では黄色の例外色を使わない)
 - [ ] 本文にない具体的な数値・固有名詞・専門語(2020年・2022年・617人・ハーバード大学・国立台湾大学・スミソニアン協会・早稲田大学・イギリス・毛包・幹細胞・アドレナリン・骨格筋・運動神経・ふるえ・
-  からあげ・ガチョウ・goose・テント・ロープ・ダウンジャケット等)が画像内に紛れ込んでいないか確認(カバーのタイトル内の「マウス」「名残」は除く)
-- [ ] マウス・実験室・顕微鏡・テント・ダウンジャケット・からあげ・ガチョウ・おばけ・音符など、指定していないものが描かれていないか確認
+  からあげ・ガチョウ・goose・テント・ロープ・ダウンジャケット・感動・心臓・ON・OFF等)が画像内に紛れ込んでいないか確認(カバーのタイトル内の「マウス」「名残」は除く。
+  「鳥肌」「同じ」はイラスト2では禁止だが、イラスト3の題・見出しでは使う)
+- [ ] マウス・実験室・顕微鏡・テント・ダウンジャケット・からあげ・ガチョウ・おばけ・音符・電球・電線・心臓など、指定していないものが描かれていないか確認(スイッチはイラスト3のまん中の1つだけ)
 - [ ] プロフィールアイコンは既存の `profile/icon.png` をそのまま使い、作り直していないか確認
 
 保存先の目安: `covers/torihada.png` /
 `illustrations/torihada-01.png`(皮ふの断面を左右に並べた比較。左=ふつうのとき、右=鳥肌のとき〈交感神経の合図で立毛筋が縮み、毛が立ち、根もとのまわりの皮ふが盛り上がる〉)/
-`illustrations/torihada-02.png`(毛を逆立てたネコ・ふくらんだスズメ・鳥肌が立った人の腕の比較)
+`illustrations/torihada-02.png`(毛を逆立てたネコ・ふくらんだスズメ・鳥肌が立った人の腕の比較)/
+`illustrations/torihada-03.png`(「寒いとき」「こわいとき」→ 交感神経のスイッチ → 鳥肌が立った腕の流れ図)
 
 生成後、本文中の📎マーカーに対応するファイルパスが一致していることを確認してください(マーカー自体を
-実画像への記法に差し替えるのは `note-formatter` の担当です):
+実画像への記法に差し替えるのは `note-formatter` の担当です)。行番号はイラスト3の📎を足した後のもの。本文での順番は `-01` → `-03` → `-02`:
 - `illustrations/torihada-01.png` … `articles/torihada.md` 56行目の📎(「毛の根もとに、小さな筋肉がある」節の末尾、「このとき、毛の根もとのまわりの皮ふが、ぽこっと盛り上がります。これが、鳥肌のぶつぶつの正体です。」の直後)
-- `illustrations/torihada-02.png` … `articles/torihada.md` 88行目の📎(「毛が立つと、空気の毛布ができる」節の末尾、「毛が逆立つと、体が大きく見えます。相手をおどかして、身を守るのに役立つと考えられています。」の直後)
+- `illustrations/torihada-03.png` … `articles/torihada.md` 72行目の📎(「合図を出すのは「交感神経」」節の末尾、「立毛筋は、ふつうは自分の意思では動かせません。「鳥肌を立てよう」と思わなくても、勝手に立ってしまうのは、そのためです。」の直後)
+- `illustrations/torihada-02.png` … `articles/torihada.md` 90行目の📎(追加前は88行目。「毛が立つと、空気の毛布ができる」節の末尾、「毛が逆立つと、体が大きく見えます。相手をおどかして、身を守るのに役立つと考えられています。」の直後)
