@@ -85,7 +85,7 @@
 　
 ## 人の鳥肌は、毛が多かったころの名残
 　
-では、人の場合はどうでしょう。
+人の場合は、どうでしょう。
 　
 人の腕の毛は、ネコの毛よりずっとうすくて、短いですね。毛が立っても、空気の毛布はほとんどできません。
 　
@@ -181,15 +181,14 @@
 - 京都大学「寒さによって「ふるえ」を起こす脳の仕組みを解明」(2011年5月31日) https://www.kyoto-u.ac.jp/ja/archive/prev/news_data/h/h1/news6/2011/110531_1
 - 生理学研究所 温度生物学ハンドブック 2-1(中村和弘氏による、寒いときに熱をつくる仕組みの解説。題名は検索結果からは正確に確認できませんでした) https://www.nips.ac.jp/thermalbio/handbook/2-1v2.pdf
 - McPhetres, J., Zickfeld, J. H.「The physiological study of emotional piloerection: A systematic review and guide for future research」International Journal of Psychophysiology 179: 6–20(2022) https://doi.org/10.1016/j.ijpsycho.2022.06.010
-- McPhetres, J. ほか「Individuals lack the capacity to accurately detect emotional piloerection」(bioRxiv 掲載の論文原稿、2023年。のちに Psychophysiology 61(9) e14605、2024年に掲載) https://www.biorxiv.org/content/10.1101/2023.07.19.549671.full.pdf
+- McPhetres, J. ほか「Individuals lack the ability to accurately detect emotional piloerection」Psychophysiology 61(9) e14605(2024年。題名は検索結果で確認したもの)。本文で参照したのは bioRxiv 掲載の論文原稿(2023年) https://www.biorxiv.org/content/10.1101/2023.07.19.549671.full.pdf
 - 科学研究費助成事業 21K12101(早稲田大学。自分の意思で立毛を起こせる人を対象にした、立毛の神経基盤の研究) https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21K12101
 - ジャパンナレッジ「日本語、どうでしょう?」神永曉「どんなときに“鳥肌が立つ”のか?」(2011年) https://japanknowledge.com/articles/blognihongo/entry.html?entryid=62
+- ワシントン州立大学 Ask Dr. Universe「Why do we get goosebumps?」(2021年3月9日) https://askdruniverse.wsu.edu/2021/03/09/why-do-we-get-goosebumps/
 　
 ※ この環境ではネットワークの制約により、上記URLへの直接アクセス(WebFetch)が遮断されました(nih.gov、hscrb.harvard.edu、en.wikipedia.org で遮断を確認)。本文の内容は、検索エンジン(WebSearch)が返した要約・抜粋を、複数の情報源で突き合わせて確認したものです。
 　
 ※ 原文の一字一句までは確認できていません。
-　
-※ 依頼時に候補にあがっていた Gakken×朝日新聞 Kids Net の鳥肌の解説は、今回の検索では見つけられなかったため、使っていません。
 　
 ※ 「鳥肌」が、羽(毛)をむしりとった鳥の皮のようにぶつぶつになる現象を指すことは、コトバンク掲載のデジタル大辞泉と精選版 日本国語大辞典の語義に基づきます。英語の「goose flesh」は、同じページの見出しの英語表記です。
 　
@@ -197,7 +196,11 @@
 　
 ※ ネコがこわがったりおこったりしたときに毛が逆立つことは、身近な例として書き手があげたものです。こわがっているネコに立毛が見られることは、獣医学の総説(PMC11148992)の記述でも確認しました。
 　
+※ NIH の研究紹介は、毛の根もとの小さな筋肉(立毛筋)が毛を立てること、毛の厚い動物では温かさにつながることを説明しています。本文の「同じなかまの反応」は、これをもとにした書き手の言い方です。
+　
 ※ 立毛筋が毛の根もと(毛包)につく小さな筋肉で、毛包からななめにのびて、縮むと毛をまっすぐ立てることは、英語版Wikipedia「Arrector pili muscle」と、Elsevier の解剖学リソースの記述に基づきます。テントのポールとロープのたとえは書き手によるものです。
+　
+※ ふだんの毛が皮ふに対してななめになっていることは、ワシントン州立大学の子ども向けQ&A「Ask Dr. Universe」の記事(検索結果の要約)を参考にしました。
 　
 ※ 立毛筋が縮むと毛のまわりの皮ふが盛り上がることは、コトバンク「鳥肌」の解説(立毛筋が収縮して皮膚の一部が隆起する)と、Harvard Health Publishing のブログの見えていた部分(皮ふの小さな筋肉が縮み、毛包が少し持ち上がる)に基づきます。このブログは本文の一部しか確認できませんでした。
 　
