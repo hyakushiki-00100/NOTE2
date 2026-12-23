@@ -1,7 +1,9 @@
 # Gemini用 画像生成プロンプト集
 
 **注記**: この文書中の「本文◯行目」「◯行目の📎」は、作成時点(整形前、2026-12-23)の `articles/densen-no-tori.md` の行番号。整形後は `articles/densen-no-tori.paste-guide.md`(`note-formatter` が作成予定)を正とする。
-本文での登場順は、ファイル名の番号順と同じ(イラスト1〈`-01`、44行目〉が先、イラスト2〈`-02`、96行目〉が後)。
+2026-12-23 にイラスト3(`-03`)の📎(64行目)を本文に1行足したため、それより後ろの行番号はこの文書全体で2行ずつ繰り下げて書き直してある(書き直しはコードで行い、繰り下げ後の行の中身を本文と突き合わせて確認済み)。
+**本文での登場順はファイル名の番号順と異なる**: イラスト1〈`-01`、44行目〉→ イラスト3〈`-03`、64行目〉→ イラスト2〈`-02`、98行目〉。
+イラスト3は記事内イラストを3枚にするため(2026-12-23 オーナー指示: 霜柱より後の記事は記事内イラスト3枚を基本)に後から足したもので、既存の2枚のファイル名を変えないよう番号は `-03` にした。貼り付け時は番号順ではなく📎の位置で並べること。
 
 **案件**: note ブランド「せんせいのふしぎノート」記事「電線にとまった鳥は、なぜ感電しないの?」(`articles/densen-no-tori.md`)用イラスト一式
 **確定タイトル**: 「電線にとまった鳥は、なぜ感電しないの? カギは足ではなく「電気の高さ」、人がさわると危ないわけ」(47字、空白を除くと46字。コードで計数し、本文2行目と一致することも確認。「?」と直後のスペースは半角)
@@ -15,8 +17,8 @@
   左右・上下・コマの指定も見出し語ではなく、ふつうの英文の中で書いている。色コードも小文字で書き、「色コードは画像に書かない」と明記している。
 - 各プロンプトの最後に「画像に描いてよい文字は次の日本語だけ」と列挙し、それ以外の文字・英語・数字・色コードを禁止している。
 - プロンプト本文の数字が画像に紛れ込まないよう、**ラベル以外の数(比率・大きさ・余白・本数・羽数・コマの数など)はすべて英単語で書き**、
-  アラビア数字は**イラスト2の見出し「1本の電線に両足」の「1」**(本文52行目・📎マーカーの「1本の電線」)と色コードの中にしか出てこないようにしている(コードで確認済み)。
-  **カバーとイラスト1には数字を1つも描かない。**ラテン文字は1つも許可していない(「V」「USGS」も不可)。
+  アラビア数字は**イラスト2の見出し「1本の電線に両足」の「1」**(本文52行目・📎マーカーの「1本の電線」)、**イラスト3の題「1本の電線の上は、ほとんど平ら」の「1」**(本文46行目の見出しと同じ文言)と色コードの中にしか出てこないようにしている(コードで確認済み)。
+  **カバーとイラスト1には数字を1つも描かない。**イラスト3も題の「1」以外の数字は描かない(「2本の足」は「足と足」と書く)。ラテン文字は1つも許可していない(「V」「USGS」も不可)。
 - **この記事は「鳥が感電しないのは足のせいではなく、1本の電線の上では電気の高さ(電位)がほぼ同じで、体に流れる電気がほんのわずかだから」
   「電気の高さがちがう2か所(別の電線・電柱)に同時にふれると、体が通り道になる」が主役で、科学的な正確さが最重要。**
   生成AIが崩しやすい次の点を具体的に書き、確認ポイントの**最重要**にしている。崩れていて再生成でも直らない場合は
@@ -25,68 +27,87 @@
      共通スタイルで「電線は1本の太い線。2重・平行な2本・下に影の線・束にしない」と固定し、イラスト2の左のコマの「電気が電線の中を進む」矢印は、**線の横に別の矢印の列を並べず、線の上に小さな矢じりを置く**形にした
      (線の下に矢印を並べると、それが2本目の電線に見えるため)。下記チェックリストの測定コマンドで、各コマの横に長い線の本数をピクセルで数える。
   2. **足が2本の線にまたがる絵にしない(カバー・イラスト2)。**本文52行目「鳥は、その1本の電線に、2本の足でとまっています」のとおり、両足は**同じ1本の線**の上。
-     イラスト2のまん中・右のコマの大きな鳥も、**足は1本の線の上だけ**で、もう1か所にふれるのは**翼の先だけ**(本文20行目「広げた翼の先で電柱にふれた」、90行目「翼の先がふれたとき」)。
-  3. **がいしの位置(カバー・イラスト2の右のコマ)。**がいしは**電柱のてっぺんと電線のあいだ**に1つ(本文104行目「電柱と電線のあいだには、「がいし」という電気を通しにくい部品がはさまっています」)。
+     イラスト2のまん中・右のコマの大きな鳥も、**足は1本の線の上だけ**で、もう1か所にふれるのは**翼の先だけ**(本文20行目「広げた翼の先で電柱にふれた」、92行目「翼の先がふれたとき」)。
+  3. **がいしの位置(カバー・イラスト2の右のコマ)。**がいしは**電柱のてっぺんと電線のあいだ**に1つ(本文106行目「電柱と電線のあいだには、「がいし」という電気を通しにくい部品がはさまっています」)。
      **電線が電柱に直接ふれない**、がいしが電線の上や電柱の横にずれない、を明記した。生成AIが描き足しがちな腕金(横木)・変圧器・街灯・ケーブル類は描かせない(位置関係が崩れやすいため。下記「📎マーカーから変えた点」)。
   4. **電柱と翼の接触をあいまいにしない(イラスト2の右のコマ)。**翼の先が**電柱そのもの(がいしの少し下)にすき間なくふれる**。がいしにふれる・電柱の手前で止まる・電柱の後ろに隠れる、は不採用。
-     矢印は**線(足の下)→足→体→翼の先→電柱の中を少し下へ**の1本の道筋で、**がいしの中を通る矢印は描かない**(がいしは「通せんぼ係」。本文106行目)。
+     矢印は**線(足の下)→足→体→翼の先→電柱の中を少し下へ**の1本の道筋で、**がいしの中を通る矢印は描かない**(がいしは「通せんぼ係」。本文108行目)。
   5. **水のたとえで水が高い所へ流れる絵にしない(イラスト1)。**水・矢印は**すべり台の上(高い)から下(低い)へだけ**。上向き・左向きの矢印、上る水、宙に飛ぶしぶきは描かない。
      右の「平らな床」のコマには矢印を1本も描かない(本文32行目「どちらかへ流れつづけることはありません」)。
   6. **電位・電圧・電流の対応を取り違えない(イラスト1)。**下の帯の「電位=電気の高さ」「電圧=高さの差」「電流=電気の流れ」(本文36〜40行目・📎マーカー)が入れ替わっていないかを最重要にしている。
-  7. **「安全」側を「電気が1つも流れない」絵にしない(イラスト2の左のコマ)。**本文68〜82行目「じつは、ほんのわずかは流れます」「「鳥には電気が1つも流れない」と言うと、少し言いすぎです」のとおり、
-     鳥の体の中に**とても細く小さい矢印**を1本描き、「ほんのわずか」と添える。一方で、電線の上の矢じり(電気の大部分)よりはっきり細く小さくする(本文80行目「電気の大部分は、鳥の体には入らずに、通りやすい電線の中をそのまま進んでいきます」)。
+  7. **「安全」側を「電気が1つも流れない」絵にしない(イラスト2の左のコマ)。**本文70〜84行目「じつは、ほんのわずかは流れます」「「鳥には電気が1つも流れない」と言うと、少し言いすぎです」のとおり、
+     鳥の体の中に**とても細く小さい矢印**を1本描き、「ほんのわずか」と添える。一方で、電線の上の矢じり(電気の大部分)よりはっきり細く小さくする(本文82行目「電気の大部分は、鳥の体には入らずに、通りやすい電線の中をそのまま進んでいきます」)。
   8. **「危ない」側を怖い絵にしない(イラスト2)。**鳥は落ち着いた顔で翼を広げているだけ。苦しむ表情・×の目・涙・汗・焦げ・煙・火花・稲妻マーク・羽が散る・落ちる鳥は描かない。危なさは**矢印の道筋と下の文**だけで示す。
-  9. **人がまねをしたくなる絵にしない(全画像)。**本文114〜140行目で、人は1本の電線でもぜったいにさわってはいけない、たこ・釣りざお・切れた電線に注意、と書いている。
+  9. **人がまねをしたくなる絵にしない(全画像)。**本文116〜142行目で、人は1本の電線でもぜったいにさわってはいけない、たこ・釣りざお・切れた電線に注意、と書いている。
      人・子ども・手・はしご・たこ(糸を含む)・釣りざお・風船・ドローン・木を、電線の近くはもちろん画像のどこにも描かない。「安全」「大丈夫」の文字も入れない(左のコマを「人もさわってよい」と読ませないため)。
   10. **数字・単位を描かせない。**生成AIは「電線」「感電」の絵に「6600V」「高圧」「危険」の看板・稲妻マークを描き足しがちなので、看板・メーター・数字・単位を禁止している。
-     本文122行目の「6,600ボルト」は📎マーカーの範囲外なので描かない。
+     本文124行目の「6,600ボルト」は📎マーカーの範囲外なので描かない。
+  11. **山の上の池から水が流れ出る絵にしない(イラスト3の左のコマ)。**本文62行目「池の中は平らなので、水はどちらにも流れていきませんよね」のとおり、池の水面は**完全に水平**で、
+     池は山のてっぺんの浅いくぼみに収まり、水面はくぼみのふちより低い。生成AIは「山の上の池」に滝・川・小川・あふれる水を描き足しがちなので、それらと矢印を禁止している。
+     山の斜面に水を1滴も描かない。
+  12. **「電気の高さ」を、電線の地面からの高さ(物の高さ)と取り違えさせない(イラスト3の右のコマ)。**本文の「電気の高さ」は電位のたとえで、電線がどれだけ空の高いところにあるかではない。
+     右のコマに山・地面・電柱を描くと「電線が高いところにあるから」と読めてしまうので、右のコマは**クリームの空に電線1本と小鳥1羽だけ**にした。
+  13. **イラスト3の右のコマで「鳥の体に電気が1つも流れない」と言い切らない。**本文54行目「電気がほとんど流れません」・70行目「じつは、ほんのわずかは流れます」・84行目「少し言いすぎ」のとおり。
+     右のコマには矢印を描かず(流れる量の話はイラスト2の左のコマの役目)、文字も「流れない」を使わず、本文52行目の「足と足のあいだの電気の高さの差は、とても小さい」にした。
+     左のコマの「水はどちらにも流れない」は池(水)の話で、本文62行目のとおり。
 - **📎マーカーから変えた点(理由つき。`writer`/`note-qa` の確認対象)**:
   - **イラスト2は3コマにした。**マーカーは「2つの場面のくらべ。左は1本の電線に両足でとまる小鳥。右は大きな鳥が翼を広げ、翼の先が別の電線や電柱にふれている様子」。
     右の場面を1羽で描くと、翼の先が「別の電線」と「電柱」の両方にふれる(出口が2つある)絵になり、電気の通り道が分かりにくくなるため、
     **左=1本の電線に両足/まん中=翼の先が別の電線に/右=翼の先が電柱に**の3コマに分けた。まん中と右の下に、まとめの文「体が電気の通り道になり、危ない」を1つだけ置き、「危ない2つの場面」をひとまとまりに見せる。
-  - **イラスト2の電柱は腕金(横木)なしで、電柱のてっぺんにがいしを1つのせ、その上に電線をのせる**形に単純化した。本文104行目「電柱と電線のあいだには、「がいし」…がはさまっています」を、そのまま位置関係として見せるため。
+  - **イラスト2の電柱は腕金(横木)なしで、電柱のてっぺんにがいしを1つのせ、その上に電線をのせる**形に単純化した。本文106行目「電柱と電線のあいだには、「がいし」…がはさまっています」を、そのまま位置関係として見せるため。
     実際の電柱には腕金や複数のがいしがあるが、描き込むと電線と電柱の接し方が崩れやすく、本文もそこまでは説明していない。
   - **イラスト2の矢印の向き**: 電線の電気の向きは本文で扱っていないので、矢印は「どこを通るか(通り道)」を示すための描き方とした。
-    左のコマは右向きにそろえ、まん中のコマは**下の線→足→体→翼の先→上の線**、右のコマは**線→足→体→翼の先→電柱**(依頼の「足→体→翼の先→電柱」、本文20行目「電気は、鳥の体を通って流れてしまいます」、92行目)。
-    右のコマの矢印は電柱の中を少し下りたところで止め、地面までは引かない(本文92行目は「電柱は地面に深くうめられていて、電線とは電気の高さがちがう」で、電気が地面のどこまで流れるかは書いていないため)。地面と、電柱が地面にうまっている様子は描く。
-  - **イラスト2の文字**: 題は「感電しないとき、危ないとき」。左のコマの下は「体に流れる電気は/害がないほど少ない」(本文78行目「その量はとても少なく、鳥は何も感じないほど」、82行目「害がないほど少ない」)、
-    左のコマの中に「ほんのわずか」(細い矢印)と「電気の大部分は/電線の中を進む」(本文80行目)。がいしのラベルは「がいし」だけにした(「電気を通しにくい」まで入れると電柱の左の余白に収まらないため。説明は本文104行目にある)。
-    鳥の種類の名前(ワシ・タカ・オジロワシ・スズメ・カラス)は書かない(本文100・102行目の大きな鳥の話は📎より後で、特定の種に見せる必要がないため)。
+    左のコマは右向きにそろえ、まん中のコマは**下の線→足→体→翼の先→上の線**、右のコマは**線→足→体→翼の先→電柱**(依頼の「足→体→翼の先→電柱」、本文20行目「電気は、鳥の体を通って流れてしまいます」、94行目)。
+    右のコマの矢印は電柱の中を少し下りたところで止め、地面までは引かない(本文94行目は「電柱は地面に深くうめられていて、電線とは電気の高さがちがう」で、電気が地面のどこまで流れるかは書いていないため)。地面と、電柱が地面にうまっている様子は描く。
+  - **イラスト2の文字**: 題は「感電しないとき、危ないとき」。左のコマの下は「体に流れる電気は/害がないほど少ない」(本文80行目「その量はとても少なく、鳥は何も感じないほど」、84行目「害がないほど少ない」)、
+    左のコマの中に「ほんのわずか」(細い矢印)と「電気の大部分は/電線の中を進む」(本文82行目)。がいしのラベルは「がいし」だけにした(「電気を通しにくい」まで入れると電柱の左の余白に収まらないため。説明は本文106行目にある)。
+    鳥の種類の名前(ワシ・タカ・オジロワシ・スズメ・カラス)は書かない(本文102・104行目の大きな鳥の話は📎より後で、特定の種に見せる必要がないため)。
   - **イラスト1の文字**: 題は「高さの差があると、流れる」(本文26行目の見出し「電気は「高さの差」があると流れる」)。マーカーの〈電圧がある=電流が流れる〉〈電圧がない=電流が流れない〉は、
     各コマの下に「高さの差がある/電圧がある=電流が流れる」「高さの差がない/電圧がない=電流が流れない」の2行で書く(水の話と電気の話の両方が見えるように)。
-    下の帯には、たとえであることが分かるよう「電気でいうと」を先頭に足した(本文219行目「電気と水は同じものではないので、たとえは仕組みをイメージするための目安です」)。
+    下の帯には、たとえであることが分かるよう「電気でいうと」を先頭に足した(本文221行目「電気と水は同じものではないので、たとえは仕組みをイメージするための目安です」)。
   - **イラスト1に「高さの差」の細い両矢印と点線を足し、「高い」「低い」「水が流れる」「水はとどまる」のラベルを足した**(本文30行目「水は、高いところから低いところへ流れます」、32行目、40行目「電圧は、すべり台のてっぺんと下の高さの差のようなもの」)。
     両矢印はダークブラウンの細い線で、流れの矢印(ディープティール)とは色で区別する。
   - **イラスト1のすべり台は、はしご・階段・手すりなしの、くさび形の1つのかたまり**にした(全画像共通の「はしごを描かない」と食い違わないように。上に乗る人も描かない)。右のコマの「こぼした」水は、コップ・バケツを描かず水たまりだけで示す。
-  - 本文60〜62行目の「山の上の平らな池」、72行目の「水の通り道のせまさ(抵抗)」、94行目の「高い池と低い谷をつなぐ水路」のたとえは描かない(マーカーの範囲外)。
+  - 本文74行目の「水の通り道のせまさ(抵抗)」、96行目の「高い池と低い谷をつなぐ水路」のたとえは描かない(マーカーの範囲外)。
+    本文60〜62行目の「山の上の平らな池」は、イラスト1・2では描かず、後から足したイラスト3(64行目の📎)で描く。
+  - **イラスト3の選定理由**: 既存のイラスト1(すべり台と平らな床=高さの差があるか無いか)・イラスト2(感電しないとき・危ないとき)と重ならず、読者がつまずきやすい
+    「電線の電気の高さはとても高いのに、なぜ平気なの?」に答える図にした(本文60行目「電線の電気の高さが、どんなに高くても同じです」)。イラスト1の平らな床は「低いところ」にあるので、
+    「高いところにあっても、平らなら流れない」はイラスト1だけでは見えない。ほかの候補は次の理由で採らなかった: がいしの役目の図はイラスト2の右のコマと重なる。
+    カラスの巣と停電の図は、仕組みの理解を助ける度合いが小さく、巣・針金ハンガーを描くと全画像共通の禁止事項(巣・針金ハンガーを描かない)と食い違う。安全の節は、人を描かずに伝える形を作ると、人がいない電線の絵になって「安全の話」と読み取りにくい。
+  - **イラスト3の文字**: 題は本文46行目の見出し「1本の電線の上は、ほとんど平ら」と同じ文言。左右のコマの見出しは「山の上の平らな池」(本文60行目)・「電線にとまった鳥」(本文48行目)。
+    左のコマの中に「池の中は平ら」、下に「とても高いところにあっても」/「水はどちらにも流れない」(本文62行目)。
+    右のコマの中に「電線」と「足と足のあいだの」/「電気の高さの差は、とても小さい」(本文52行目)、下に「電気の高さがどんなに高くても」/「電線の上は、どこもほぼ同じ」(本文50行目「1本の電線の上では、どこでも電気の高さがほぼ同じ」、60行目)。
+    「電線の上は、どこもほぼ同じ」の「1本の」は、題で「1本の電線の上は」と言っているので、数字を増やさないために省いた。
+  - **イラスト3には矢印を1本も描かない**(左は流れないので矢印が無いのが正しい。右は流れる量の話をしないため。上の対策13)。左右のコマのあいだに、たとえの対応を示す矢印も置かない(流れの矢印と見まちがえるため)。
 - **電線・電柱・がいし・鳥・水・電気の流れの色の扱い(決定事項)**: ブランドの4色パレットだけで描く(例外色のマスタードイエローはポインセチアの記事だけなので使わない)。電気によく使われる黄色・金色の稲妻は使わない。
   - **電気の流れ・水の流れ = ディープティール `#3a6960` の矢印+細いクリームのふち**(イラスト1とイラスト2で同じ色にし、「この色の矢印=流れ」と対応させる。下の帯の「電流=電気の流れ」と結びつく)。
     電線の上では小さな矢じり、鳥の体の上ではクリームのふちで見分けられるようにした(ディープティールと鳥の陰影色は明るさの差が小さい〈コントラスト比 1.55〉ため)。
   - **電線 = ダークブラウンの太い1本の線**。
   - **電柱 = 淡ティール `#92b5ab`+ダークブラウンの線**(コンクリートの灰色の代わり。灰色は使わない)。
   - **がいし = クリームの、丸い円盤を3段に重ねた小さな形+ダークブラウンの線**(白い焼き物の代わり。白は使わない)。
-  - **小鳥(カバー・イラスト2の左)= テラコッタオレンジ `#e08454` の体+クリームのおなか+陰影色のくちばし**。
+  - **小鳥(カバー・イラスト2の左・イラスト3の右)= テラコッタオレンジ `#e08454` の体+クリームのおなか+陰影色のくちばし**。
   - **大きな鳥(イラスト2のまん中・右)= 陰影色 `#bf673c` の体と翼+クリームの頭+ダークブラウンのくちばし**。
-  - **水(イラスト1)= 淡ティール+ダークブラウンの線**。**すべり台 = テラコッタオレンジ**。**床・地面 = 陰影色**(上の縁はダークブラウンの線)。
+  - **水(イラスト1・イラスト3の池)= 淡ティール+ダークブラウンの線**。**すべり台・山(イラスト3)= テラコッタオレンジ**。**床・地面 = 陰影色**(上の縁はダークブラウンの線)。
+    イラスト3の山は、地面(陰影色)にとけこまないようテラコッタにした。木・草・雪は描かない(緑・白を持ちこまないため)。
   - **空・空気・コマの中・カバーのパネルの中 = クリーム**(パネルを淡ティールにすると、淡ティールの電柱が背景にとけこむため)。
   - **「高さの差」の両矢印・点線・引き出し線・枠・文字 = ダークブラウン**。
 - 矢印・引き出し線は「どこから出て、どこで終わるか」を具体的に書いている。
 - カバーのタイトルは5行の改行位置を具体的に指定し、上端の余白と、右側のパネル(電線にとまる小鳥)との非重複を明記している。6行の代案も用意した。
 
 **安全・内容面の制約(全画像共通)**:
-- **人物は描かない**(子ども・大人・手・顔も含む)。**はしご・たこ・たこの糸・釣りざお・風船・ドローン・木・建物・車**も描かない(人が電線に近づく・まねをしたくなる場面を連想させないため。本文114〜140行目)。
+- **人物は描かない**(子ども・大人・手・顔も含む)。**はしご・たこ・たこの糸・釣りざお・風船・ドローン・木・建物・車**も描かない(人が電線に近づく・まねをしたくなる場面を連想させないため。本文116〜142行目)。
 - **怖い表現にしない。**鳥は落ち着いた様子で、苦しむ・焦げる・火花・煙・稲妻マーク・×の目・涙・汗・羽が散る・落ちる・倒れる、は描かない。注意の看板・どくろ・「危険」の文字も描かない。
   本文の感電事故・停電・切れて垂れ下がった電線・カラスの巣・針金ハンガーは描かない。
-- **本文にない数値・固有名詞を描き込まない。**描いてよい数字は、イラスト2の見出し「1本の電線に両足」の「1」だけ。
+- **本文にない数値・固有名詞を描き込まない。**描いてよい数字は、イラスト2の見出し「1本の電線に両足」の「1」と、イラスト3の題「1本の電線の上は、ほとんど平ら」の「1」だけ。
   「6,600ボルト」「6600V」「100V」「200V」「V」「ボルト」「2020年」「3月」、メーター・目盛り、
   機関名・地名・人名(ハーバード大学・イリノイ大学・ワシントン州立大学・パナソニック・USGS・アメリカ地質調査所・魚類野生生物局・環境省・北海道・東京電力・九州電力・群馬県・京都駅・イギリス)、
   鳥の種類(オジロワシ・ワシ・タカ・スズメ・カラス)、「抵抗」「送電線」「配電線」「感電事故」「停電」「危険」「安全」「大丈夫」「通せんぼ」は**画像には入れない**。
 - **配色はブランドの4色パレット(CLAUDE.md「配色」)を守る**: 背景・空・パネルの中=クリーム、電線=ダークブラウン、電柱=淡ティール、がいし=クリーム、流れの矢印=ディープティール+クリームのふち、
-  水=淡ティール、すべり台=テラコッタ、床・地面=陰影色、小鳥=テラコッタ+クリームのおなか、大きな鳥=陰影色+クリームの頭、線・文字=ダークブラウン。
+  水=淡ティール、すべり台・山=テラコッタ、床・地面=陰影色、小鳥=テラコッタ+クリームのおなか、大きな鳥=陰影色+クリームの頭、線・文字=ダークブラウン。
   **黄色(マスタードイエロー `#E0B84C`)はポインセチアの記事だけの例外なので、この記事では使わない。**
   黄色・金色・白・水色・空色・青・灰色・黒・緑・赤・ピンク・紫・グラデーション・光るぼかし・火花の光など新しい色は使わない。
 - 腕金(横木)・変圧器・街灯・ケーブルの束・電線のたるみの飾り・巣・雲・太陽・月・雨・雪・温度計・メーター・定規・ロゴ・地図・旗など、指定していないものは描かない。
-  電柱とがいしはカバーとイラスト2の右のコマだけ、すべり台・水はイラスト1だけ。
+  電柱とがいしはカバーとイラスト2の右のコマだけ、すべり台はイラスト1だけ、水はイラスト1とイラスト3の左のコマ(池)だけ、山はイラスト3の左のコマだけ。
 
 ---
 
@@ -98,6 +119,7 @@
 | 記事カバー(`covers/densen-no-tori.png`、1280×670) | ⬜ 未生成。プロンプト作成済み |
 | 解説イラスト1(`illustrations/densen-no-tori-01.png`、水のたとえ。左=すべり台を水が流れ下りる〈高さの差がある=電圧がある=電流が流れる〉、右=平らな床で水がとどまる〈高さの差がない〉。下に「電位=電気の高さ」「電圧=高さの差」「電流=電気の流れ」) | ⬜ 未生成。プロンプト作成済み |
 | 解説イラスト2(`illustrations/densen-no-tori-02.png`、3コマのくらべ。左=1本の電線に両足でとまる小鳥〈体に流れる電気はほんのわずか〉、まん中=大きな鳥の翼の先が別の電線に、右=大きな鳥の翼の先が電柱に〈体が電気の通り道になり、危ない〉。右のコマに、電柱と電線のあいだのがいし) | ⬜ 未生成。プロンプト作成済み |
+| 解説イラスト3(`illustrations/densen-no-tori-03.png`、山の上の平らな池のたとえ。左=高い山の上の平らな池〈とても高いところにあっても、水はどちらにも流れない〉、右=1本の電線にとまった小鳥〈電気の高さがどんなに高くても、電線の上はどこもほぼ同じ。足と足のあいだの差はとても小さい〉。矢印なし。2026-12-23 追加、本文では64行目でイラスト1と2のあいだ) | ⬜ 未生成。プロンプト作成済み |
 
 生成後、下記「生成後のチェックリスト」に沿ってサイズ・内容をコードと目視で検証し、Opus QA(`note-qa`)にかけること。
 
@@ -112,9 +134,9 @@
 Flat, warm, friendly children's educational illustration in the style of a Japanese picture book for elementary school children. Simple flat shapes with soft rounded corners and clean vector-like lines with a dark brown outline (#483628). No photorealism. Circles must be truly round, straight lines must be truly straight, and all sizes, lengths and positions must keep exactly the proportions given in this prompt. Use only these colors: cream background (#fbf3e4), terracotta orange (#e08454) with its shadow tone (#bf673c), deep teal (#3a6960) with its light tone (#92b5ab), and dark brown (#483628) for outlines and text. Do not introduce any other colors such as yellow, gold, white, light blue, sky blue, blue, gray, black, green, red, pink or purple, and do not use gradients, glows, sparkles, soft shading or transparency that create new colors. The color codes are instructions for you only; never write color codes into the image, and never write any letters or numbers other than the text that is explicitly allowed at the end of this prompt. The colors have fixed meanings in this picture. The sky and the air are always plain cream. A power line, only where this prompt asks for one, is always one thick, straight, dark brown line, drawn as one single line: never doubled, never as two parallel lines, never with a shadow line beside it and never as a bundle of cables. A utility pole, only where this prompt asks for one, is a straight vertical post of flat light teal (#92b5ab) with a dark brown outline, with no crossarms, no transformers, no lamps, no steps and no cables on it. An insulator, only where this prompt asks for one, is a small cream stack of three rounded discs with a dark brown outline that stands on the flat top of a pole and holds the power line on its top, so that the power line never touches the pole itself. Water, only where this prompt asks for it, is flat light teal with a dark brown outline. Ground and floors are flat shadow tone (#bf673c) with a dark brown top edge. Every flow, whether of water or of electricity, is shown only by deep teal (#3a6960) arrows with a thin cream border, and only where this prompt asks for them. Small birds, only where this prompt asks for them, are simple and round like sparrows, with a flat terracotta orange body, a cream belly, a small shadow-tone beak, small dark brown feet and small dark brown dot eyes. Large birds, only where this prompt asks for them, look like a hawk or an eagle, with flat shadow-tone wings and body, a cream head, a small dark brown beak, dark brown feet and small dark brown dot eyes. All birds look calm and natural, like real birds drawn simply: they do not smile, talk, wear clothes or make faces. Nothing in the picture shows pain or harm: no sparks, no lightning bolts, no zigzag electricity symbols, no flashes, no glowing lines, no fire, no smoke, no burn marks, no loose or falling feathers, no fallen, hurt or frightened birds, no X-shaped eyes, no tears, no sweat drops, no skulls, no warning signs and no danger marks. Do not draw any people, children, hands, human faces or human bodies anywhere in the image, and do not draw ladders, kites, kite strings, fishing rods, balloons, drones, trees, buildings, houses, cars, roads, street lights, transformers, bird nests, wire hangers, clouds, the Sun, the Moon, rain, snow, thermometers, meters, rulers, measuring scales, logos, maps, flags, or anything else that this prompt does not ask for. The mood is calm, gentle and quiet, suitable for children.
 ```
 
-色の使い分け(3枚で統一): 背景・空・コマの中・カバーのパネルの中=クリーム(パネルは太いダークブラウンの線で囲む)、電線=ダークブラウンの太い1本の線、
+色の使い分け(カバーと解説イラスト3枚の計4枚で統一): 背景・空・コマの中・カバーのパネルの中=クリーム(パネルは太いダークブラウンの線で囲む)、電線=ダークブラウンの太い1本の線、
 電柱=淡ティール+ダークブラウンの線、がいし=クリームの3段の円盤+ダークブラウンの線、流れ(水・電気)の矢印=ディープティール+細いクリームのふち、
-水=淡ティール+ダークブラウンの線、すべり台=テラコッタ、床・地面=陰影色(上の縁はダークブラウンの線)、小鳥=テラコッタ+クリームのおなか、大きな鳥=陰影色+クリームの頭、
+水(すべり台の水・水たまり・山の上の池)=淡ティール+ダークブラウンの線、すべり台・山=テラコッタ、床・地面=陰影色(上の縁はダークブラウンの線)、小鳥=テラコッタ+クリームのおなか、大きな鳥=陰影色+クリームの頭、
 「高さの差」の両矢印・点線・引き出し線・枠・下の帯の枠=ダークブラウン、文字=ダークブラウン。
 
 ---
@@ -133,7 +155,7 @@ Flat, warm, friendly children's educational illustration in the style of a Japan
 
 **注意**:
 - 電線は**1本だけ**。小鳥は3羽とも、**両足が同じ1本の電線の上**。電線は**がいしの上にだけ**のり、電柱に直接ふれない。
-- 小鳥は落ち着いて羽を休めている。電柱・がいしにふれない。矢印・ラベル・水・大きな鳥はカバーには描かない(仕組みはイラスト1・2で示す)。
+- 小鳥は落ち着いて羽を休めている。電柱・がいしにふれない。矢印・ラベル・水・大きな鳥はカバーには描かない(仕組みはイラスト1〜3で示す)。
 - 人物・はしご・たこ・釣りざお・木・建物・稲妻マークは描かない。タイトル以外の文字・数字は入れない(カバーには数字が1つも無い)。
 
 ```
@@ -214,8 +236,8 @@ The only text allowed in the image is the Japanese title above, written in those
 - 平らな床に水をこぼしたら、少し広がるだけで、どちらかへ流れつづけることはない。高さの差がないから(本文32〜34行目)。
 - 電気の流れのことを「電流」という。電流は「電気の高さ」に差があるところを流れる。電気の高さのことを「電位」という(本文36〜38行目)。
 - 2か所の電気の高さの差を「電圧」という。電圧は、すべり台のてっぺんと下の高さの差のようなもの。差がなければ、電気は流れようとしない(本文40〜42行目)。
-- すべり台・平らな床のたとえは書き手によるもの。電気と水は同じものではないので、たとえは仕組みをイメージするための目安(本文219行目)。→ 下の帯の先頭に「電気でいうと」を置く。
-- 本文60〜62行目の山の上の池、72行目の水の通り道(抵抗)、94行目の水路は描かない(冒頭「📎マーカーから変えた点」)。
+- すべり台・平らな床のたとえは書き手によるもの。電気と水は同じものではないので、たとえは仕組みをイメージするための目安(本文221行目)。→ 下の帯の先頭に「電気でいうと」を置く。
+- 本文60〜62行目の山の上の池、74行目の水の通り道(抵抗)、96行目の水路は描かない(冒頭「📎マーカーから変えた点」)。山の上の池はイラスト3で描く。
 
 **重要(科学的な正確さ・仕組みを歪めない)**:
 - **水が流れる向き(最重要)**: 水と3本の矢印は、すべり台の**上(高い)から下(低い)へだけ**向かう。上向き・左向きの矢印、坂を上る水、宙に飛ぶしぶきは描かない。
@@ -275,19 +297,19 @@ All Japanese text must be crisp, correctly formed characters in dark brown, larg
 
 ## 3. 解説イラスト2: 感電しないとき、危ないとき(3コマのくらべ)(`illustrations/densen-no-tori-02.png`)
 
-本文該当箇所: 96行目の📎(「2か所にふれると、通り道ができてしまう」節の、「このとき鳥の体は、高い池と低い谷をつなぐ水路のようになります。体の中を、電気がいきおいよく流れてしまうのです。」の直後)。マーカーの文言:
+本文該当箇所: 98行目の📎(「2か所にふれると、通り道ができてしまう」節の、「このとき鳥の体は、高い池と低い谷をつなぐ水路のようになります。体の中を、電気がいきおいよく流れてしまうのです。」の直後)。マーカーの文言:
 「2つの場面のくらべ。左は1本の電線に両足でとまる小鳥〈体の中に電気はほとんど流れない。電気は電線の中をそのまま進む〉。右は大きな鳥が翼を広げ、翼の先が別の電線や電柱にふれている様子〈体が電気の通り道になり危ない〉。電柱と電線のあいだの「がいし」も描く」
 
 本文との対応:
 - 1本の電線の上では、どこでも電気の高さがほぼ同じ。鳥は、その1本の電線に2本の足でとまっている。足と足のあいだの電気の高さの差はとても小さい(本文50〜52行目)。
 - 差がほとんどないので、鳥の体には電気がほとんど流れない(本文54行目)。
-- じつは、ほんのわずかは流れる。けれどもその量はとても少なく、鳥は何も感じないほど。電気の大部分は、鳥の体には入らずに、通りやすい電線の中をそのまま進む(本文68・78・80行目)。
-  「1つも流れない」は言いすぎで、「ほんのわずかで、害がないほど少ない」が正確(本文82行目)。→ **左のコマの鳥の体に、とても細い矢印を1本描く。**
-- 鳥が感電するのは、電気の高さがちがう2か所に同時にふれたとき。電気の高さがちがう別の電線に翼の先がふれたとき(本文88〜90行目)。→ **まん中のコマ。**
-- 電線をささえる電柱に体の一部がふれたときも危険。電柱は地面に深くうめられていて、電線とは電気の高さがちがう(本文92行目)。1本の電線にとまった鳥が、広げた翼の先で電柱にふれると、電気は鳥の体を通って流れる(本文20行目)。→ **右のコマ。**
-- 電柱と電線のあいだには「がいし」という電気を通しにくい部品がはさまっている。電気が電柱のほうへぬけていかないように通せんぼしている(本文104〜106行目)。→ **右のコマのがいし。矢印はがいしを通らない。**
-- とくに危ないのは翼の大きな鳥(本文98〜100行目)。→ まん中・右のコマは大きな鳥。種類の名前は書かない。
-- 本文108行目の電線の間を広げる・カバーをかける工夫、114〜140行目の人の話、144〜154行目のカラスの巣は描かない。
+- じつは、ほんのわずかは流れる。けれどもその量はとても少なく、鳥は何も感じないほど。電気の大部分は、鳥の体には入らずに、通りやすい電線の中をそのまま進む(本文70・80・82行目)。
+  「1つも流れない」は言いすぎで、「ほんのわずかで、害がないほど少ない」が正確(本文84行目)。→ **左のコマの鳥の体に、とても細い矢印を1本描く。**
+- 鳥が感電するのは、電気の高さがちがう2か所に同時にふれたとき。電気の高さがちがう別の電線に翼の先がふれたとき(本文90〜92行目)。→ **まん中のコマ。**
+- 電線をささえる電柱に体の一部がふれたときも危険。電柱は地面に深くうめられていて、電線とは電気の高さがちがう(本文94行目)。1本の電線にとまった鳥が、広げた翼の先で電柱にふれると、電気は鳥の体を通って流れる(本文20行目)。→ **右のコマ。**
+- 電柱と電線のあいだには「がいし」という電気を通しにくい部品がはさまっている。電気が電柱のほうへぬけていかないように通せんぼしている(本文106〜108行目)。→ **右のコマのがいし。矢印はがいしを通らない。**
+- とくに危ないのは翼の大きな鳥(本文100〜102行目)。→ まん中・右のコマは大きな鳥。種類の名前は書かない。
+- 本文110行目の電線の間を広げる・カバーをかける工夫、116〜142行目の人の話、146〜156行目のカラスの巣は描かない。
 
 **重要(科学的な正確さ・仕組みを歪めない)**:
 - **左のコマの電線は1本(最重要)**: 左のコマを横切る電線は**1本だけ**。電気の大部分を示す矢じりは**線の上に**置き、線の横に別の矢印の列を並べない(2本目の電線に見えるため)。
@@ -344,8 +366,8 @@ All Japanese text must be crisp, correctly formed characters in dark brown, larg
 - **がいしの位置(最重要)**: 右のコマで、がいしが**電柱のてっぺんと電線のあいだ**にあり、電線が電柱に直接ふれていないか。がいしが電線の上にのっている・電柱の横についている・2つ以上ある・腕金(横木)が描き足されている、は不採用か PIL で修正。
 - **矢印の道筋(最重要)**: まん中=下の線→足→体→右側の翼→翼の先(上の線)、右=線→足→体→左側の翼→翼の先→電柱の中を少し下へ、が1本の道としてつながっているか。
   がいしの中を通る矢印・電線から直接電柱へ下りる矢印・道筋と関係のない矢印が無いか。右のコマの矢印が電柱の中で止まり、地面まで行っていないか。
-- **左のコマの「ほんのわずか」(最重要)**: 小鳥の体の中に、左の足から右の足へ向かう**細く小さい矢印**が1本あるか。矢印が無い(=「1つも流れない」に見え、本文82行目と食い違う)、
-  線の上の矢じりと同じくらい太い・大きい(=たくさん流れるように見え、本文54・80行目と食い違う)、は不採用。電線の上の矢じりが右向きにそろっているか。
+- **左のコマの「ほんのわずか」(最重要)**: 小鳥の体の中に、左の足から右の足へ向かう**細く小さい矢印**が1本あるか。矢印が無い(=「1つも流れない」に見え、本文84行目と食い違う)、
+  線の上の矢じりと同じくらい太い・大きい(=たくさん流れるように見え、本文54・82行目と食い違う)、は不採用。電線の上の矢じりが右向きにそろっているか。
 - **怖い表現が無いか(最重要)**: 鳥が落ち着いた様子か。火花・稲妻マーク・光る線・煙・焦げ・×の目・涙・汗・苦しむ表情・羽が散る・落ちる鳥が無いか。注意の看板・「危険」の文字が無いか。
 - ラベルの対応: 「電線」→左のコマの線、「ほんのわずか」→小鳥の体の中の細い矢印、「電気の大部分は/電線の中を進む」→線の上の矢じり、「別の電線」→まん中のコマの上の線、
   「がいし」→がいし、「電柱」→電柱。見出し「1本の電線に両足」「翼の先が別の電線に」「翼の先が電柱に」が正しいコマの上にあるか。
@@ -363,23 +385,94 @@ All Japanese text must be crisp, correctly formed characters in dark brown, larg
 
 ---
 
+## 4. 解説イラスト3: 1本の電線の上は、ほとんど平ら(山の上の平らな池のたとえ)(`illustrations/densen-no-tori-03.png`)
+
+本文該当箇所: 64行目の📎(「1本の電線の上は、ほとんど平ら」節の末尾、「池はとても高いところにあります。けれども池の中は平らなので、水はどちらにも流れていきませんよね。」の直後。
+本文ではイラスト1〈44行目〉とイラスト2〈98行目〉のあいだに来る)。マーカーの文言:
+「山の上の平らな池のたとえ。左は高い山の上にある平らな池〈とても高いところにあっても、池の中は平らなので水はどちらにも流れない〉、右は1本の電線にとまった小鳥〈電気の高さがどんなに高くても、1本の電線の上はほぼ同じ。足と足のあいだの電気の高さの差はとても小さい〉」
+
+本文との対応:
+- 電線は電気をとても通しやすい。そのため、1本の電線の上では、どこでも電気の高さがほぼ同じ(本文50行目)。→ **右のコマの下の文。**
+- 鳥は、その1本の電線に2本の足でとまっている。2本の足はすぐとなりにあるので、足と足のあいだの電気の高さの差はとても小さくなる(本文52行目)。→ **右のコマの「足と足のあいだの/電気の高さの差は、とても小さい」。**
+- 電線の電気の高さが、どんなに高くても同じ。山の上にある、平らな池を思いうかべてください(本文60行目)。→ **題・左右のコマの対比。**
+- 池はとても高いところにある。けれども池の中は平らなので、水はどちらにも流れていかない(本文62行目)。→ **左のコマ。**
+- 山の上の池のたとえは書き手によるもの。電気と水は同じものではないので、たとえは仕組みをイメージするための目安(本文221行目)。
+- 鳥の体に流れる電気の量(本文54行目「ほとんど流れません」、70行目「ほんのわずかは流れます」)はイラスト2の左のコマの役目なので、ここでは描かない。
+  本文96行目の「高い池と低い谷をつなぐ水路」もイラスト2の範囲の話なので描かない(谷・水路は描かない)。
+
+**重要(科学的な正確さ・仕組みを歪めない)**:
+- **池の水が流れ出ない(最重要)**: 池の水面は**完全に水平**で、池は山のてっぺんの浅いくぼみに収まり、水面は両側のふちより低い。滝・川・小川・あふれる水・斜面をつたう水・しずくは1つも描かない
+  (本文62行目「水はどちらにも流れていきません」と正反対になるため)。
+- **矢印を1本も描かない(最重要)**: 左のコマ(流れない)にも、右のコマ(流れる量の話をしない)にも、左右のコマのあいだにも、矢印・矢じりを描かない。
+- **右のコマは電線1本と小鳥1羽だけ(最重要)**: 電線は1本の太い線で、小鳥の両足は**同じ1本の線の上**。右のコマに山・地面・電柱・がいし・2本目の線を描かない
+  (「電気の高さ」を「電線が空の高いところにあること」と取り違えさせないため。冒頭の対策12)。
+- **右のコマに「流れない」と書かない**: 鳥の体に電気が1つも流れないと読ませないため(本文84行目「少し言いすぎ」)。右のコマの文字は、本文50・52・60行目の言い方だけにする。
+- 山に、木・草・雪・岩・道・家・旗・人・はしごを描かない。山の上に人や動物を描かない。
+
+```
+A landscape illustration with a four to three aspect ratio and a plain cream background. It is a simple, friendly picture-book diagram for children that compares two things side by side: a flat pond on top of a very high mountain, where the water does not flow in any direction even though the pond is very high, because the inside of the pond is flat; and one small bird sitting on one power line, where the height of the electricity is almost the same everywhere along that line, however high it is. It is not a technical chart: there are no axes, no grids, no rulers, no scales, no tick marks and no arrows or arrowheads of any kind, and the only number in the image is the one in the title listed at the end of this prompt.
+
+At the very top of the image, centered, write 「1本の電線の上は、ほとんど平ら」 in bold dark brown.
+
+Below the title, draw two frames of exactly the same size side by side, a left frame and a right frame, with a clear gap between them and with their tops and bottoms exactly lined up. Each frame is a rounded rectangle about nine twentieths of the image width wide and about nine twentieths of the image height tall, with a cream fill and a dark brown outline. Just above the left frame, centered on it, write 「山の上の平らな池」 in large bold text. Just above the right frame, centered on it, write 「電線にとまった鳥」 in large bold text. Nothing is drawn in the gap between the two frames: no arrow, no equals sign and no line.
+
+The left frame: the bottom one sixth of the frame is ground, one flat shadow-tone (#bf673c) band with a straight horizontal top edge drawn as a dark brown line, staying inside the frame's rounded outline. On the ground stands exactly one large, tall mountain: one single flat terracotta orange (#e08454) shape with a dark brown outline, centered in the frame. Its base rests on the top edge of the ground and is about four fifths of the frame's width wide. Its two sides rise as smooth, straight slopes up to a wide, flat, perfectly horizontal top at about one quarter of the frame's height from the top of the frame; this flat top is about two fifths of the frame's width wide. In the middle of the flat top there is one shallow, wide dip, and exactly one flat light teal pond with a dark brown outline fills this dip. The pond is about three tenths of the frame's width wide. The top surface of the pond is one perfectly straight, perfectly horizontal line, a little lower than the flat top of the mountain on both sides, so that the pond is held inside the dip on both sides. The water stays only in the pond: there is no waterfall, no river, no stream, no overflowing water, no drops and no water at all on the slopes or on the ground. There is nothing else on the mountain: no trees, no grass, no snow, no rocks, no paths, no houses, no flags, no animals and no people.
+
+Label in the left frame: in the empty cream air above the mountain, to the upper right of the pond, write 「池の中は平ら」 in bold, with one thin straight dark brown leader line that goes down and ends on the flat top surface of the pond. Below the left frame, centered on it, write 「とても高いところにあっても」 in bold on one line, and on the next line write 「水はどちらにも流れない」 in bold.
+
+The right frame: exactly one power line crosses this frame, one thick, straight, horizontal dark brown line from the left side of the frame to the right side, at half of the frame's height. There is no ground, no mountain, no pole, no insulator and no other line in this frame; everything else in the frame is plain cream sky. In the middle of the frame, exactly one small round bird sits on top of this power line, facing the viewer, about one quarter of the frame's width wide, upright, with its wings folded against its body, looking calm. Its two small dark brown feet stand side by side on the same power line, a short distance apart, both gripping that one line. The bird touches nothing else. There are no arrows and no arrowheads anywhere in this frame, neither on the line nor on the bird.
+
+Labels in the right frame, each with one thin straight dark brown leader line: above the line near the left side of the frame, write 「電線」, with a leader line that ends on the power line. Below the line, centered in the frame, write 「足と足のあいだの」 on one line and 「電気の高さの差は、とても小さい」 on the next line, with one leader line that goes straight up and ends on the power line exactly at the middle point between the bird's two feet. Below the right frame, centered on it, write 「電気の高さがどんなに高くても」 in bold on one line, and on the next line write 「電線の上は、どこもほぼ同じ」 in bold.
+
+Keep a clear empty margin above the title, below the bottom texts and at the left and right edges, about one twentieth of the image height, so that no text, frame, mountain or bird touches or is cut off by the edges. The mountain, the pond and the bird stay completely inside their frames. Labels must not overlap the mountain, the pond, the bird or the power line, except for the thin leader lines.
+
+Flat, warm, friendly children's educational illustration in the style of a Japanese picture book for elementary school children. Simple flat shapes with soft rounded corners and clean vector-like lines with a dark brown outline (#483628). No photorealism. Circles must be truly round, straight lines must be truly straight, and all sizes, lengths and positions must keep exactly the proportions given in this prompt. Use only these colors: cream background (#fbf3e4), terracotta orange (#e08454) with its shadow tone (#bf673c), deep teal (#3a6960) with its light tone (#92b5ab), and dark brown (#483628) for outlines and text. Do not introduce any other colors such as yellow, gold, white, light blue, sky blue, blue, gray, black, green, red, pink or purple, and do not use gradients, glows, sparkles, soft shading or transparency that create new colors. The color codes are instructions for you only; never write color codes into the image, and never write any letters or numbers other than the text that is explicitly allowed at the end of this prompt. The colors have fixed meanings in this picture. The sky and the air are always plain cream. A power line, only where this prompt asks for one, is always one thick, straight, dark brown line, drawn as one single line: never doubled, never as two parallel lines, never with a shadow line beside it and never as a bundle of cables. A utility pole, only where this prompt asks for one, is a straight vertical post of flat light teal (#92b5ab) with a dark brown outline, with no crossarms, no transformers, no lamps, no steps and no cables on it. An insulator, only where this prompt asks for one, is a small cream stack of three rounded discs with a dark brown outline that stands on the flat top of a pole and holds the power line on its top, so that the power line never touches the pole itself. Water, only where this prompt asks for it, is flat light teal with a dark brown outline. Ground and floors are flat shadow tone (#bf673c) with a dark brown top edge. Every flow, whether of water or of electricity, is shown only by deep teal (#3a6960) arrows with a thin cream border, and only where this prompt asks for them. Small birds, only where this prompt asks for them, are simple and round like sparrows, with a flat terracotta orange body, a cream belly, a small shadow-tone beak, small dark brown feet and small dark brown dot eyes. Large birds, only where this prompt asks for them, look like a hawk or an eagle, with flat shadow-tone wings and body, a cream head, a small dark brown beak, dark brown feet and small dark brown dot eyes. All birds look calm and natural, like real birds drawn simply: they do not smile, talk, wear clothes or make faces. Nothing in the picture shows pain or harm: no sparks, no lightning bolts, no zigzag electricity symbols, no flashes, no glowing lines, no fire, no smoke, no burn marks, no loose or falling feathers, no fallen, hurt or frightened birds, no X-shaped eyes, no tears, no sweat drops, no skulls, no warning signs and no danger marks. Do not draw any people, children, hands, human faces or human bodies anywhere in the image, and do not draw ladders, kites, kite strings, fishing rods, balloons, drones, trees, buildings, houses, cars, roads, street lights, transformers, bird nests, wire hangers, clouds, the Sun, the Moon, rain, snow, thermometers, meters, rulers, measuring scales, logos, maps, flags, or anything else that this prompt does not ask for. The mood is calm, gentle and quiet, suitable for children. In this image, there are no arrows or arrowheads of any kind, no poles, no insulators, no slide, no valley, no channel and no large birds; the only mountain, the only ground and the only water are in the left frame, and the only water is the one flat pond on top of the mountain; the only power line is the one line in the right frame, and the only bird is the one small bird sitting on it.
+
+All Japanese text must be crisp, correctly formed characters in dark brown, large enough for children to read. The only text allowed in the image is these Japanese words and sentences, each written exactly once: 「1本の電線の上は、ほとんど平ら」「山の上の平らな池」「電線にとまった鳥」「池の中は平ら」「とても高いところにあっても」「水はどちらにも流れない」「電線」「足と足のあいだの」「電気の高さの差は、とても小さい」「電気の高さがどんなに高くても」「電線の上は、どこもほぼ同じ」. The only number allowed is the single numeral one at the start of the title 1本の電線の上は、ほとんど平ら; it must clearly be the numeral one, not the letter I or l and not a kanji. Do not draw any other numbers, voltages, units, the letter V, other text, letters, English words, bird names, mountain names, the words 安全, 大丈夫, 危険, 抵抗, 谷 or 水路, symbols used as text or color codes anywhere in the image. The leader lines and the frames are drawn shapes, not text.
+```
+
+**生成後の確認ポイント**:
+- **池の水が流れ出ていないか(最重要)**: 池の水面が水平で、池が山のてっぺんのくぼみに収まっているか。滝・川・小川・あふれる水・斜面の水・しずくが1つでもあれば不採用
+  (本文62行目「水はどちらにも流れていきません」と正反対)。池が斜めに傾いている・山の斜面の途中にある・山のてっぺんからはみ出している、も不採用。
+- **矢印が1本も無いか(最重要)**: 左右のコマにも、コマのあいだにも、矢印・矢じり・「=」の記号が無いか。ディープティールの形が描かれていたら拡大して確かめる。
+- **右のコマの電線の本数と足の位置(最重要)**: 右のコマの電線が**1本だけ**か(平行な2本・影の線・束になっていないか)。小鳥の**両足が同じ1本の電線の上**にあるか(宙に浮いている・ぶら下がっている、は不採用)。
+  下記チェックリストの測定コマンドで、右のコマの横に長い線の本数を数える。
+- **右のコマに余計なものが無いか(最重要)**: 山・地面・電柱・がいし・2羽目の鳥・大きな鳥が描かれていないか(「電気の高さ」を物の高さと取り違えさせないため)。
+  右のコマに「流れない」の文字が入っていないか(本文84行目と食い違う)。
+- ラベルの対応: 「池の中は平ら」→池の水面、「電線」→右のコマの線、「足と足のあいだの/電気の高さの差は、とても小さい」→2本の足のあいだの電線。
+  「とても高いところにあっても/水はどちらにも流れない」が左のコマの下、「電気の高さがどんなに高くても/電線の上は、どこもほぼ同じ」が右のコマの下にあるか(左右が逆なら不採用)。
+  見出し「山の上の平らな池」が左、「電線にとまった鳥」が右のコマの上にあるか。
+- 文字(1本の電線の上は、ほとんど平ら/山の上の平らな池/電線にとまった鳥/池の中は平ら/とても高いところにあっても/水はどちらにも流れない/電線/足と足のあいだの/電気の高さの差は、とても小さい/電気の高さがどんなに高くても/電線の上は、どこもほぼ同じ)が崩れていないか
+  (「電」が「雷」に、「線」が「綿」「緑」に、「池」が「地」「他」に、「平」が「半」「干」に、「鳥」が「烏」「島」に、「差」が「着」「羊」に、「足」が「是」に化けていないか、
+  「とまった」の小さい「っ」、「ほとんど」「どちら」「どんなに」「どこも」「ほぼ」の濁点・半濁点、「1」が「I」「l」「一」に化けていないかに注意)、端で切れていないか。
+  題の「1」以外の数字・英字・「V」・色コード・鳥や山の名前・「谷」「水路」の文字が紛れ込んでいないか。
+- 配色: 山がテラコッタ(緑・茶色・灰色になっていないか。山は緑に描かれやすい)、池が淡ティール(水色・青になっていないか)、山のてっぺんに白い雪が無いか、地面が陰影色、小鳥がテラコッタ、電線がダークブラウンか。
+- 人物・はしご・たこ・釣りざお・木・草・家・雲・太陽・電柱・巣が描かれていないか。鳥が落ち着いた様子か(笑顔・服・×の目・火花・稲妻が無いか)。
+- **池の水の流れ出し・矢印・右のコマの余計なもの・電線の本数のどれかが再生成でも直らない場合は、図全体を PIL で作図し直す**
+  (枠=角丸の四角、地面=長方形、山=多角形〈台形〉、池=山のてっぺんのくぼみに合わせた多角形で上の辺を水平に、電線=太い直線、小鳥=体の楕円+おなかの楕円+目の点+足の短い線で、座標計算で正確に描ける。
+  文字は IPAゴシックで描く。IPAGothic に「電」「線」「池」「平」「山」「差」「鳥」「足」「高」のグリフがあることは `fc-list ':charset=…'` で確認済み〈2026-12-23〉)。
+  余計な矢印・滝・川だけの誤りは、その部分を背景の色(空はクリーム、山はテラコッタ、地面は陰影色)で塗りつぶす。文字だけの崩れは、その部分をクリームで塗りつぶして IPAゴシックで書き直す。
+
+---
+
 ## 生成後のチェックリスト
 
-- [ ] サイズ: カバーは **1280×670px**、解説イラスト1・2は **1200×900px**(4:3)に合わせる。生成画像のサイズを先に確かめる:
+- [ ] サイズ: カバーは **1280×670px**、解説イラスト1・2・3は **1200×900px**(4:3)に合わせる。生成画像のサイズを先に確かめる:
   ```bash
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('covers/densen-no-tori.png').size)"
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/densen-no-tori-01.png').size)"
   /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/densen-no-tori-02.png').size)"
+  /usr/bin/python3 -c "from PIL import Image;print(Image.open('illustrations/densen-no-tori-03.png').size)"
   ```
   (この環境では `python3` が `/usr/local/bin/python3` を指し、PIL の読み込みで `ImportError: cannot import name '_imaging'` になる。2026-12-22 にも同じエラーを確認済み。`/usr/bin/python3` で実行する)
 - [ ] **拡大か縮小かを取り違えない**: 生成画像が目標より**小さければ拡大**、**大きければ縮小**する。過去の Gemini の解説イラストは **1152×864** で出力されており、
   これを1200×900にするのは**拡大**(倍率およそ1.04)。カバーは過去に1280×670ちょうどで出力された例がある(その場合はサイズ変更なし)。
   下のコマンドは、比がずれていれば中央を基準に上下か左右を少しだけ切り落として比を合わせ、拡大・縮小のどちらをしたかを表示する
   (霜柱の記事のプロンプト集で、1152×864 → 1200×900 で「拡大」、1344×768 → 切り落として1344×704 → 1280×670 で「縮小」、1280×670 → 「サイズ変更なし」と出ることを、合成した画像で確認済みのコマンドと同じもの)。
-  引き伸ばす(縦横を別々の倍率にする)と、すべり台の坂・電柱・鳥の形がゆがむので使わない。
+  引き伸ばす(縦横を別々の倍率にする)と、すべり台の坂・電柱・鳥・山の形がゆがむので使わない。
   **切り落としが大きくなる場合(切り落とす幅か高さが元の1割を超える場合。正方形で出力された等)はリサイズせずに再生成する**(タイトル・ラベル・コマが切れるため)。
   コマンドの引数は「元の画像・保存先・幅・高さ」。上書きする前に元の画像を残しておく。
-  コマンドは下のブロック(ヒアドキュメントの中身は行頭に空白を入れずにコピーすること。字下げがあると Python がエラーになる)。イラストは引数を `illustrations/densen-no-tori-01.png illustrations/densen-no-tori-01.png 1200 900` 等に変える。
+  コマンドは下のブロック(ヒアドキュメントの中身は行頭に空白を入れずにコピーすること。字下げがあると Python がエラーになる)。イラストは引数を `illustrations/densen-no-tori-01.png illustrations/densen-no-tori-01.png 1200 900` 等に変える(イラスト3は `illustrations/densen-no-tori-03.png illustrations/densen-no-tori-03.png 1200 900`)。
 
 ```bash
 /usr/bin/python3 - covers/densen-no-tori.png covers/densen-no-tori.png 1280 670 <<'EOF'
@@ -398,10 +491,10 @@ else:print('%s: %dx%d -> %dx%d(倍率 %.3f)'%('拡大' if TW>cw else '縮小',cw
 im.save(dst);print(dst,Image.open(dst).size)
 EOF
 ```
-- [ ] **色チェック(3枚とも)**: パレット外の緑・青(水色・空色)・白・赤・ピンク・黄色の画素の割合を測る。どれかが **1% を超えたら**、その色の部分を目視で確認し、パレットの色に置き換えるか再生成する
-  (この記事では、電気の矢印・稲妻が黄色、水が水色・青、がいしが白、電柱が灰色で描かれやすい。灰色はこの判定では拾えないので目視で確かめる。黄色の例外色はこの記事には無いので、黄色も検出対象)
+- [ ] **色チェック(4枚とも)**: パレット外の緑・青(水色・空色)・白・赤・ピンク・黄色の画素の割合を測る。どれかが **1% を超えたら**、その色の部分を目視で確認し、パレットの色に置き換えるか再生成する
+  (この記事では、電気の矢印・稲妻が黄色、水・池が水色・青、がいし・山のてっぺんの雪が白、山が緑、電柱が灰色で描かれやすい。灰色はこの判定では拾えないので目視で確かめる。黄色の例外色はこの記事には無いので、黄色も検出対象)
   ```bash
-  for f in covers/densen-no-tori.png illustrations/densen-no-tori-01.png illustrations/densen-no-tori-02.png; do /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');im.thumbnail((400,400));b=im.tobytes();px=[tuple(b[i:i+3]) for i in range(0,len(b),3)];n=len(px);f=lambda k:'%.2f%%'%(100*sum(1 for r,g,b in px if k(r,g,b))/n);print(sys.argv[1],'緑',f(lambda r,g,b:g>r+25 and g>b+15),'青',f(lambda r,g,b:b>g+8 and b>r+30),'白',f(lambda r,g,b:r>238 and g>238 and b>238),'赤',f(lambda r,g,b:r>120 and g<0.4*r and b<0.5*r),'ピンク',f(lambda r,g,b:r>180 and b>0.55*r and b>g+15),'黄',f(lambda r,g,b:r>180 and g>150 and b<0.6*g))" $f; done
+  for f in covers/densen-no-tori.png illustrations/densen-no-tori-01.png illustrations/densen-no-tori-02.png illustrations/densen-no-tori-03.png; do /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');im.thumbnail((400,400));b=im.tobytes();px=[tuple(b[i:i+3]) for i in range(0,len(b),3)];n=len(px);f=lambda k:'%.2f%%'%(100*sum(1 for r,g,b in px if k(r,g,b))/n);print(sys.argv[1],'緑',f(lambda r,g,b:g>r+25 and g>b+15),'青',f(lambda r,g,b:b>g+8 and b>r+30),'白',f(lambda r,g,b:r>238 and g>238 and b>238),'赤',f(lambda r,g,b:r>120 and g<0.4*r and b<0.5*r),'ピンク',f(lambda r,g,b:r>180 and b>0.55*r and b>g+15),'黄',f(lambda r,g,b:r>180 and g>150 and b<0.6*g))" $f; done
   ```
 - [ ] **イラスト2の電線の本数の測定(最重要)**: 画像を横に3等分し(1つが1コマにあたる)、それぞれで「横に長い線」(ダークブラウン〈線の上のディープティールの矢じりも含める〉が、3等分した幅の4分の1以上つながっている行のまとまり)を数える。
   コマの枠の上の辺と下の辺も「横に長い線」として数えられるので、**合格の目安は 左のコマ=3本(枠の上・電線・枠の下)、まん中のコマ=4本(枠の上・上の電線・下の電線・枠の下)、右のコマ=4本(枠の上・電線・地面の上の線・枠の下)**。
@@ -444,30 +537,70 @@ EOF
   ```bash
   /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');W,H=im.size;[im.crop((W*i//3,0,W*(i+1)//3,H)).resize((W*2//3,H*2),Image.LANCZOS).save(sys.argv[2]+'-frame%d.png'%(i+1)) for i in range(3)];print('ok')" illustrations/densen-no-tori-02.png /tmp/densen-02
   ```
-- [ ] 日本語テキスト(タイトル・ラベル・キャプションとも)が崩れていないか拡大して確認(「電」が「雷」に、「鳥」が「烏」「島」に、「線」「感」「危」「翼」「柱」「圧」「位」「差」「床」の字形、
-  「カギ」「ギ」「がいし」「ほんのわずか」「すべり台」の濁点、小さい「っ」、かぎかっこの欠落、「=」の欠落、「1」の形)
+- [ ] **イラスト3の右のコマの電線の本数の測定(最重要)**: 画像を左右に2等分し、右半分(右のコマにあたる)で「横に長い線」(ダークブラウンかディープティールが、半分の幅の4分の1以上つながっている行のまとまり)を数える。
+  **合格の目安は3本(枠の上・電線・枠の下)**。4本以上なら、電線が2本に見えている(平行な線・影の線)か、右のコマに地面・山の線が描き足されているので、その y 座標のあたりを拡大して確かめる。
+  2本の線がくっついて描かれると1本として数えられるので、電線の「y=◯-◯」の幅が枠の線よりはっきり太い(枠の線の3倍以上)場合も拡大して確かめる。
+  コマが画像の2等分からずれて描かれた場合は、枠の辺が数えられないことがある。その場合は電線の本数だけを見る。左のコマ(山・池)は、山の上の辺・池の水面・地面の線の数え方が絵によって変わるので測らず、目で確かめる。
+  合成した図で動作確認済み(2026-12-23。1200×900の図、1152×864に縮めた図、JPEGで画質を落とした図で、どれも3本〈1200×900の図では、枠の上 `y=150-154`・電線 `y=348-357`・枠の下 `y=551-555`〉。
+  右のコマに平行な2本目の線を足した図では4本〈電線 `y=348-357` と `y=374-379`〉になり見分けられることも確認済み)。
+  (ヒアドキュメントの中身は行頭に空白を入れずにコピーすること)
+
+```bash
+/usr/bin/python3 - illustrations/densen-no-tori-03.png <<'EOF'
+import sys
+from PIL import Image
+im=Image.open(sys.argv[1]).convert('RGB');W,H=im.size
+P={'クリーム':(0xfb,0xf3,0xe4),'ティール':(0x3a,0x69,0x60),'線':(0x48,0x36,0x28),'淡ティール':(0x92,0xb5,0xab),'テラコッタ':(0xe0,0x84,0x54),'陰影':(0xbf,0x67,0x3c)}
+def nm(c):return min(P,key=lambda k:sum((a-b)**2 for a,b in zip(c,P[k])))
+px=im.load()
+a,b=W//2,W;need=(b-a)//4
+hit=[]
+for y in range(H*12//100,H*95//100):
+    best=cur=miss=0
+    for x in range(a,b):
+        if nm(px[x,y]) in ('線','ティール'):cur+=1+miss;miss=0;best=max(best,cur)
+        elif cur and miss<4:miss+=1
+        else:cur=miss=0
+    if best>=need:hit.append((y,best))
+groups=[]
+for y,l in hit:
+    if groups and y-groups[-1][-1][0]<=3:groups[-1].append((y,l))
+    else:groups.append([(y,l)])
+print('右のコマ(x=%d-%d): 横に長い線 %d本'%(a,b,len(groups)),' / '.join('y=%d-%d(長さ最大%dpx)'%(g[0][0],g[-1][0],max(l for _,l in g)) for g in groups))
+EOF
+```
+- [ ] **イラスト3の拡大確認(最重要)**: 左右のコマを切り出して2倍に拡大した画像を作り、池の水面が水平で山のくぼみに収まっているか(滝・川・しずくが無いか)、小鳥の両足が1本の電線の上にあるか、矢印が無いかを目で確かめる。
+  出力先は `/tmp/densen-03-left.png`(左)・`/tmp/densen-03-right.png`(右)。合成した図で、2枚が作られることを確認済み。
+  ```bash
+  /usr/bin/python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');W,H=im.size;[im.crop((W*i//2,0,W*(i+1)//2,H)).resize((W,H*2),Image.LANCZOS).save(sys.argv[2]+s+'.png') for i,s in enumerate(('-left','-right'))];print('ok')" illustrations/densen-no-tori-03.png /tmp/densen-03
+  ```
+- [ ] 日本語テキスト(タイトル・ラベル・キャプションとも)が崩れていないか拡大して確認(「電」が「雷」に、「鳥」が「烏」「島」に、「線」「感」「危」「翼」「柱」「圧」「位」「差」「床」「池」「平」「足」の字形、
+  「カギ」「ギ」「がいし」「ほんのわずか」「すべり台」「ほとんど」「どちら」「どんなに」「ほぼ」の濁点・半濁点、小さい「っ」、かぎかっこの欠落、「=」の欠落、「1」の形)
 - [ ] カバーのタイトルが確定タイトルと一字一句一致しているか確認(「電線にとまった鳥は、なぜ感電しないの? カギは足ではなく「電気の高さ」、人がさわると危ないわけ」・47字〈空白除き46字〉。かぎかっこ1組。数字なし)
 - [ ] カバーのタイトルが指定の5行(代案なら6行)で、上端・左端・右のパネルに接していないか、電柱・電線・小鳥がパネルからはみ出していないか確認
 - [ ] プロンプトの指示文(英語の文・見出し語・色コード・「power line」「insulator」等の英単語)が画像に描き込まれていないか確認(以前「STAGE 1/2/3」の描き込みがあったため)
 - [ ] **カバー・イラスト2: 電線の本数が指定どおりか(カバー1本、イラスト2は左1本・まん中2本・右1本)。小鳥・大きな鳥の両足が同じ1本の線の上か(最重要)**
 - [ ] **カバー・イラスト2の右のコマ: がいしが電柱のてっぺんと電線のあいだにあり、電線が電柱に直接ふれていないか(最重要)**
 - [ ] **イラスト2: 翼の先が上の線(まん中)・電柱そのもの(右)にすき間なくふれているか。矢印の道筋が足→体→翼の先→(電柱)で、がいしを通っていないか。左の小鳥の体に細い矢印が1本あるか(最重要)**
+- [ ] **イラスト3: 山の上の池の水面が水平で、滝・川・あふれる水が無いか。矢印が1本も無いか。右のコマが電線1本と小鳥1羽だけ(山・地面・電柱なし)で、両足が同じ1本の線の上か。右のコマに「流れない」の文字が無いか(最重要)**
 - [ ] **イラスト1: 水と矢印が上から下へだけ流れ、右のコマに矢印が無いか。下の帯の「電位=電気の高さ」「電圧=高さの差」「電流=電気の流れ」の対応と、左右のキャプションが正しいか(最重要)**
-- [ ] 崩れが再生成でも直らない場合は、PIL で直す・作図し直す(イラスト1は図全体、イラスト2は電線・がいし・矢印の部分〈足と翼の接触は再生成を優先し、だめなら図全体〉、カバーはパネルの中の電柱・電線・がいしか、タイトルの焼き込みか色の置き換え。文字だけの崩れは IPAゴシックで書き直し)
+- [ ] 崩れが再生成でも直らない場合は、PIL で直す・作図し直す(イラスト1は図全体、イラスト2は電線・がいし・矢印の部分〈足と翼の接触は再生成を優先し、だめなら図全体〉、イラスト3は図全体〈滝・余計な矢印だけなら背景の色で塗りつぶし〉、カバーはパネルの中の電柱・電線・がいしか、タイトルの焼き込みか色の置き換え。文字だけの崩れは IPAゴシックで書き直し)
 - [ ] **全画像共通: 人物・手・顔・はしご・たこ・たこの糸・釣りざお・風船・ドローン・木・建物が描かれていないか(人がまねをしたくなる絵にしない。最重要)**
 - [ ] 全画像共通: 火花・稲妻マーク・煙・焦げ・×の目・苦しむ鳥・落ちる鳥・羽が散る・注意の看板・どくろなど、怖い表現が無いか。鳥に笑顔・服などのキャラクター化が無いか
 - [ ] 全画像共通: 配色がブランドパレット6色(クリーム・テラコッタ・テラコッタ陰影・ディープティール・淡ティール・ダークブラウン)の範囲内か。
   黄色・金色(電気の矢印・稲妻)、水色・青(水)、白(がいし)、灰色(電柱)、緑が使われていないか(この記事では黄色の例外色を使わない)
-- [ ] 全画像共通: 腕金(横木)・変圧器・街灯・ケーブルの束・巣・針金ハンガー・雲・太陽など、指定していないものが無いか
+- [ ] 全画像共通: 腕金(横木)・変圧器・街灯・ケーブルの束・巣・針金ハンガー・雲・太陽・(イラスト3の山の)木・草・雪・家など、指定していないものが無いか
 - [ ] 本文にない具体的な数値・固有名詞(6,600ボルト・6600V・100V・200V・V・2020年・メーターの目盛り・ハーバード大学・イリノイ大学・USGS・魚類野生生物局・環境省・東京電力・九州電力・京都駅・
-  オジロワシ・ワシ・タカ・スズメ・カラス・抵抗・送電線・配電線・危険・安全・大丈夫等)が画像内に紛れ込んでいないか確認(イラスト2の見出し「1本の電線に両足」の「1」は除く)
+  オジロワシ・ワシ・タカ・スズメ・カラス・抵抗・送電線・配電線・危険・安全・大丈夫等)が画像内に紛れ込んでいないか確認(イラスト2の見出し「1本の電線に両足」の「1」と、イラスト3の題「1本の電線の上は、ほとんど平ら」の「1」は除く)
 - [ ] プロフィールアイコンは既存の `profile/icon.png` をそのまま使い、作り直していないか確認
 
 保存先の目安: `covers/densen-no-tori.png` /
 `illustrations/densen-no-tori-01.png`(水のたとえ。左=すべり台を水が流れ下りる、右=平らな床で水がとどまる。下に電位・電圧・電流の対応)/
-`illustrations/densen-no-tori-02.png`(3コマのくらべ。左=1本の電線に両足の小鳥〈体に流れる電気はほんのわずか〉、まん中=翼の先が別の電線に、右=翼の先が電柱に〈がいしも描く〉)
+`illustrations/densen-no-tori-02.png`(3コマのくらべ。左=1本の電線に両足の小鳥〈体に流れる電気はほんのわずか〉、まん中=翼の先が別の電線に、右=翼の先が電柱に〈がいしも描く〉)/
+`illustrations/densen-no-tori-03.png`(山の上の平らな池のたとえ。左=高い山の上の平らな池〈水はどちらにも流れない〉、右=1本の電線にとまった小鳥〈電気の高さはどこもほぼ同じ。足と足のあいだの差はとても小さい〉。矢印なし)
 
 生成後、本文中の📎マーカーに対応するファイルパスが一致していることを確認してください(マーカー自体を
 実画像への記法に差し替えるのは `note-formatter` の担当です):
 - `illustrations/densen-no-tori-01.png` … `articles/densen-no-tori.md` 44行目の📎(「電気は「高さの差」があると流れる」節の末尾、「差がなければ、電気は流れようとしません。ここが、鳥のなぞをとくカギになります。」の直後)
-- `illustrations/densen-no-tori-02.png` … `articles/densen-no-tori.md` 96行目の📎(「2か所にふれると、通り道ができてしまう」節の、「このとき鳥の体は、高い池と低い谷をつなぐ水路のようになります。体の中を、電気がいきおいよく流れてしまうのです。」の直後)
+- `illustrations/densen-no-tori-03.png` … `articles/densen-no-tori.md` 64行目の📎(「1本の電線の上は、ほとんど平ら」節の末尾、「池はとても高いところにあります。けれども池の中は平らなので、水はどちらにも流れていきませんよね。」の直後。イラスト1と2のあいだ)
+- `illustrations/densen-no-tori-02.png` … `articles/densen-no-tori.md` 98行目の📎(「2か所にふれると、通り道ができてしまう」節の、「このとき鳥の体は、高い池と低い谷をつなぐ水路のようになります。体の中を、電気がいきおいよく流れてしまうのです。」の直後)
