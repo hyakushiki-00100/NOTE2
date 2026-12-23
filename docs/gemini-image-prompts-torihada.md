@@ -140,11 +140,321 @@
 |---|---|
 | プロフィールアイコン | ✅ 既存の `profile/icon.png`(500×500)をそのまま流用。作り直さない |
 | 記事カバー(`covers/torihada.png`、1280×670) | ✅ 生成済み(2026-12-23)。JPEG を PNG に変換(生成画像が1280×670)。PIL 編集(`scratchpad/tori/peach.py`): 皮ふ・腕が肌色(約 #F8D8B8)で描かれていたため、肌色の画素を、明るさの差を残したままクリーム `#FBF3E4` 寄りに置き換えた(指示書の「皮ふ=クリーム、肌色を新しく使わない」に合わせるため)。タイトルは6行版で確定タイトルと一字一句一致(「?」は全角に見える)。右のパネルは雪の結晶と、毛が立ち根もとが盛り上がった腕の帯 |
-| 解説イラスト1(`illustrations/torihada-01.png`、皮ふの断面を左右に並べた比較。左=ふつうのとき〈毛がななめにねて、立毛筋はゆるんでいる〉、右=鳥肌のとき〈交感神経の合図で立毛筋が縮み、毛が立ち、根もとのまわりの皮ふが盛り上がる〉) | ✅ 生成済み(2026-12-23)。1152×864を1200×900に拡大。PIL 編集(`scratchpad/tori/peach.py`): 皮ふ・腕が肌色(約 #F8D8B8)で描かれていたため、肌色の画素を、明るさの差を残したままクリーム `#FBF3E4` 寄りに置き換えた(指示書の「皮ふ=クリーム、肌色を新しく使わない」に合わせるため)。左「ふつうのとき」(ななめにねた毛、立毛筋〈りつもうきん〉ゆるんでいる、毛の根もと、皮ふ、交感神経の線)、右「鳥肌のとき」(まっすぐ立った毛、皮ふが盛り上がる、立毛筋が縮む、交感神経から「縮め!」の合図の矢印) |
+| 解説イラスト1(`illustrations/torihada-01.png`、皮ふの断面を左右に並べた比較。左=ふつうのとき〈毛がななめにねて、立毛筋はゆるんでいる〉、右=鳥肌のとき〈交感神経の合図で立毛筋が縮み、毛が立ち、根もとのまわりの皮ふが盛り上がる〉) | ✅ 生成済み(2026-12-23)。1152×864を1200×900に拡大。PIL 編集(`scratchpad/tori/peach.py`): 皮ふ・腕が肌色(約 #F8D8B8)で描かれていたため、肌色の画素を、明るさの差を残したままクリーム `#FBF3E4` 寄りに置き換えた(指示書の「皮ふ=クリーム、肌色を新しく使わない」に合わせるため)。左「ふつうのとき」(ななめにねた毛、立毛筋〈りつもうきん〉ゆるんでいる、毛の根もと、皮ふ、交感神経の線)、右「鳥肌のとき」(まっすぐ立った毛、皮ふが盛り上がる、立毛筋が縮む、交感神経から「縮め!」の合図の矢印)。**2026-12-23 PIL で2つのコマの中を描き直した**(下の「イラスト1の PIL 編集(毛の角度の修正)」にスクリプト): 生成画像では皮ふより上の毛の角度が左 約67度・右 約75度(水平から、どちらも右に傾く)で左右の差が約8度しかなく、「ななめにねた毛」と「まっすぐ立った毛」の違いが見えなかった(確認ポイント「毛の向き」の不合格)。部分修正では毛が皮ふの表面で折れるため、2つのコマの枠の中(空気・皮ふ・表面の線・盛り上がり・毛・毛の根もと・立毛筋・交感神経・合図の矢印・引き出し線・枠の線)を、上の「PIL で作図し直す」の座標の目安をこの画像の位置(枠 x=53〜578 / 621〜1147、y=239〜845、皮ふの表面 y=487)に合わせて描き直した。左=毛は右上へ40度(皮ふより上150px)、根もとは同じ直線のまま左下へ210px、立毛筋は細長く(最大の太さ18px)少したわむ。右=毛は盛り上がり(幅130px・高さ28px)のてっぺんからまっすぐ上、根もとは真下へ、立毛筋は短く太い(最大36px)まっすぐな紡錘形。立毛筋の上の端は2コマとも、毛の出る点から右へ106px・表面から22px下(表面の線にふれない)。下の端は根もとの右側、上から140px。神経は左右とも枠の下から筋肉のまん中の下まで、矢印は右だけ。色はパレットの6色だけ(生成画像にあった立毛筋のすじ模様と、表面の二重線〈うすい肌色寄りの帯〉は無くなった)。ラベルの字は生成画像の字をそのまま切り出して貼り直し(文言は変えていない)、「ななめにねた毛」だけ右下へ(+36, +42)px移した(40度にねた毛と重ならないように)。題・見出し・枠の外は生成画像のまま。測定(修正後): 皮ふより上の毛の角度〈各行で明るさ90未満の画素の中心をとり直線を当てはめる。左 x240〜400・右 x800〜940、y300〜480〉は、窓の全画素を使うと左 40.0度・右 84.5度。右が85度に届かないのは、窓の中に引き出し線2本(「まっすぐ立った毛」「皮ふが盛り上がる」)と盛り上がりの線が入るためで、毛だけ(太さ20px以下のかたまりを毛先からたどり、表面より上の行だけ)を使うと左 40.1度・右 90.0度。皮ふの中の毛は左 40.0度・右 90.0度で、上の毛との向きの差 左0.1度・右0.0度、表面での位置のずれ 左0.4px・右0.0px(表面で折れていない)。立毛筋の測定コマンド(下のチェックリスト): 左 長さ151px・太さ10.6px・傾き18度、右 長さ112px・太さ24.3px・傾き49度、長さの比0.74・太さの比2.29・傾きの差+30度で「合格の目安」(修正前は 0.92 / 1.45 で「要確認」)。色チェック: 緑0.00%・青0.00%・白0.06%・赤0.00%・ピンク0.00%・黄0.00%(修正前は白1.78%)。サイズ 1200×900 |
 | 解説イラスト2(`illustrations/torihada-02.png`、毛を逆立てたネコ・ふくらんだスズメ・鳥肌が立った人の腕の比較) | ✅ 生成済み(2026-12-23)。1152×864を1200×900に拡大。PIL 編集(`scratchpad/tori/peach.py`): 皮ふ・腕が肌色(約 #F8D8B8)で描かれていたため、肌色の画素を、明るさの差を残したままクリーム `#FBF3E4` 寄りに置き換えた(指示書の「皮ふ=クリーム、肌色を新しく使わない」に合わせるため)(ネコの腹・スズメの胸の肌色寄りの部分も含む)。題は「「ネコの毛・スズメの羽毛・人のうぶ毛」」(かぎかっこつき)。ネコ「逆立った毛」「こわいとき:体を大きく見せる」、スズメ「羽毛」「空気の層」「寒いとき:空気をためて温かく」、人の腕「うぶ毛」「空気の層は/ほとんどできない」「毛を立てる仕組みは/残っているが、毛がうすい」 |
 | 解説イラスト3(`illustrations/torihada-03.png`、「寒いとき」「こわいとき」→ 交感神経のスイッチ → 鳥肌が立った腕の流れ図。本文ではイラスト1と2のあいだ) | ✅ 生成済み(2026-12-23)。1152×864を1200×900に拡大。PIL 編集(`scratchpad/tori/peach.py`): 皮ふ・腕が肌色(約 #F8D8B8)で描かれていたため、肌色の画素を、明るさの差を残したままクリーム `#FBF3E4` 寄りに置き換えた(指示書の「皮ふ=クリーム、肌色を新しく使わない」に合わせるため)。「寒いとき」(雪の結晶)「こわいとき」(とげとげ)から矢印が「交感神経」「(がんばるスイッチ)」へ、「立毛筋へ/合図が届く」の矢印で「鳥肌が立つ」腕へ。感動は描かれていない |
 
 生成後、下記「生成後のチェックリスト」に沿ってサイズ・内容をコードと目視で検証し、Opus QA(`note-qa`)にかけること。
+
+### イラスト1の PIL 編集(毛の角度の修正、2026-12-23)
+
+- 元画像は、コミット `1c78b64` の `illustrations/torihada-01.png`(肌色をクリームに補正したあとの生成画像)。取り出し方: `git show 1c78b64:illustrations/torihada-01.png > 元画像.png`
+- 実行: `scratchpad/venv/bin/python fix01.py 元画像.png illustrations/torihada-01.png`(numpy・scipy が要る。`/usr/bin/python3` にも両方ある)。同じ元画像から実行すると、画素単位で同じ画像になることを確認済み。
+- やっていること: 2つのコマの枠の中を4倍の大きさで描いて縮小し(線のギザギザを消すため)、枠の形に切り抜いて元画像に重ねる。そのあと、元画像のラベルの字を、背景の明るさとダークブラウンの差からアルファ(不透明度)を出して切り出し、同じ位置(「ななめにねた毛」だけ移動)に貼り直す。引き出し線は描き直す。
+- 前後の比較画像は scratchpad(`tori/compare_before_after.png`)にだけ置き、リポジトリには入れていない。
+
+```python
+# torihada-01: パネルの中(皮ふ・毛・毛の根もと・立毛筋・神経・矢印・引き出し線)を PIL で描き直す。
+# 文字ラベルは元画像の字をそのまま切り出して(アルファ抽出)貼り直す。題・見出し・枠の外は元画像のまま。
+# 使い方: python fix01.py 元画像 出力画像(元画像 = コミット 1c78b64 の illustrations/torihada-01.png。numpy・scipy が要る)
+import sys, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+from scipy import ndimage
+
+SRC, DST = sys.argv[1], sys.argv[2]
+orig = Image.open(SRC).convert('RGB')
+W, H = orig.size
+assert (W, H) == (1200, 900)
+K = 4  # 4倍で描いて縮小(アンチエイリアス)
+CREAM = (0xFB, 0xF3, 0xE4); TERRA = (0xE0, 0x84, 0x54); TEAL = (0x3A, 0x69, 0x60)
+LTEAL = (0x92, 0xB5, 0xAB); BROWN = (0x48, 0x36, 0x28)
+
+FRAMES = {'L': (53, 239, 578, 845), 'R': (621, 239, 1147, 845)}
+RAD, FW = 20, 5.5          # 枠の角の半径・線の太さ
+SURF, SW = 487, 5          # 皮ふの表面(線の中心)・線の太さ
+HAIR_UP, ROOT, POCK = 150, 210, 44   # 皮ふより上の毛の長さ・根もとの長さ・ふくろの幅
+HB = 13                    # 毛の根の太さ
+EX = {'L': 300, 'R': 869}  # 毛が出る点の x
+ANG_L = 40                 # 左の毛の角度(皮ふの表面から)
+BUMP_HW, BUMP_H = 65, 28   # 盛り上がりの半幅・高さ(右のみ)
+MUS_UP = 106, 22           # 立毛筋の上の端: 毛の出る点から右へ, 表面から下へ
+MUS_S = 140                # 立毛筋の下の端: 根もとの上から
+MUS_W = {'L': 18, 'R': 36} # 立毛筋の最大の太さ(ふち込み)
+
+def s(v): return v * K
+def P(pts): return [(s(x), s(y)) for x, y in pts]
+
+big = Image.new('RGB', (W * K, H * K), CREAM)
+d = ImageDraw.Draw(big)
+
+def surf_y(side, x):
+    if side == 'R':
+        dx = x - EX['R']
+        if abs(dx) < BUMP_HW:
+            return SURF - BUMP_H * (1 + math.cos(math.pi * dx / BUMP_HW)) / 2
+    return SURF
+
+def line(pts, w, col):
+    d.line(P(pts), fill=col, width=int(round(s(w))), joint='curve')
+    for x, y in (pts[0], pts[-1]):
+        r = s(w) / 2; d.ellipse((s(x) - r, s(y) - r, s(x) + r, s(y) + r), fill=col)
+
+def bez(p0, c, p1, n=60):
+    return [((1-t)**2*p0[0]+2*(1-t)*t*c[0]+t*t*p1[0], (1-t)**2*p0[1]+2*(1-t)*t*c[1]+t*t*p1[1]) for t in (i/n for i in range(n+1))]
+
+def ribbon(path, widths):
+    """中心線に沿って太さの変わる帯の多角形"""
+    L, R = [], []
+    for i, (x, y) in enumerate(path):
+        a = path[max(i-1, 0)]; b = path[min(i+1, len(path)-1)]
+        tx, ty = b[0]-a[0], b[1]-a[1]; n = math.hypot(tx, ty); tx, ty = tx/n, ty/n
+        nx, ny = -ty, tx; w = widths[i] / 2
+        L.append((x+nx*w, y+ny*w)); R.append((x-nx*w, y-ny*w))
+    return L + R[::-1]
+
+def capsule(mask_draw, a, b, r, fill=255):
+    mask_draw.line(P([a, b]), fill=fill, width=int(s(2*r)))
+    for x, y in (a, b):
+        mask_draw.ellipse((s(x-r), s(y-r), s(x+r), s(y+r)), fill=fill)
+
+info = {}
+for side, (x0, y0, x1, y1) in FRAMES.items():
+    ex = EX[side]
+    # 空気と皮ふ
+    d.rounded_rectangle(P([(x0, y0), (x1, y1)]), radius=s(RAD), fill=LTEAL)
+    xs = [x0 + i * 0.5 for i in range(int((x1 - x0) * 2) + 1)]
+    curve = [(x, surf_y(side, x)) for x in xs]
+    skin = Image.new('L', big.size, 0); sd = ImageDraw.Draw(skin)
+    sd.polygon(P(curve + [(x1, y1 + 5), (x0, y1 + 5)]), fill=255)
+    fm = Image.new('L', big.size, 0); ImageDraw.Draw(fm).rounded_rectangle(P([(x0, y0), (x1, y1)]), radius=s(RAD), fill=255)
+    skin = Image.fromarray(np.minimum(np.asarray(skin), np.asarray(fm)))
+    big.paste(CREAM, (0, 0), skin)
+    # 毛の向き
+    if side == 'L':
+        a = math.radians(ANG_L); up = (math.cos(a), -math.sin(a))
+    else:
+        up = (0.0, -1.0)
+    dn = (-up[0], -up[1])
+    top = (ex, surf_y(side, ex))               # 毛が出る点(右は盛り上がりのてっぺん)
+    base = (ex, SURF) if side == 'R' else top   # 根もとの長さの基準
+    tip = (top[0] + up[0] * HAIR_UP, top[1] + up[1] * HAIR_UP)
+    bot = (base[0] + dn[0] * ROOT, base[1] + dn[1] * ROOT)
+    bulb_c = (base[0] + dn[0] * (ROOT - 14), base[1] + dn[1] * (ROOT - 14))
+    m0 = (base[0] + dn[0] * MUS_S, base[1] + dn[1] * MUS_S)   # 立毛筋の下の端(根もとの中心線上。ふくろで隠れる)
+    m1 = (ex + MUS_UP[0], SURF + MUS_UP[1])                   # 立毛筋の上の端(2コマ共通)
+    if side == 'L':
+        mc = ((m0[0] + m1[0]) / 2, (m0[1] + m1[1]) / 2 + 12)  # ゆるんで、たわむ
+    else:
+        mc = ((m0[0] + m1[0]) / 2, (m0[1] + m1[1]) / 2)       # 縮んで、まっすぐ
+    mpath = bez(m0, mc, m1, 80)
+    mid = mpath[40]
+    info[side] = dict(top=top, tip=tip, bot=bot, bulb=bulb_c, m0=m0, m1=m1, mid=mid, up=up)
+    info[side]['curve'] = curve
+    info[side]['mpath'] = mpath
+
+# ---- 引き出し線(先に描き、上に描く図形で先端を隠す) ----
+LW = 3
+def hair_x_at_y(side, y):
+    i = info[side]; t = (i['top'][1] - y) / -i['up'][1]
+    return i['top'][0] + i['up'][0] * t
+L, R = info['L'], info['R']
+leaders = [
+    [(433, 438), (hair_x_at_y('L', 438), 438)],                    # ななめにねた毛 → 皮ふより上の毛
+    [(172, 776), (L['bulb'][0] + 2, L['bulb'][1] + 6)],            # 毛の根もと → 根もとの下の端
+    [(418, 622), L['mpath'][66]],                                   # 立毛筋(ゆるんでいる) → 筋肉
+    [(816, 372), (R['top'][0], 382)],                               # まっすぐ立った毛 → 毛
+    [(960, 438), (R['top'][0] + 38, surf_y('R', R['top'][0] + 38))],# 皮ふが盛り上がる → 盛り上がり
+    [(989, 612), R['mpath'][52]],                                   # 立毛筋が縮む → 筋肉
+]
+for pts in leaders: line(pts, LW, BROWN)
+
+# ---- 立毛筋 ----
+mus_masks = {}
+for side in 'LR':
+    i = info[side]; n = len(i['mpath'])
+    wmax = MUS_W[side]
+    widths = [max(5, wmax * math.sin(math.pi * k / (n - 1)) ** 0.85) for k in range(n)]
+    widths[-1] = 4
+    poly = ribbon(i['mpath'], widths)
+    mm = Image.new('L', big.size, 0); ImageDraw.Draw(mm).polygon(P(poly), fill=255)
+    mus_masks[side] = mm
+    big.paste(BROWN, (0, 0), mm)
+    inner = mm.filter(ImageFilter.MinFilter(13))  # ふち 約3px
+    big.paste(TERRA, (0, 0), inner)
+
+# ---- 毛の根もと(ふくろ) ----
+for side in 'LR':
+    i = info[side]; up = i['up']; dn = (-up[0], -up[1])
+    start = (i['top'][0] - dn[0] * 12, i['top'][1] - dn[1] * 12)
+    endc = (i['bot'][0] - dn[0] * (POCK / 2), i['bot'][1] - dn[1] * (POCK / 2))
+    outer = Image.new('L', big.size, 0); od = ImageDraw.Draw(outer)
+    capsule(od, start, endc, POCK / 2)
+    od.ellipse((s(endc[0] - POCK/2 - 4), s(endc[1] - POCK/2 - 4), s(endc[0] + POCK/2 + 4), s(endc[1] + POCK/2 + 4)), fill=255)
+    inner = Image.new('L', big.size, 0); idr = ImageDraw.Draw(inner)
+    capsule(idr, (start[0] - dn[0] * 10, start[1] - dn[1] * 10), endc, POCK / 2 - 4)
+    idr.ellipse((s(endc[0] - POCK/2), s(endc[1] - POCK/2), s(endc[0] + POCK/2), s(endc[1] + POCK/2)), fill=255)
+    # 皮ふの中だけ(表面の線の上の端より下)
+    clip = Image.new('L', big.size, 0); cd = ImageDraw.Draw(clip)
+    c = list(i['curve'])
+    x0, y0, x1, y1 = FRAMES[side]
+    cd.polygon(P(c + [(x1, y1), (x0, y1)]), fill=255)
+    cl = np.asarray(clip)
+    big.paste(BROWN, (0, 0), Image.fromarray(np.minimum(np.asarray(outer), cl)))
+    big.paste(CREAM, (0, 0), Image.fromarray(np.minimum(np.asarray(inner), cl)))
+    # 表面の線(ふくろの口の部分だけ描かない)
+    lay = Image.new('L', big.size, 0); ld = ImageDraw.Draw(lay)
+    ld.line(P(i['curve']), fill=255, width=int(round(s(SW))), joint='curve')
+    lay = np.minimum(np.asarray(lay), 255 - np.asarray(inner))
+    big.paste(BROWN, (0, 0), Image.fromarray(lay.astype(np.uint8)))
+
+# ---- 毛(根の玉から先まで1本のまっすぐな線) ----
+for side in 'LR':
+    i = info[side]; up = i['up']
+    b = i['bulb']; t = i['tip']
+    n = 100; path = [(b[0] + (t[0] - b[0]) * k / n, b[1] + (t[1] - b[1]) * k / n) for k in range(n + 1)]
+    tot = math.hypot(t[0] - b[0], t[1] - b[1])
+    widths = []
+    for k in range(n + 1):
+        dist_from_tip = tot * (1 - k / n)
+        widths.append(HB if dist_from_tip > HAIR_UP else 2.5 + (HB - 2.5) * (dist_from_tip / HAIR_UP) ** 0.9)
+    d.polygon(P(ribbon(path, widths)), fill=BROWN)
+    r = 2.5 / 2; d.ellipse((s(t[0] - r), s(t[1] - r), s(t[0] + r), s(t[1] + r)), fill=BROWN)
+    # 根の玉(毛の下の端が少しふくらんだ形。下の端に小さなくぼみ=逆U字)
+    dn = (-up[0], -up[1]); ang = math.degrees(math.atan2(dn[1], dn[0]))
+    eb = Image.new('L', (s(60), s(60)), 0)
+    ImageDraw.Draw(eb).ellipse((s(30 - 17), s(30 - 12), s(30 + 17), s(30 + 12)), fill=255)   # 軸方向に長い楕円
+    ImageDraw.Draw(eb).ellipse((s(30 + 17 - 7), s(30 - 7), s(30 + 17 + 7), s(30 + 7)), fill=0)  # 下の端のくぼみ
+    eb = eb.rotate(-ang, resample=Image.BICUBIC)
+    big.paste(BROWN, (int(round(s(b[0] - 30))), int(round(s(b[1] - 30)))), eb)
+
+# ---- 交感神経と合図の矢印 ----
+lm = L['mid']; line(bez((285, 842), (268, 720), (lm[0], lm[1] + 40), 60), 5, TEAL)   # 左: 矢印なし
+rm = R['mid']; ax = rm[0] + 5; tip_y0 = 668
+line(bez((912, 842), (914, 740), (ax, tip_y0), 60), 5, TEAL)
+mm = np.asarray(mus_masks['R'])
+yy = tip_y0
+while mm[s(int(yy)), s(int(ax))] == 0: yy -= 0.25
+head_tip = yy + 1
+line([(ax, tip_y0), (ax, head_tip + 20)], 8, TEAL)
+d.polygon(P([(ax, head_tip), (ax - 14, head_tip + 26), (ax + 14, head_tip + 26)]), fill=TEAL)
+line([(981, 735), (ax + 5, 640)], LW, BROWN)                               # 「縮め!」の合図 → 矢印
+nx = [p for p in bez((912, 842), (914, 740), (ax, tip_y0), 400) if abs(p[1] - 795) < 1][0][0]
+line([(829, 795), (nx - 2, 795)], LW, BROWN)                               # 交感神経 → 神経
+
+# ---- 枠の線 ----
+for side, (x0, y0, x1, y1) in FRAMES.items():
+    d.rounded_rectangle(P([(x0, y0), (x1, y1)]), radius=s(RAD), outline=BROWN, width=int(s(FW)))
+
+small = big.resize((W, H), Image.LANCZOS)
+fmask = Image.new('L', (W * K, H * K), 0); fd = ImageDraw.Draw(fmask)
+for (x0, y0, x1, y1) in FRAMES.values():
+    fd.rounded_rectangle(P([(x0, y0), (x1, y1)]), radius=s(RAD), fill=255)
+fmask = fmask.resize((W, H), Image.LANCZOS)
+out = Image.composite(small, orig, fmask)
+
+# ---- ラベル: 元画像の字をアルファで切り出して貼る ----
+o = np.asarray(orig).astype(float); Lum = o @ [0.299, 0.587, 0.114]
+INK = np.array(BROWN, float); inkL = INK @ [0.299, 0.587, 0.114]
+LABELS = {  # 名前: (元の字の外接矩形, 貼る位置の左上)
+    'ななめにねた毛': ((400, 360, 523, 431), (436, 402)),
+    '毛の根もと': ((96, 779, 246, 810), None),
+    '立毛筋(りつもうきん)ゆるんでいる': ((415, 625, 554, 718), None),
+    '皮ふ': ((462, 784, 524, 815), None),
+    'まっすぐ立った毛': ((692, 330, 813, 400), None),
+    '皮ふが盛り上がる': ((963, 364, 1114, 435), None),
+    '立毛筋が縮む': ((992, 605, 1119, 676), None),
+    '「縮め!」の合図': ((984, 724, 1089, 795), None),
+    '交感神経': ((698, 783, 826, 814), None),
+}
+o_out = np.asarray(out).astype(float).copy()
+for name, ((x0, y0, x1, y1), dest) in LABELS.items():
+    p = 3; x0 -= p; y0 -= p; x1 += p; y1 += p
+    sub = Lum[y0:y1, x0:x1]
+    bgL = np.median(np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]]))
+    a = np.clip((bgL - sub) / (bgL - inkL), 0, 1)
+    core = sub < (bgL + inkL) / 2
+    lab, n = ndimage.label(core)
+    keep = np.zeros_like(core)
+    for k, sl in enumerate(ndimage.find_objects(lab)):
+        h = sl[0].stop - sl[0].start; w = sl[1].stop - sl[1].start
+        if max(h, w) <= 40: keep |= (lab == k + 1)
+    a = a * ndimage.binary_dilation(keep, iterations=2)
+    dx, dy = (x0, y0) if dest is None else (dest[0] - p, dest[1] - p)
+    hh, ww = a.shape
+    reg = o_out[dy:dy + hh, dx:dx + ww]
+    o_out[dy:dy + hh, dx:dx + ww] = reg * (1 - a[..., None]) + INK * a[..., None]
+    print('label', name, 'bgL=%.0f' % bgL, 'at', (dx + p, dy + p, dx + ww - p, dy + hh - p))
+Image.fromarray(np.clip(o_out + 0.5, 0, 255).astype(np.uint8)).save(DST)
+for side in 'LR':
+    i = info[side]
+    print(side, 'tip', tuple(round(v) for v in i['tip']), 'top', tuple(round(v) for v in i['top']),
+          'bot', tuple(round(v) for v in i['bot']), 'mus', tuple(round(v) for v in i['m0']), '->', i['m1'])
+print('arrow tip y', round(head_tip, 1), 'x', round(ax, 1))
+```
+
+毛の角度の測定(上の進捗表の「測定(修正後)」の数値はこれで出した。A がオーケストレーターの測り方、B が毛だけを使う測り方):
+
+```python
+# 皮ふより上の毛の角度(水平から)。各行で暗い画素(明るさ90未満)の中心をとり、直線を当てはめる。
+# A: 指定の窓の暗い画素をすべて使う(オーケストレーターの測り方)
+# B: 各行で暗い画素の「かたまり(連続区間)」のうち、太さ20px以下で、上の行の中心に最も近いものだけを使う。
+#    行は上(毛先側)から下へたどり、皮ふの表面の線より上(左 y<482、右 y<456)に限る(引き出し線・表面の線・ふくろの壁の混入を除く)
+import sys, math
+import numpy as np
+from PIL import Image
+a = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(float)
+L = a.mean(axis=2)
+def fit(ys, xs):
+    ys = np.array(ys, float); xs = np.array(xs, float)
+    k, b = np.polyfit(ys, xs, 1)          # x = k*y + b
+    ang = math.degrees(math.atan2(1, abs(k)))
+    return ang, ('右' if k < 0 else '左') + 'に傾く', len(ys)
+for name, (x0, x1), (y0, y1), yB in (('左', (240, 400), (300, 480), 482), ('右', (800, 940), (300, 480), 456)):
+    ysA, xsA, ysB, xsB = [], [], [], []
+    prev = None
+    for y in range(y0, y1 + 1):
+        xs = np.where(L[y, x0:x1] < 90)[0] + x0
+        if len(xs) == 0: continue
+        ysA.append(y); xsA.append(xs.mean())
+        if y >= yB: continue
+        runs = np.split(xs, np.where(np.diff(xs) > 1)[0] + 1)
+        runs = [r for r in runs if len(r) <= 20]
+        if not runs: continue
+        c = [r.mean() for r in runs]
+        pick = min(c, key=lambda v: abs(v - prev)) if prev is not None else min(c, key=lambda v: abs(v - np.median(xs)))
+        if prev is not None and abs(pick - prev) > 8: continue
+        prev = pick; ysB.append(y); xsB.append(pick)
+    print(name, 'A(窓の全画素): %.1f度 %s (行数%d)' % fit(ysA, xsA), '/ B(毛のかたまりだけ): %.1f度 %s (行数%d)' % fit(ysB, xsB))
+```
+
+毛が皮ふの表面で折れていないかの測定(窓は修正後の図の位置に合わせてある。修正前の図には使えない):
+
+```python
+# 毛が皮ふの表面で折れていないかの確認。皮ふより上の毛と、皮ふの中の毛(ふくろの中の線)を、それぞれ直線に当てはめ、
+# 角度と、表面(y=487)での x のずれをくらべる。各行で太さ8〜20pxの暗いかたまりのうち、上の行に最も近いものをたどる。
+import sys, math
+import numpy as np
+from PIL import Image
+L = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(float).mean(axis=2)
+def trace(x0, x1, y0, y1, start, minw):
+    prev = start; ys = []; xs = []
+    for y in range(y0, y1 + 1):
+        px = np.where(L[y, x0:x1] < 90)[0] + x0
+        if len(px) == 0: continue
+        runs = [r for r in np.split(px, np.where(np.diff(px) > 1)[0] + 1) if minw <= len(r) <= 20]
+        if not runs: continue
+        c = min((r.mean() for r in runs), key=lambda v: abs(v - prev))
+        if abs(c - prev) > 8: continue
+        prev = c; ys.append(y); xs.append(c)
+    k, b = np.polyfit(ys, xs, 1); return k, b, len(ys)
+for name, up, dn in (('左', (240, 420, 400, 480, 401, 3), (120, 330, 500, 595, 285, 8)),
+                     ('右', (840, 900, 330, 455, 869, 3), (820, 920, 500, 665, 869, 8))):
+    k1, b1, n1 = trace(*up); k2, b2, n2 = trace(*dn)
+    a1 = math.degrees(math.atan2(1, abs(k1))); a2 = math.degrees(math.atan2(1, abs(k2)))
+    print('%s: 上の毛 %.1f度(%d行) / 皮ふの中の毛 %.1f度(%d行) / 向きの差 %.1f度 / 表面 y=487 での x のずれ %.1fpx'
+          % (name, a1, n1, a2, n2, abs(math.degrees(math.atan(k1) - math.atan(k2))), abs((k1 * 487 + b1) - (k2 * 487 + b2))))
+```
 
 ---
 
