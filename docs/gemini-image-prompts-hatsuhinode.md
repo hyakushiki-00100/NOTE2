@@ -77,7 +77,7 @@
 | 成果物 | 状態 |
 |---|---|
 | プロフィールアイコン | ✅ 既存の `profile/icon.png` をそのまま流用。作り直さない |
-| 記事カバー(`covers/hatsuhinode.png`、1280×670) | ⬜ 未生成。Gemini のプロンプト(主)はオーナーが貼り付けて生成。PIL の代替案は試作済み(scratchpad の `hatsu/out/cover-pil.png`) |
+| 記事カバー(`covers/hatsuhinode.png`、1280×670) | ✅ 生成済み(2026-12-23)。画像編集なし(JPEG を PNG に変換、生成画像が1280×670)。タイトルは6行版で確定タイトルと一字一句一致(「?」は全角に見える)。右は日の出と岬(がけ)と海。太陽は水平線にあり、顔のある人物はいない |
 | 解説イラスト1(`illustrations/hatsuhinode-01.png`、2つの岬の位置と時刻) | 🟨 PIL で試作済み(`hatsu/out/`)。`check_figs.py` 合格。オーケストレーターの確認後に `illustrations/` へ配置 |
 | 解説イラスト2(`illustrations/hatsuhinode-02.png`、冬の地球と朝の境目+拡大図) | 🟨 同上 |
 | 解説イラスト3(`illustrations/hatsuhinode-03.png`、季節の3つの比較) | 🟨 同上 |
