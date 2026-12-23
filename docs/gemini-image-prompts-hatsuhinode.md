@@ -268,12 +268,12 @@ def morning_line_lon(lat):
     """犬吠埼が日の出の時刻に、緯度 lat でちょうど日の出になる経度"""
     return INUBOU[1] + hour_angle(lat) - hour_angle(INUBOU[0])
 
-def compass(c, C, r=42, size=28, color=BROWN):
+def compass(c, C, r=42, size=28, color=BROWN, east_dy=0):
     x, y = c
     C.arrow((x, y + r), (x, y - r), color, 5, 18)
     C.line([(x - r, y), (x + r, y)], color, 4)
     C.text((x, y - r - 20), '北', size, color); C.text((x, y + r + 20), '南', size, color)
-    C.text((x - r - 20, y), '西', size, color); C.text((x + r + 20, y), '東', size, color)
+    C.text((x - r - 20, y), '西', size, color); C.text((x + r + 20, y + east_dy), '東', size, color)
 
 # ---------------- 図1: 2つの岬の位置 ----------------
 def fig1():
@@ -450,7 +450,7 @@ def fig3():
         C.line([(px - 160, 630), (px + 160, 630)], TEAL_L, 3)
         C.text((px, 655), '日本で早い方角', 28, bold=False)
         o = (px, 748)
-        compass(o, C, 42, 24)
+        compass(o, C, 42, 24, east_dy=-40 if abs(arr) < 1 else 0)  # 春分・秋分は矢印が東に重なるので上へ
         t = math.radians(arr)
         C.arrow(o, (o[0] + 90 * math.cos(t), o[1] + 90 * math.sin(t)), TERRA, 14, 34, edge=BROWN)
         C.circle(o, 7, fill=BROWN)
